@@ -1,0 +1,347 @@
+.theme-stage[data-baked-backdrop="true"] .theme-route-surface[data-route-surface="settings"] {
+  backdrop-filter: none;
+}
+
+/* Gallery's room can be softened once; filtering the animated scene through
+   every route/card/dock stalls the installed portrait renderer. Keep the light
+   accents live and the preview clear. Today/Arrange own their own materials. */
+.portrait-shell:is([data-visual-theme="open-house"], [data-visual-theme="gallery-two"]):not([data-route-family="today"])
+  :is(.theme-route-surface, .theme-route-surface *, .portrait-dock-shell) {
+  backdrop-filter: none;
+}
+.portrait-shell:is([data-visual-theme="open-house"], [data-visual-theme="gallery-two"]):not([data-route-family="today"])
+  .theme-stage > [data-theme-layer="midground"] .scenery-gallery-room {
+  filter: blur(18px);
+  transform: scale(1.045);
+}
+
+.theme-route-surface {
+  background: color-mix(in srgb, var(--wt-surface) calc(var(--wt-route-surface-alpha) * 100%), transparent);
+  backdrop-filter: blur(var(--wt-route-blur));
+  border: 1px solid color-mix(in srgb, var(--wt-border) 74%, transparent);
+  color: var(--wt-surfaceText);
+  font-family: var(--wt-route-body-family);
+  min-width: 0;
+}
+
+/* Recipes already has local reading cards. Re-filtering the entire animated
+   scene here stalls Bathysphere on the wall PC; retain the local glass only. */
+.theme-route-surface[data-route-surface="recipes"] { backdrop-filter: none; }
+
+.theme-route-surface[data-route-corner="soft"] { border-radius: 18px; }
+.theme-route-surface[data-route-corner="rounded"] { border-radius: 24px; }
+.theme-route-surface[data-route-corner="square"] { border-radius: 2px; }
+.theme-route-surface[data-route-corner="orbital"] { border-radius: 28px 12px; }
+.theme-route-surface[data-route-corner="archival"] { border-radius: 10px 26px 10px 26px; }
+.theme-route-surface[data-route-corner="organic"] { border-radius: 32px 16px 28px 20px; }
+
+.theme-route-surface :is(h1, h2, h3) { font-family: var(--wt-route-display-family); }
+
+/* The glasshouse is the shared material across Canopy routes. Let the new
+   environment remain legible behind controls without compromising touch size. */
+.portrait-shell:is([data-visual-theme="living-canopy"], [data-visual-theme="living-canopy-cinematic"], [data-visual-theme="aurora-falls-cinematic"]) .theme-route-surface > :is(.stage-destination, .apps-shelf) {
+  background: linear-gradient(145deg, color-mix(in srgb, var(--wt-surface) 58%, transparent), color-mix(in srgb, var(--wt-surface) 44%, transparent));
+  backdrop-filter: blur(10px) saturate(1.04);
+}
+
+.theme-route-surface[data-route-surface="board"] {
+  background: color-mix(in srgb, var(--wt-surface) calc(var(--wt-route-surface-alpha) * 100%), transparent);
+  isolation: isolate;
+}
+
+/* Home owns glass only behind its controls. The route remains the touch-scroll
+   owner; neither it nor the connected layout should paint a full-screen sheet. */
+[data-interface-version="2"] .theme-route-surface[data-route-surface="home-control"] {
+  background: transparent;
+  border-color: transparent;
+  backdrop-filter: none;
+  padding: clamp(18px, 2.4vw, 36px);
+}
+
+[data-interface-version="2"] .theme-route-surface[data-route-surface="home-control"] > .stage-destination.home-control-view {
+  --home-reading-surface: color-mix(in srgb, var(--wt-surface) calc((var(--wt-route-reading-alpha) + .2) * 100%), transparent);
+  --home-muted: var(--home-text);
+  min-height: 0;
+  padding: 0;
+  gap: clamp(18px, 2vw, 30px);
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+[data-interface-version="2"] .theme-route-surface[data-route-surface="home-control"] > .stage-destination.home-control-disconnected,
+[data-interface-version="2"] .home-control-view :is(.home-control-header, .home-group-tile, .home-light-row, .home-scene-action) {
+  background: var(--home-reading-surface);
+  border: 1px solid color-mix(in srgb, var(--wt-border) 55%, transparent);
+  border-radius: inherit;
+}
+
+[data-interface-version="2"] .theme-route-surface[data-route-surface="home-control"] > .stage-destination.home-control-disconnected {
+  padding: clamp(24px, 3vw, 44px);
+  place-content: start;
+  gap: 18px;
+}
+
+[data-interface-version="2"] .home-control-view .home-control-header {
+  padding: clamp(18px, 2vw, 30px);
+}
+
+[data-interface-version="2"] .home-control-view :is(.home-group-tile, .home-light-row, .home-scene-action) {
+  border-radius: 18px;
+}
+
+[data-interface-version="2"] .home-control-view .home-section-heading,
+[data-interface-version="2"] .home-control-view:not(.home-control-disconnected) > :is(.stage-destination-status, .home-command-error, .home-command-history) {
+  align-self: start;
+  padding: 14px;
+  background: var(--home-reading-surface);
+  border-radius: 14px;
+}
+
+[data-interface-version="2"] .home-control-view .home-light-row[data-reachable="false"] {
+  opacity: 1;
+}
+
+[data-interface-version="2"] .home-control-view :is(p, .home-range-row, .home-control-summary > span, .home-control-copy small, .home-control-copy > span, .home-light-toggle small, .home-scene-action small, .home-color-controls, .home-command-history) {
+  font-size: clamp(16px, 1.6vw, 24px);
+  line-height: 1.4;
+}
+
+[data-interface-version="2"] .home-control-view :is(.home-control-copy strong, .home-light-toggle strong, .home-scene-action strong) {
+  font-size: clamp(20px, 1.9vw, 29px);
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+[data-interface-version="2"] .home-control-view :is(.primary-button, .home-all-off) {
+  font-size: clamp(18px, 1.6vw, 24px);
+}
+
+[data-interface-version="2"] .home-control-view .primary-button {
+  color: var(--wt-onPrimary);
+  background: var(--wt-primary);
+  border-radius: 999px;
+}
+
+[data-interface-version="2"] .home-control-disconnected .stage-destination-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  min-height: 0;
+}
+
+[data-interface-version="2"] .home-control-disconnected .stage-destination-metrics > span {
+  min-height: 0;
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: clamp(16px, 1.6vw, 24px);
+}
+
+@media (forced-colors: active) {
+  [data-interface-version="2"] .theme-route-surface[data-route-surface="home-control"] > .stage-destination.home-control-disconnected,
+  [data-interface-version="2"] .home-control-view :is(.home-control-header, .home-group-tile, .home-light-row, .home-scene-action) {
+    background: Canvas;
+    border-color: CanvasText;
+  }
+}
+
+.portfolio-route {
+  align-content: start;
+  display: grid;
+  gap: clamp(18px, 2.2vh, 30px);
+  min-height: 100%;
+  padding: clamp(24px, 3vw, 44px);
+}
+
+/* Protect reading areas instead of placing pale night text directly on a
+   bright photo. Retain the theme's existing softened backdrop composition. */
+.theme-route-surface[data-route-surface="robinhood"] {
+  background: transparent;
+  border-color: transparent;
+}
+
+.portfolio-route-intro {
+  display: grid;
+  gap: 24px;
+}
+
+.portfolio-route-heading {
+  align-items: center;
+  display: flex;
+  gap: 18px;
+}
+
+.portfolio-route-mark {
+  align-items: center;
+  background: color-mix(in srgb, var(--wt-focus) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--wt-focus) 58%, transparent);
+  border-radius: 50%;
+  display: inline-flex;
+  height: 64px;
+  justify-content: center;
+  width: 64px;
+}
+
+.portfolio-route-mark svg,
+.portfolio-route-empty > svg { height: 32px; width: 32px; }
+
+.portfolio-route-intro,
+.portfolio-route-summary,
+.portfolio-route-empty {
+  background: color-mix(in srgb, var(--wt-surface) 76%, transparent);
+  border: 1px solid color-mix(in srgb, var(--wt-border) 66%, transparent);
+  border-radius: clamp(22px, 2vw, 34px);
+  padding: clamp(24px, 3vw, 44px);
+}
+
+.portfolio-route-summary .today-portfolio-panel {
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+}
+
+.portfolio-route-summary .today-portfolio-copy { display: grid; gap: 12px; }
+.portfolio-route-summary .today-portfolio-copy > span { font-size: 14px; letter-spacing: .12em; text-transform: uppercase; }
+.portfolio-route-summary .today-portfolio-copy strong { font-family: var(--wt-route-display-family); font-size: clamp(40px, 6vw, 80px); font-weight: 500; line-height: 1.12; letter-spacing: -.035em; }
+.portfolio-route-summary .today-portfolio-copy small { font-size: clamp(16px, 1.6vw, 22px); }
+.portfolio-route-summary .today-portfolio-context { margin: 0; font-size: 14px; color: var(--wt-mutedText); }
+.portfolio-route-summary .today-portfolio-chart { width: 100%; height: 120px; fill: none; color: var(--wt-primary); stroke: currentColor; stroke-width: 2; }
+
+.portfolio-route-summary > p,
+.portfolio-route-empty {
+  align-items: center;
+  display: flex;
+  gap: 14px;
+}
+
+.portfolio-route-summary > p { margin: 18px 0 0; opacity: .72; }
+.portfolio-route-summary > p svg { height: 20px; width: 20px; }
+.portfolio-route-empty { min-height: 190px; }
+.portfolio-route-empty h2 { margin: 0 0 8px; }
+.portfolio-route-empty p { margin: 0; max-width: 54ch; }
+
+.portfolio-route-connection { display: grid; gap: 12px; }
+.portfolio-route-connection p { margin: 0; max-width: 70ch; }
+.portfolio-route-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.portfolio-route-actions button { min-height: 56px; max-width: 100%; white-space: normal; }
+.portfolio-route-actions .primary-button { background: var(--wt-primary); color: var(--wt-onPrimary); }
+
+[data-interface-version="2"] .portrait-dock-shell {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  padding: 8px;
+  border: 1px solid color-mix(in srgb, var(--wt-border) 22%, transparent);
+  border-radius: clamp(24px, 3vw, 44px);
+  background: color-mix(in srgb, var(--wt-surface) 58%, transparent);
+  box-shadow: 0 10px 36px color-mix(in srgb, var(--wt-scrim) 16%, transparent), inset 0 1px 0 rgb(255 255 255 / 18%);
+  backdrop-filter: blur(24px) saturate(115%);
+}
+
+[data-interface-version="2"] [data-portrait-dock] .dock-bar {
+  gap: 6px;
+  background: transparent;
+  border: 0;
+}
+
+/* Prism keeps its bright illustrated scene at night. Give its light controls
+   enough tinted glass beneath them without making the dock opaque. */
+[data-interface-version="2"][data-visual-theme="colorful"][data-theme="night"] .portrait-dock-shell {
+  background: color-mix(in srgb, var(--wt-surface) 72%, transparent);
+}
+
+[data-interface-version="2"] .portrait-dock-shell :is(.dock-button, .portrait-dock-settings) {
+  /* Navigation remains actionable when inactive. Muted form text is calibrated
+     for opaque surfaces, not wallpaper seen through this glass. */
+  color: var(--wt-surfaceText);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: clamp(18px, 2.2vw, 34px);
+  box-shadow: none;
+  font-family: "WallTouch Inter", sans-serif;
+  font-size: clamp(0.85rem, 1.15vw, 1.15rem);
+  font-weight: 500;
+  transition: background 180ms ease, color 180ms ease, transform 120ms ease;
+}
+
+[data-interface-version="2"] .portrait-dock-shell :is(.dock-button.selected, .portrait-dock-settings[aria-current="page"]) {
+  color: var(--wt-onPrimary);
+  background: color-mix(in srgb, var(--wt-primary) 90%, transparent);
+  box-shadow: 0 4px 16px color-mix(in srgb, var(--wt-primary) 20%, transparent);
+  font-weight: 600;
+}
+
+[data-interface-version="2"] .portrait-dock-shell .dock-button.selected::before {
+  display: none;
+}
+
+[data-interface-version="2"] .portrait-dock-shell :is(.dock-button, .portrait-dock-settings):focus-visible {
+  outline: 3px solid var(--wt-focus);
+  outline-offset: 2px;
+}
+
+@media (hover: hover) {
+  [data-interface-version="2"] .portrait-dock-shell :is(.dock-button:not(.selected), .portrait-dock-settings:not([aria-current="page"])):hover {
+    color: var(--wt-surfaceText);
+    background: color-mix(in srgb, var(--wt-primary) 10%, transparent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-interface-version="2"] .portrait-dock-shell :is(.dock-button, .portrait-dock-settings) {
+    transition: none;
+  }
+}
+
+.portrait-dock-settings {
+  align-items: center;
+  display: inline-flex;
+  justify-content: center;
+  justify-self: end;
+}
+
+/* Gallery 2's Today dock belongs to the neutral glass composition, not the
+   opaque teal controls used on form routes. Preserve full-size hit targets. */
+[data-interface-version="2"][data-visual-theme="gallery-two"][data-route-family="today"] .portrait-dock-shell {
+  background: rgb(61 61 55 / 42%);
+  border-color: rgb(255 244 224 / 22%);
+  backdrop-filter: blur(12px) saturate(75%);
+}
+
+[data-interface-version="2"][data-visual-theme="gallery-two"][data-route-family="today"] .portrait-dock-shell :is(.dock-button, .portrait-dock-settings) {
+  color: rgb(255 250 241 / 78%);
+}
+
+[data-interface-version="2"][data-visual-theme="gallery-two"][data-route-family="today"] .portrait-dock-shell :is(.dock-button.selected, .portrait-dock-settings[aria-current="page"]) {
+  color: #fff3d4;
+  background: transparent;
+  border-radius: 12px;
+  box-shadow: inset 0 -2px 0 #f4ddb0;
+}
+
+[data-interface-version="2"][data-visual-theme="gallery-two"][data-route-family="today"] .portrait-dock-shell :is(.dock-button, .portrait-dock-settings):focus-visible {
+  outline-color: #f4ddb0;
+}
+
+/* Home is a window onto the scenery. Form routes retain their denser material. */
+@media (forced-colors: none) {
+  [data-interface-version="2"][data-route-family="today"] .portrait-dock-shell {
+    background: color-mix(in srgb, var(--wt-surface) 38%, transparent);
+    box-shadow: 0 8px 24px color-mix(in srgb, var(--wt-scrim) 10%, transparent), inset 0 1px 0 rgb(255 255 255 / 10%);
+    backdrop-filter: blur(12px) saturate(108%);
+  }
+  [data-interface-version="2"][data-route-family="today"] .portrait-dock-shell :is(.dock-button.selected, .portrait-dock-settings[aria-current="page"]) {
+    color: var(--wt-surfaceText);
+    background: color-mix(in srgb, var(--wt-primary) 18%, transparent);
+    box-shadow: inset 0 -3px 0 var(--wt-primary);
+  }
+  [data-interface-version="2"][data-visual-theme="gallery-two"][data-route-family="today"] .portrait-dock-shell { background: rgb(61 61 55 / 32%); }
+}
+
+@media (forced-colors: active) {
+  [data-interface-version="2"][data-visual-theme="gallery-two"][data-route-family="today"] .portrait-dock-shell :is(.dock-button.selected, .portrait-dock-settings[aria-current="page"]) {
+    border-color: Highlight;
+  }
+}

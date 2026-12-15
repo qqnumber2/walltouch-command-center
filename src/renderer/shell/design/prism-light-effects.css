@@ -1,0 +1,14 @@
+.prism-light-effects { position: absolute; inset: 0; overflow: hidden; pointer-events: none; contain: layout paint; }
+.prism-light { position: absolute; width: 64px; height: 64px; opacity: .65; border-radius: 50%; pointer-events: none; will-change: auto; background: radial-gradient(circle, rgb(var(--prism-light-color) / 70%) 0 5%, rgb(var(--prism-light-color) / 28%) 16%, transparent 66%); }
+.prism-light-violet { --prism-light-color: 162 109 244; left: 3%; top: 30%; }
+.prism-light-coral { --prism-light-color: 250 121 158; right: 3%; top: 57%; width: 52px; height: 52px; }
+.prism-light-teal { --prism-light-color: 51 187 178; left: 5%; top: 81%; width: 44px; height: 44px; }
+.prism-light-gold { --prism-light-color: 248 186 66; right: 12%; top: 16%; }
+.prism-light-effects[data-light-motion="animated"] .prism-light { animation: prism-light-float 10s ease-in-out infinite alternate; animation-delay: var(--prism-light-phase); will-change: transform, opacity; }
+.prism-light-effects[data-light-motion="animated"] .prism-light-coral { animation-delay: calc(var(--prism-light-phase) - 3s); }
+.prism-light-effects[data-light-motion="animated"] .prism-light-teal { animation-delay: calc(var(--prism-light-phase) - 6s); }
+.prism-light-effects[data-light-motion="animated"] .prism-light-gold { animation-delay: calc(var(--prism-light-phase) - 9s); }
+.prism-light-effects[data-light-fixed="true"] .prism-light { animation-play-state: paused; will-change: auto; }
+@keyframes prism-light-float { from { transform: translate3d(-8px, 12px, 0) scale(.85); opacity: .3; } to { transform: translate3d(12px, -16px, 0) scale(1.1); opacity: .95; } }
+@media (prefers-reduced-motion: reduce) { .prism-light-effects[data-light-motion] .prism-light { animation: none; transform: none; will-change: auto; } }
+@media (forced-colors: active) { .prism-light-effects { display: none; } }

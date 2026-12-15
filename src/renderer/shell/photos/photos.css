@@ -1,0 +1,139 @@
+.photos-page.digital-photo-frame {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  width: 100%;
+  height: 100dvh;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  isolation: isolate;
+  background: #080a0b;
+  color: #fff;
+}
+[data-photo-mode="true"] > .notice { z-index: 200; }
+.digital-photo-frame .photo-frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  max-height: none;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  overflow: hidden;
+  background: #080a0b;
+}
+.digital-photo-frame .photo-frame-backdrop {
+  position: absolute;
+  inset: -32px;
+  background-position: center;
+  background-size: cover;
+  filter: blur(24px) brightness(.3);
+  pointer-events: none;
+}
+.digital-photo-frame .photo-frame .photo-frame-image {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  max-height: none;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+.digital-photo-frame[data-photo-ready="true"] .photo-frame-image { opacity: 1; }
+.digital-photo-frame .photo-frame-tap {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+  touch-action: pan-y;
+}
+.digital-photo-frame .photo-frame-tap:focus-visible { outline: 3px solid #fff; outline-offset: -5px; }
+.digital-photo-frame .photo-frame-title {
+  position: absolute;
+  z-index: 2;
+  top: 24px;
+  left: 24px;
+  margin: 0;
+  font: 600 24px/1.2 system-ui, sans-serif;
+  text-shadow: 0 2px 8px #000;
+  pointer-events: none;
+}
+.digital-photo-frame[data-controls-visible="false"] .photo-frame-title {
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.digital-photo-frame .photo-frame-controls {
+  position: absolute;
+  z-index: 3;
+  bottom: max(16px, env(safe-area-inset-bottom));
+  left: max(16px, env(safe-area-inset-left));
+  right: max(16px, env(safe-area-inset-right));
+  max-height: calc(100dvh - 90px);
+  overflow: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid #ffffff45;
+  border-radius: 24px;
+  background: #11171bef;
+  box-shadow: 0 8px 40px #0008;
+}
+.digital-photo-frame .photo-frame-controls[hidden] { display: none; }
+.digital-photo-frame .photo-frame-controls button,
+.digital-photo-frame .photo-frame-controls select {
+  min-width: 72px;
+  min-height: 72px;
+  padding: 12px 20px;
+  border: 1px solid #ffffff60;
+  border-radius: 14px;
+  background: #253039;
+  color: #fff;
+  font: 600 18px/1.3 system-ui, sans-serif;
+  touch-action: manipulation;
+}
+.digital-photo-frame .photo-frame-controls button:disabled { opacity: .45; }
+.digital-photo-frame .photo-frame-controls :focus-visible { outline: 3px solid #c5ebff; outline-offset: 3px; }
+.digital-photo-frame .photo-frame-controls label { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.digital-photo-frame .photo-counter { position: static; padding: 0; margin: 0; color: #fff; background: none; }
+.digital-photo-frame .photo-frame-info { width: 100%; display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.digital-photo-frame .photo-frame-name { overflow-wrap: anywhere; min-width: 0; }
+.digital-photo-frame .photo-frame-message {
+  position: absolute;
+  z-index: 2;
+  top: 30%;
+  left: 10%;
+  right: 10%;
+  max-height: 35%;
+  overflow: auto;
+  padding: 24px;
+  border-radius: 20px;
+  background: #11171bed;
+  text-align: center;
+  font: 20px/1.5 system-ui, sans-serif;
+  pointer-events: none;
+}
+.digital-photo-frame .photo-frame-message h2 { margin: 0 0 12px; font-size: 28px; }
+.digital-photo-frame .photo-frame-message p { margin: 0; }
+@media (forced-colors: active) {
+  .digital-photo-frame .photo-frame-backdrop { display: none; }
+  .digital-photo-frame .photo-frame-controls,
+  .digital-photo-frame .photo-frame-message { background: Canvas; color: CanvasText; border: 1px solid CanvasText; }
+}

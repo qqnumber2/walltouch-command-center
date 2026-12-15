@@ -1,0 +1,161 @@
+.wt-pressable,
+.wt-toggle,
+.wt-segmented-option,
+.wt-swipe-alternative,
+.wt-arrange-handle,
+.wt-async-action {
+  color: var(--wt-surfaceText);
+  background: color-mix(in srgb, var(--wt-surface) 64%, transparent);
+  border: 1px solid color-mix(in srgb, var(--wt-border) 32%, transparent);
+  border-radius: 14px;
+  box-shadow: none;
+  touch-action: manipulation;
+  transition: transform 120ms ease, border-color 33ms linear, background-color 33ms linear, box-shadow 120ms ease;
+}
+
+.wt-segmented {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(112px, 1fr));
+  gap: 10px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.wt-segmented > legend {
+  grid-column: 1 / -1;
+  margin: 0 0 2px;
+  padding: 0;
+  color: var(--wt-mutedText);
+  font-size: .82rem;
+  font-weight: 700;
+}
+
+.wt-segmented-label {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 72px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.wt-segmented-label > span {
+  position: relative;
+  z-index: 1;
+  padding: 10px 14px;
+  color: var(--wt-surfaceText);
+  font-weight: 750;
+  line-height: 1.1;
+  text-align: center;
+  pointer-events: none;
+}
+
+.wt-segmented-option {
+  appearance: none;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+.wt-segmented-option:checked {
+  color: var(--wt-onPrimary);
+  background: var(--wt-primary);
+  border-color: var(--wt-primary);
+  box-shadow: none;
+}
+
+.wt-segmented-option:checked + span { color: var(--wt-onPrimary); }
+.wt-segmented-option:disabled { cursor: not-allowed; opacity: .55; }
+.wt-segmented-label:has(.wt-segmented-option:disabled) { cursor: not-allowed; }
+
+.wt-pressable[data-pointer-state="pressed"],
+.wt-toggle[data-pointer-state="pressed"],
+.wt-segmented-option[data-pointer-state="pressed"],
+.wt-async-action[data-pointer-state="pressed"] {
+  background: var(--wt-surfaceElevated);
+  border-color: var(--wt-active);
+  box-shadow: none;
+  transform: translateY(var(--wt-press-depth, 1px)) scale(.995);
+}
+
+[data-feedback="failure"] {
+  border-color: var(--wt-danger);
+}
+
+.wt-toggle-label {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 72px auto;
+  align-items: center;
+  min-height: 72px;
+  gap: 12px;
+  color: var(--wt-surfaceText);
+  font-weight: 750;
+  cursor: pointer;
+  user-select: none;
+}
+
+.wt-toggle-label > span:last-child {
+  min-width: 2.4em;
+  color: var(--wt-mutedText);
+  text-align: right;
+}
+
+.wt-toggle-label[data-checked="true"] > span:last-child {
+  color: var(--wt-primary);
+}
+
+.wt-toggle,
+.wt-toggle[data-pointer-state="pressed"] {
+  appearance: none;
+  width: 72px;
+  height: 72px;
+  margin: 0;
+  border: 0;
+  border-radius: 18px;
+  background:
+    radial-gradient(circle at 20px 36px, var(--wt-surfaceText) 0 12px, transparent 13px),
+    linear-gradient(var(--wt-border), var(--wt-border)) center / 64px 36px no-repeat;
+  box-shadow: none;
+  cursor: pointer;
+}
+
+.wt-toggle:checked,
+.wt-toggle:checked[data-pointer-state="pressed"] {
+  background:
+    radial-gradient(circle at 52px 36px, var(--wt-onPrimary) 0 12px, transparent 13px),
+    linear-gradient(var(--wt-primary), var(--wt-primary)) center / 64px 36px no-repeat;
+}
+
+.wt-pressable:focus-visible,
+.wt-toggle:focus-visible,
+.wt-segmented-option:focus-visible,
+.wt-swipe-alternative:focus-visible,
+.wt-arrange-handle:focus-visible,
+.wt-async-action:focus-visible {
+  outline: var(--wt-focus-ring-width, 4px) solid var(--wt-focus);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wt-pressable,
+  .wt-toggle,
+  .wt-segmented-option,
+  .wt-swipe-alternative,
+  .wt-arrange-handle,
+  .wt-async-action,
+  .wt-pressable[data-pointer-state="pressed"],
+  .wt-toggle[data-pointer-state="pressed"],
+  .wt-segmented-option[data-pointer-state="pressed"],
+  .wt-async-action[data-pointer-state="pressed"] {
+    transition: border-color 33ms linear, background-color 33ms linear, box-shadow 33ms linear;
+    transform: none;
+  }
+}

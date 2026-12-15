@@ -1,0 +1,58 @@
+:root {
+  --wt-canvas: #06151B;
+  --wt-canvasText: #F5FAFB;
+  --wt-surface: #0C252F;
+  --wt-surfaceElevated: #133641;
+  --wt-surfaceText: #F5FAFB;
+  --wt-mutedText: #A0B7C0;
+  --wt-title: #F5FAFB;
+  --wt-primary: #3BD5E4;
+  --wt-onPrimary: #000000;
+  --wt-secondary: #A7FA4A;
+  --wt-onSecondary: #000000;
+  --wt-accent: #FFC36A;
+  --wt-onAccent: #000000;
+  --wt-border: #315461;
+  --wt-focus: #3BD5E4;
+  --wt-active: #3BD5E4;
+  --wt-inactive: #A0B7C0;
+  --wt-success: #6BD69A;
+  --wt-onSuccess: #000000;
+  --wt-warning: #FFC36A;
+  --wt-onWarning: #000000;
+  --wt-danger: #FF8A80;
+  --wt-onDanger: #000000;
+  --wt-privacy: #B4A5FF;
+  --wt-onPrivacy: #000000;
+  --wt-scrim: rgba(6, 21, 27, 0.82);
+  --wt-today-surface-alpha: 0.24;
+  --wt-today-reading-alpha: 0.38;
+  --wt-today-display-family: "Segoe UI Variable Display", "Segoe UI", sans-serif;
+  --wt-today-clock-weight: 400;
+  --wt-today-heading-tracking: 0.02em;
+}
+
+.shell {
+  /* Resolve derived colors where applyTheme sets the selected palette. */
+  --wt-board-workspace: color-mix(in srgb, var(--wt-surface) 54%, transparent);
+  --wt-board-card: color-mix(in srgb, var(--wt-surfaceElevated) 92%, transparent);
+  --wt-board-control: color-mix(in srgb, var(--wt-surface) 88%, transparent);
+  --wt-board-grid: color-mix(in srgb, var(--wt-border) 24%, transparent);
+  --wt-board-shadow: color-mix(in srgb, var(--wt-canvas) 48%, transparent);
+  --canvas: var(--wt-canvas);
+  --surface: var(--wt-surface);
+  --subtle: var(--wt-surfaceElevated);
+  --text: var(--wt-surfaceText);
+  --muted: var(--wt-mutedText);
+  --line: var(--wt-border);
+  --line-strong: var(--wt-focus);
+  --cyan: var(--wt-primary);
+  --lime: var(--wt-secondary);
+  --lime-pressed: var(--wt-active);
+  --danger: var(--wt-danger);
+  --warning: var(--wt-warning);
+  --success: var(--wt-success);
+  --private: var(--wt-privacy);
+}
+
+.safe-mode-home { background: var(--wt-surface); color: var(--wt-surfaceText); }

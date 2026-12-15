@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-09-03T09:15:33.138Z",
+  "sourceBaseRevision": "a3423f7f65b51e20c1db86e4ea413e38228ece73",
+  "invocation": {
+    "currentAsar": "release/win-unpacked/resources/app.asar",
+    "oldInstaller": "release/superseded-0.4.3/WallTouch-Setup-0.4.3-UNSIGNED-DEV.exe",
+    "output": "docs/security/board-release-inspection.json"
+  },
+  "tool": {
+    "nodeVersion": "v24.19.0",
+    "sevenZipName": "7za.exe",
+    "sevenZipVersion": "24.09",
+    "sevenZipInvocation": "7za x -y -o<owned-temp> <old-installer>"
+  },
+  "current": {
+    "result": "PASS",
+    "version": "0.4.4",
+    "asarPath": "release/win-unpacked/resources/app.asar",
+    "asarSha256": "bd859c809f1d591acd8347f0c19de7da623b51f0298fa30752c178ae878f6a6c",
+    "buildIdentity": {
+      "profile": "release",
+      "dirtyPatchHash": "25cf02efb48a43900d36af4c95a133e25185337843288270f96238356c6678ac",
+      "commonSourceInputHash": "c922a7af50f769e481cf3c8de2fa680db29df1d98cbeb4ea097dfc2d548ed22b",
+      "fullBuildInputHash": "171c2660b48a58a7aca6d36aa9a5613219409f785a966a605ca9e22839106619",
+      "bundleSha256": "f130c553ce851b1321d8ebaa91d43d36afc17b905c16afc755970b2f3883fb57"
+    },
+    "resolvedArtifacts": {
+      "main": "dist-release/main/index.js",
+      "preload": "dist-release/preload/shell.cjs",
+      "route": "dist-release/renderer/assets/shell-BPtJBr-5.js",
+      "excalidrawChunk": "dist-release/renderer/assets/percentages-BXMCSKIN-aPnRHUcY.js",
+      "excalidrawCss": "dist-release/renderer/assets/index-BNoxYV0T.css"
+    },
+    "files": [
+      {
+        "role": "main",
+        "path": "dist-release/main/index.js",
+        "sha256": "334e6d1f11bcbf21f9b452a4395bb40c5d1cd0fbf7533bd1e9c357d62e4aab96"
+      },
+      {
+        "role": "preload",
+        "path": "dist-release/preload/shell.cjs",
+        "sha256": "48d0afe819e073e09b1fcfcdff12b8e9bd58e49c1701b2baa9a1751227fb08b9"
+      },
+      {
+        "role": "route",
+        "path": "dist-release/renderer/assets/shell-BPtJBr-5.js",
+        "sha256": "4dd9c6bd243f717475c6b07282709a32105d14b0f72a33f7bcfe64dcb801691b"
+      },
+      {
+        "role": "excalidrawChunk",
+        "path": "dist-release/renderer/assets/percentages-BXMCSKIN-aPnRHUcY.js",
+        "sha256": "89a6515d5ebccbb3fc3f319672acfd3614d1aa78bf584f1404fec20a2f554266"
+      },
+      {
+        "role": "excalidrawCss",
+        "path": "dist-release/renderer/assets/index-BNoxYV0T.css",
+        "sha256": "513d312ccdd274f29a2ab5fb6a300244eab25dc3ef4250e12cb33fc712ff71e2"
+      }
+    ]
+  },
+  "preBoard": {
+    "result": "FAIL",
+    "version": "0.4.3",
+    "installerPath": "release/superseded-0.4.3/WallTouch-Setup-0.4.3-UNSIGNED-DEV.exe",
+    "installerSha256": "5ef5ebb1b76b13d57e81df3896aec69657c42b77b4bea3877980c1f06040979b",
+    "extractedAsarSha256": "980fec414bb58e1e9d3d9723a7d51dbc0519e980b0bba3ca1c9cf83cce861758",
+    "reason": "Release bundle Board main runtime is incomplete or missing: BoardService, BoardStore, BoardTransfer, board:get, board:mutate, board:scene:get, board:scene:save, board:flush, board:retry, board:export-bundle, board:export-image, board:snapshot",
+    "extractionTemporaryDirectoryRemoved": true
+  }
+}

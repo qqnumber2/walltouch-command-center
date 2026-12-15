@@ -1,0 +1,43 @@
+.embedded-local-app {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 0.75rem;
+  height: 100%;
+  min-height: 0;
+  padding: 1rem;
+}
+
+.embedded-local-toolbar {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.embedded-local-toolbar h1 { margin: 0.15rem 0 0; }
+.embedded-local-toolbar button { min-height: 3.5rem; }
+
+.embedded-local-viewport {
+  position: relative;
+  min-width: 0;
+  min-height: 12rem;
+  overflow: hidden;
+  border: 1px solid var(--line, rgba(116, 229, 255, 0.45));
+  border-radius: 1rem;
+  background: rgba(3, 15, 22, 0.88);
+}
+
+.embedded-local-state {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 0.75rem;
+  padding: 2rem;
+  text-align: center;
+}
+
+.embedded-local-state svg { width: 2rem; height: 2rem; }

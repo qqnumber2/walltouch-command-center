@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "themeId": "techno",
+  "relativePath": "techno/cinematic-loop-v1.mp4",
+  "sha256": "e38b0115ceefc66ed63accbc02481c3644c4bb3016bae60091ae6138d163532f",
+  "bytes": 4564831,
+  "width": 900,
+  "height": 1600,
+  "durationSeconds": 12,
+  "fps": 24,
+  "codec": "h264",
+  "audio": false,
+  "sourceRelativePath": "techno/base.webp",
+  "sourceSha256": "6be2e5864735bf40e10977d995b28afb7891d6faac0068ebb5aebb94c962b84d",
+  "generationMethod": "Existing theme artwork with local GSAP/WebGL/Playwright/FFmpeg render"
+}

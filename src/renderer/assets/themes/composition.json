@@ -1,0 +1,1539 @@
+{
+  "schemaVersion": 1,
+  "themes": [
+    {
+      "themeId": "open-house",
+      "scenePlanId": "scene-v1/open-house",
+      "layers": {
+        "basePlate": "gallery-base",
+        "header": "gallery-header",
+        "frame": "gallery-frame",
+        "midground": [
+          "gallery-daylight"
+        ],
+        "foreground": [
+          "gallery-plant-left",
+          "gallery-plant-right"
+        ]
+      },
+      "frame": {
+        "capInsets": {
+          "top": 96,
+          "right": 96,
+          "bottom": 96,
+          "left": 96
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": [
+        {
+          "recipeId": "open-house-daylight",
+          "assetIds": [
+            "gallery-daylight"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "overscan": {
+            "x": 0.12,
+            "y": 0
+          },
+          "extent": {
+            "x": 0.12,
+            "y": 0
+          },
+          "corridor": {
+            "x": 0,
+            "y": 0.02,
+            "width": 1,
+            "height": 0.3
+          }
+        },
+        {
+          "recipeId": "open-house-plant-sway",
+          "assetIds": [
+            "gallery-plant-left",
+            "gallery-plant-right"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          },
+          "overscan": {
+            "x": 0.02,
+            "y": 0.02
+          },
+          "extent": {
+            "x": 0.02,
+            "y": 0.02
+          },
+          "corridor": {
+            "x": 0,
+            "y": 0.55,
+            "width": 1,
+            "height": 0.45
+          }
+        }
+      ]
+    },
+    {
+      "themeId": "gallery-two",
+      "scenePlanId": "scene-v1/gallery-two",
+      "layers": {
+        "basePlate": "gallery-two-base",
+        "header": "gallery-two-header",
+        "frame": "gallery-two-frame",
+        "midground": [
+          "gallery-two-daylight"
+        ],
+        "foreground": [
+          "gallery-two-plant-left",
+          "gallery-two-plant-right"
+        ]
+      },
+      "frame": {
+        "capInsets": {
+          "top": 96,
+          "right": 96,
+          "bottom": 96,
+          "left": 96
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": [
+        {
+          "recipeId": "gallery-two-daylight",
+          "assetIds": [
+            "gallery-two-daylight"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "overscan": {
+            "x": 0.12,
+            "y": 0
+          },
+          "extent": {
+            "x": 0.12,
+            "y": 0
+          },
+          "corridor": {
+            "x": 0,
+            "y": 0.02,
+            "width": 1,
+            "height": 0.3
+          }
+        },
+        {
+          "recipeId": "gallery-two-plant-sway",
+          "assetIds": [
+            "gallery-two-plant-left",
+            "gallery-two-plant-right"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          },
+          "overscan": {
+            "x": 0.02,
+            "y": 0.02
+          },
+          "extent": {
+            "x": 0.02,
+            "y": 0.02
+          },
+          "corridor": {
+            "x": 0,
+            "y": 0.55,
+            "width": 1,
+            "height": 0.45
+          }
+        }
+      ]
+    },
+    {
+      "themeId": "colorful",
+      "scenePlanId": "scene-v1/colorful",
+      "layers": {
+        "basePlate": "prism-base",
+        "header": "prism-header",
+        "frame": "prism-frame",
+        "midground": [
+          "prism-form-violet",
+          "prism-form-coral",
+          "prism-form-teal",
+          "prism-form-warm",
+          "prism-ribbon"
+        ],
+        "foreground": []
+      },
+      "frame": {
+        "capInsets": {
+          "top": 96,
+          "right": 96,
+          "bottom": 96,
+          "left": 96
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": [
+        {
+          "recipeId": "colorful-orbits",
+          "assetIds": [
+            "prism-form-violet",
+            "prism-form-coral",
+            "prism-form-teal",
+            "prism-form-warm"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "overscan": {
+            "x": 0.04,
+            "y": 0.04
+          },
+          "extent": {
+            "x": 0.04,
+            "y": 0.04
+          },
+          "corridor": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "recipeId": "colorful-ribbon-pass",
+          "assetIds": [
+            "prism-ribbon"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "overscan": {
+            "x": 0.16,
+            "y": 0
+          },
+          "extent": {
+            "x": 0.16,
+            "y": 0
+          },
+          "corridor": {
+            "x": 0,
+            "y": 0.34,
+            "width": 1,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "themeId": "techno",
+      "scenePlanId": "scene-v1/techno",
+      "layers": {
+        "basePlate": "forge-base",
+        "header": "forge-header",
+        "frame": "forge-frame",
+        "midground": [
+          "forge-reactor",
+          "forge-conduit-left",
+          "forge-conduit-right",
+          "forge-transport",
+          "forge-foreground"
+        ],
+        "foreground": []
+      },
+      "frame": {
+        "capInsets": {
+          "top": 160,
+          "right": 160,
+          "bottom": 160,
+          "left": 160
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": [
+        {
+          "recipeId": "techno-reactor-breathe",
+          "assetIds": [
+            "forge-reactor"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "overscan": {
+            "x": 0.02,
+            "y": 0.02
+          },
+          "extent": {
+            "x": 0.012,
+            "y": 0.012
+          },
+          "corridor": {
+            "x": 0.28,
+            "y": 0.12,
+            "width": 0.44,
+            "height": 0.58
+          }
+        },
+        {
+          "recipeId": "techno-conduit-pulse",
+          "assetIds": [
+            "forge-conduit-left",
+            "forge-conduit-right"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "overscan": {
+            "x": 0.08,
+            "y": 0.08
+          },
+          "extent": {
+            "x": 1,
+            "y": 0.12
+          },
+          "corridor": {
+            "x": 0,
+            "y": 0.25,
+            "width": 1,
+            "height": 0.42
+          }
+        },
+        {
+          "recipeId": "techno-transport-streak",
+          "assetIds": [
+            "forge-transport"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "overscan": {
+            "x": 0.2,
+            "y": 0.04
+          },
+          "extent": {
+            "x": 1,
+            "y": 0.1
+          },
+          "corridor": {
+            "x": 0,
+            "y": 0.68,
+            "width": 1,
+            "height": 0.16
+          }
+        }
+      ]
+    },
+    {
+      "themeId": "deep-space",
+      "scenePlanId": "scene-v1/deep-space",
+      "layers": {
+        "basePlate": "starfall-base",
+        "header": "starfall-header",
+        "frame": "starfall-frame",
+        "midground": [
+          "starfall-meteor-a",
+          "starfall-parallax-a",
+          "starfall-ring-a",
+          "starfall-ring-b",
+          "starfall-ring-c",
+          "starfall-vessel-a"
+        ],
+        "foreground": []
+      },
+      "frame": {
+        "capInsets": {
+          "top": 96,
+          "right": 96,
+          "bottom": 96,
+          "left": 96
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": [
+        {
+          "recipeId": "deep-space-orbital-rings",
+          "assetIds": [
+            "starfall-ring-a",
+            "starfall-ring-b",
+            "starfall-ring-c"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "overscan": {
+            "x": 0.02,
+            "y": 0.02
+          },
+          "extent": {
+            "x": 0.02,
+            "y": 0.02
+          },
+          "corridor": {
+            "x": 0.18,
+            "y": 0.18,
+            "width": 0.64,
+            "height": 0.62
+          }
+        },
+        {
+          "recipeId": "deep-space-stellar-parallax",
+          "assetIds": [
+            "starfall-parallax-a"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "overscan": {
+            "x": 0.04,
+            "y": 0.04
+          },
+          "extent": {
+            "x": 0.01,
+            "y": 0.01
+          },
+          "corridor": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "recipeId": "deep-space-vessel-passage",
+          "assetIds": [
+            "starfall-vessel-a"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "overscan": {
+            "x": 0.2,
+            "y": 0.04
+          },
+          "extent": {
+            "x": 1,
+            "y": 0.15
+          },
+          "corridor": {
+            "x": 0,
+            "y": 0.08,
+            "width": 1,
+            "height": 0.28
+          }
+        },
+        {
+          "recipeId": "deep-space-meteor",
+          "assetIds": [
+            "starfall-meteor-a"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "overscan": {
+            "x": 0.2,
+            "y": 0.04
+          },
+          "extent": {
+            "x": 1,
+            "y": 0.12
+          },
+          "corridor": {
+            "x": 0,
+            "y": 0.02,
+            "width": 1,
+            "height": 0.22
+          }
+        }
+      ]
+    },
+    {
+      "themeId": "deep-sea",
+      "scenePlanId": "scene-v1/deep-sea",
+      "layers": {
+        "basePlate": "abyssal-base",
+        "header": "abyssal-header",
+        "frame": "abyssal-frame",
+        "midground": [
+          "abyssal-bubble-a",
+          "abyssal-bubble-b",
+          "abyssal-bubble-c",
+          "abyssal-bubble-d",
+          "abyssal-bubble-e",
+          "abyssal-bubble-f",
+          "abyssal-current-a",
+          "abyssal-fish-a",
+          "abyssal-fish-b"
+        ],
+        "foreground": []
+      },
+      "frame": {
+        "capInsets": {
+          "top": 96,
+          "right": 96,
+          "bottom": 96,
+          "left": 96
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": [
+        {
+          "recipeId": "deep-sea-current",
+          "assetIds": [
+            "abyssal-current-a"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "overscan": {
+            "x": 0.08,
+            "y": 0
+          },
+          "extent": {
+            "x": 0.02,
+            "y": 0.01
+          },
+          "corridor": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "recipeId": "deep-sea-fish-passage",
+          "assetIds": [
+            "abyssal-fish-a",
+            "abyssal-fish-b"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "overscan": {
+            "x": 0.2,
+            "y": 0.04
+          },
+          "extent": {
+            "x": 1,
+            "y": 0.12
+          },
+          "corridor": {
+            "x": 0,
+            "y": 0.12,
+            "width": 1,
+            "height": 0.72
+          }
+        },
+        {
+          "recipeId": "deep-sea-bubbles",
+          "assetIds": [
+            "abyssal-bubble-a",
+            "abyssal-bubble-b",
+            "abyssal-bubble-c",
+            "abyssal-bubble-d",
+            "abyssal-bubble-e",
+            "abyssal-bubble-f"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "overscan": {
+            "x": 0.04,
+            "y": 0.16
+          },
+          "extent": {
+            "x": 0.04,
+            "y": 1
+          },
+          "corridor": {
+            "x": 0,
+            "y": 0.18,
+            "width": 1,
+            "height": 0.82
+          }
+        }
+      ]
+    },
+    {
+      "themeId": "fantasy",
+      "scenePlanId": "scene-v1/fantasy",
+      "layers": {
+        "basePlate": "skykeep-base",
+        "header": "skykeep-header",
+        "frame": "skykeep-frame",
+        "midground": [
+          "skykeep-cloud-a",
+          "skykeep-cloud-b",
+          "skykeep-creature-a",
+          "skykeep-fall-a",
+          "skykeep-fall-b",
+          "skykeep-halo-a"
+        ],
+        "foreground": []
+      },
+      "frame": {
+        "capInsets": {
+          "top": 96,
+          "right": 96,
+          "bottom": 96,
+          "left": 96
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": [
+        {
+          "recipeId": "fantasy-cloud-drift",
+          "assetIds": [
+            "skykeep-cloud-a",
+            "skykeep-cloud-b"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "overscan": {
+            "x": 0.08,
+            "y": 0.04
+          },
+          "extent": {
+            "x": 0.02,
+            "y": 0.02
+          },
+          "corridor": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 0.38
+          }
+        },
+        {
+          "recipeId": "fantasy-halo-turn",
+          "assetIds": [
+            "skykeep-halo-a"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "overscan": {
+            "x": 0.02,
+            "y": 0.02
+          },
+          "extent": {
+            "x": 0.02,
+            "y": 0.02
+          },
+          "corridor": {
+            "x": 0.18,
+            "y": 0.04,
+            "width": 0.64,
+            "height": 0.42
+          }
+        },
+        {
+          "recipeId": "fantasy-waterfall-flow",
+          "assetIds": [
+            "skykeep-fall-a",
+            "skykeep-fall-b"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "overscan": {
+            "x": 0.04,
+            "y": 0.08
+          },
+          "extent": {
+            "x": 0.02,
+            "y": 0.04
+          },
+          "corridor": {
+            "x": 0.05,
+            "y": 0.24,
+            "width": 0.9,
+            "height": 0.72
+          }
+        },
+        {
+          "recipeId": "fantasy-creature-passage",
+          "assetIds": [
+            "skykeep-creature-a"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "overscan": {
+            "x": 0.2,
+            "y": 0.04
+          },
+          "extent": {
+            "x": 1,
+            "y": 0.12
+          },
+          "corridor": {
+            "x": 0,
+            "y": 0.04,
+            "width": 1,
+            "height": 0.3
+          }
+        }
+      ]
+    },
+    {
+      "themeId": "nature",
+      "scenePlanId": "scene-v1/nature",
+      "layers": {
+        "basePlate": "wildheart-base",
+        "header": "wildheart-header",
+        "frame": "wildheart-frame",
+        "midground": [
+          "wildheart-branch-a",
+          "wildheart-branch-b",
+          "wildheart-fall-a",
+          "wildheart-fall-b",
+          "wildheart-firefly-a",
+          "wildheart-firefly-b",
+          "wildheart-firefly-c",
+          "wildheart-leaf-a",
+          "wildheart-leaf-b",
+          "wildheart-mist-a",
+          "wildheart-wildlife-a"
+        ],
+        "foreground": []
+      },
+      "frame": {
+        "capInsets": {
+          "top": 96,
+          "right": 96,
+          "bottom": 96,
+          "left": 96
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": [
+        {
+          "recipeId": "nature-branch-sway",
+          "assetIds": [
+            "wildheart-branch-a",
+            "wildheart-branch-b"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 1
+          },
+          "overscan": {
+            "x": 0.04,
+            "y": 0.04
+          },
+          "extent": {
+            "x": 0.02,
+            "y": 0.02
+          },
+          "corridor": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 0.5
+          }
+        },
+        {
+          "recipeId": "nature-waterfall-flow",
+          "assetIds": [
+            "wildheart-fall-a",
+            "wildheart-fall-b"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "overscan": {
+            "x": 0.04,
+            "y": 0.08
+          },
+          "extent": {
+            "x": 0.02,
+            "y": 0.04
+          },
+          "corridor": {
+            "x": 0.05,
+            "y": 0.12,
+            "width": 0.9,
+            "height": 0.72
+          }
+        },
+        {
+          "recipeId": "nature-mist-drift",
+          "assetIds": [
+            "wildheart-mist-a"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "overscan": {
+            "x": 0.12,
+            "y": 0.02
+          },
+          "extent": {
+            "x": 0.06,
+            "y": 0.02
+          },
+          "corridor": {
+            "x": 0,
+            "y": 0.18,
+            "width": 1,
+            "height": 0.62
+          }
+        },
+        {
+          "recipeId": "nature-leaf-drift",
+          "assetIds": [
+            "wildheart-leaf-a",
+            "wildheart-leaf-b"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "overscan": {
+            "x": 0.12,
+            "y": 0.08
+          },
+          "extent": {
+            "x": 0.12,
+            "y": 0.08
+          },
+          "corridor": {
+            "x": 0,
+            "y": 0.08,
+            "width": 1,
+            "height": 0.84
+          }
+        },
+        {
+          "recipeId": "nature-fireflies",
+          "assetIds": [
+            "wildheart-firefly-a",
+            "wildheart-firefly-b",
+            "wildheart-firefly-c"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "overscan": {
+            "x": 0.04,
+            "y": 0.04
+          },
+          "extent": {
+            "x": 0.04,
+            "y": 0.04
+          },
+          "corridor": {
+            "x": 0,
+            "y": 0.12,
+            "width": 1,
+            "height": 0.86
+          }
+        },
+        {
+          "recipeId": "nature-wildlife-passage",
+          "assetIds": [
+            "wildheart-wildlife-a"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "overscan": {
+            "x": 0.2,
+            "y": 0.04
+          },
+          "extent": {
+            "x": 1,
+            "y": 0.12
+          },
+          "corridor": {
+            "x": 0,
+            "y": 0.08,
+            "width": 1,
+            "height": 0.34
+          }
+        }
+      ]
+    },
+    {
+      "themeId": "signal-lattice",
+      "scenePlanId": "scene-v1/signal-lattice",
+      "layers": {
+        "basePlate": "lattice-base",
+        "header": "lattice-header",
+        "frame": "lattice-frame",
+        "midground": [
+          "lattice-instrument-a",
+          "lattice-instrument-b",
+          "lattice-node-a",
+          "lattice-node-b",
+          "lattice-node-c",
+          "lattice-node-d",
+          "lattice-packet-a"
+        ],
+        "foreground": []
+      },
+      "frame": {
+        "capInsets": {
+          "top": 96,
+          "right": 96,
+          "bottom": 96,
+          "left": 96
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": [
+        {
+          "recipeId": "signal-lattice-ring-turn",
+          "assetIds": [
+            "lattice-instrument-a",
+            "lattice-instrument-b"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "overscan": {
+            "x": 0.03,
+            "y": 0.03
+          },
+          "extent": {
+            "x": 0.02,
+            "y": 0.02
+          },
+          "corridor": {
+            "x": 0.08,
+            "y": 0.08,
+            "width": 0.84,
+            "height": 0.72
+          }
+        },
+        {
+          "recipeId": "signal-lattice-node-pulse",
+          "assetIds": [
+            "lattice-node-a",
+            "lattice-node-b",
+            "lattice-node-c",
+            "lattice-node-d"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "overscan": {
+            "x": 0.04,
+            "y": 0.04
+          },
+          "extent": {
+            "x": 0.04,
+            "y": 0.04
+          },
+          "corridor": {
+            "x": 0,
+            "y": 0.08,
+            "width": 1,
+            "height": 0.84
+          }
+        },
+        {
+          "recipeId": "signal-lattice-data-pass",
+          "assetIds": [
+            "lattice-packet-a"
+          ],
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "overscan": {
+            "x": 0.2,
+            "y": 0.04
+          },
+          "extent": {
+            "x": 1,
+            "y": 0.12
+          },
+          "corridor": {
+            "x": 0,
+            "y": 0.18,
+            "width": 1,
+            "height": 0.62
+          }
+        }
+      ]
+    },
+    {
+      "themeId": "bathysphere",
+      "scenePlanId": "scene-v1/bathysphere",
+      "layers": {
+        "basePlate": "bathysphere-environment-v2",
+        "header": null,
+        "frame": null,
+        "midground": [
+          "bathysphere-jellyfish-v2"
+        ],
+        "foreground": []
+      },
+      "frame": {
+        "capInsets": {
+          "top": 96,
+          "right": 96,
+          "bottom": 96,
+          "left": 96
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": []
+    },
+    {
+      "themeId": "moonlit-archive",
+      "scenePlanId": "scene-v1/moonlit-archive",
+      "layers": {
+        "basePlate": "archive-environment-v2",
+        "header": null,
+        "frame": null,
+        "midground": [
+          "archive-astrolabe-v2",
+          "archive-page-v2"
+        ],
+        "foreground": []
+      },
+      "frame": {
+        "capInsets": {
+          "top": 96,
+          "right": 96,
+          "bottom": 96,
+          "left": 96
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": []
+    },
+    {
+      "themeId": "living-canopy",
+      "scenePlanId": "scene-v1/living-canopy",
+      "layers": {
+        "basePlate": "canopy-environment-v2",
+        "header": null,
+        "frame": null,
+        "midground": [
+          "canopy-foliage-v2"
+        ],
+        "foreground": []
+      },
+      "frame": {
+        "capInsets": {
+          "top": 96,
+          "right": 96,
+          "bottom": 96,
+          "left": 96
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": []
+    },
+    {
+      "themeId": "living-canopy-cinematic",
+      "scenePlanId": "scene-v1/living-canopy-cinematic",
+      "layers": {
+        "basePlate": "canopy-cinematic-environment-v1",
+        "header": null,
+        "frame": null,
+        "midground": [
+          "canopy-cinematic-foliage-v1"
+        ],
+        "foreground": []
+      },
+      "frame": {
+        "capInsets": {
+          "top": 96,
+          "right": 96,
+          "bottom": 96,
+          "left": 96
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": []
+    },
+    {
+      "themeId": "aurora-falls-cinematic",
+      "scenePlanId": "scene-v1/aurora-falls-cinematic",
+      "layers": {
+        "basePlate": "aurora-falls-environment-v1",
+        "header": null,
+        "frame": null,
+        "midground": [],
+        "foreground": []
+      },
+      "frame": {
+        "capInsets": {
+          "top": 96,
+          "right": 96,
+          "bottom": 96,
+          "left": 96
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": []
+    },
+    {
+      "themeId": "solstice",
+      "scenePlanId": "scene-v1/solstice",
+      "layers": {
+        "basePlate": "solstice-scene-master",
+        "header": null,
+        "frame": null,
+        "midground": [],
+        "foreground": []
+      },
+      "frame": {
+        "capInsets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": []
+    },
+    {
+      "themeId": "orbital",
+      "scenePlanId": "scene-v1/orbital",
+      "layers": {
+        "basePlate": "orbital-scene-master",
+        "header": null,
+        "frame": null,
+        "midground": [],
+        "foreground": []
+      },
+      "frame": {
+        "capInsets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": []
+    },
+    {
+      "themeId": "studio",
+      "scenePlanId": "scene-v1/studio",
+      "layers": {
+        "basePlate": "studio-scene-master",
+        "header": null,
+        "frame": null,
+        "midground": [],
+        "foreground": []
+      },
+      "frame": {
+        "capInsets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": []
+    },
+    {
+      "themeId": "voltage",
+      "scenePlanId": "scene-v1/voltage",
+      "layers": {
+        "basePlate": "voltage-scene-master",
+        "header": null,
+        "frame": null,
+        "midground": [],
+        "foreground": []
+      },
+      "frame": {
+        "capInsets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": []
+    },
+    {
+      "themeId": "stillwater",
+      "scenePlanId": "scene-v1/stillwater",
+      "layers": {
+        "basePlate": "stillwater-scene-master",
+        "header": null,
+        "frame": null,
+        "midground": [],
+        "foreground": []
+      },
+      "frame": {
+        "capInsets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": []
+    },
+    {
+      "themeId": "playhouse",
+      "scenePlanId": "scene-v1/playhouse",
+      "layers": {
+        "basePlate": "playhouse-scene-master",
+        "header": null,
+        "frame": null,
+        "midground": [],
+        "foreground": []
+      },
+      "frame": {
+        "capInsets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": []
+    },
+    {
+      "themeId": "regatta",
+      "scenePlanId": "scene-v1/regatta",
+      "layers": {
+        "basePlate": "regatta-scene-master",
+        "header": null,
+        "frame": null,
+        "midground": [],
+        "foreground": []
+      },
+      "frame": {
+        "capInsets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": []
+    },
+    {
+      "themeId": "rainwild",
+      "scenePlanId": "scene-v1/rainwild",
+      "layers": {
+        "basePlate": "rainwild-scene-master",
+        "header": null,
+        "frame": null,
+        "midground": [],
+        "foreground": []
+      },
+      "frame": {
+        "capInsets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": []
+    },
+    {
+      "themeId": "edition",
+      "scenePlanId": "scene-v1/edition",
+      "layers": {
+        "basePlate": "edition-scene-master",
+        "header": null,
+        "frame": null,
+        "midground": [],
+        "foreground": []
+      },
+      "frame": {
+        "capInsets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": []
+    },
+    {
+      "themeId": "spellbound",
+      "scenePlanId": "scene-v1/spellbound",
+      "layers": {
+        "basePlate": "spellbound-scene-master",
+        "header": null,
+        "frame": null,
+        "midground": [],
+        "foreground": []
+      },
+      "frame": {
+        "capInsets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": []
+    },
+    {
+      "themeId": "mixtape",
+      "scenePlanId": "scene-v1/mixtape",
+      "layers": {
+        "basePlate": "mixtape-scene-master",
+        "header": null,
+        "frame": null,
+        "midground": [],
+        "foreground": []
+      },
+      "frame": {
+        "capInsets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": []
+    },
+    {
+      "themeId": "patchwork",
+      "scenePlanId": "scene-v1/patchwork",
+      "layers": {
+        "basePlate": "patchwork-scene-master",
+        "header": null,
+        "frame": null,
+        "midground": [],
+        "foreground": []
+      },
+      "frame": {
+        "capInsets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": []
+    },
+    {
+      "themeId": "jarvis",
+      "scenePlanId": "scene-v1/jarvis",
+      "layers": {
+        "basePlate": "jarvis-scene-master",
+        "header": null,
+        "frame": null,
+        "midground": [],
+        "foreground": []
+      },
+      "frame": {
+        "capInsets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": []
+    }
+  ]
+}

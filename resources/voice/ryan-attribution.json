@@ -1,0 +1,9 @@
+{
+  "name": "Ryan (high)",
+  "publisher": "rhasspy/piper-voices",
+  "source": "https://huggingface.co/rhasspy/piper-voices/tree/217ddc79818708b078d0d14a8fae9608b9d77141/en/en_US/ryan/high",
+  "dataset": "RyanSpeech",
+  "datasetUrl": "https://www.kaggle.com/datasets/roholazandie/ryanspeech",
+  "datasetLicense": "CC BY-NC-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+}

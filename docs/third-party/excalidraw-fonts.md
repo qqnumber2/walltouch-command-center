@@ -1,0 +1,13 @@
+# Excalidraw drawing fonts
+
+The 234 WOFF2 files under `src/renderer/public/excalidraw/fonts` are unmodified copies of the fonts in the project's installed `@excalidraw/excalidraw` **0.18.1** package, `dist/prod/fonts`. They total 13,107,068 bytes. The families are Assistant, Cascadia, ComicShanns, Excalifont, Liberation, Lilita, Nunito, Virgil, and Xiaolai.
+
+This follows Excalidraw's [official self-hosting instructions](https://docs.excalidraw.com/docs/@excalidraw/excalidraw/installation). The default CDN lookup is unsuitable for an offline home whiteboard. `BoardCanvas.tsx` sets `EXCALIDRAW_ASSET_PATH` before initializing the font registry; Vite copies the public files to the renderer output.
+
+Pinned upstream source: [Excalidraw v0.18.1 fonts](https://github.com/excalidraw/excalidraw/tree/v0.18.1/packages/excalidraw/fonts). The package's [MIT license](https://github.com/excalidraw/excalidraw/blob/v0.18.1/LICENSE) does not substitute for separate font-family licenses. [FONT-NOTICES.txt](../../src/renderer/public/excalidraw/FONT-NOTICES.txt) contains attribution, exact source URLs, and full license texts covering all nine bundled families. Vite copies that notice file alongside the public fonts into the renderer output.
+
+The notices were collected September 8, 2026 from official upstream repositories and Fedora's historical Red Hat license record. A representative shipped WOFF2 name table was decoded for each family to verify its version and embedded copyright/license metadata. Assistant (4 files), Cascadia (1), Excalifont (7), Lilita (2), Nunito (5), Virgil (1), and Xiaolai (209) use SIL OFL 1.1. ComicShanns (4) uses MIT; its notice retains all five contributors named by the pinned Excalidraw source.
+
+**Remaining public-distribution requirement:** the single Liberation Sans font is version **1.05**, with embedded Ascender 2007 attribution. It is the legacy **GPL version 2 with Red Hat exceptions** font, not the OFL-licensed version 2 family. The notices include Fedora's historical 2007 agreement and the complete GPL version 2, but the exact corresponding source for this legacy font has not been collected or verified. Notices alone do not satisfy the applicable source-distribution requirements. This work produces a local unsigned personal-use installer; the font files have not been pushed or publicly distributed. Resolve the legacy font's source-distribution requirements before public distribution.
+
+On September 8, 2026, all 234 files in both the source public directory and the release renderer output were checked by SHA-256 against their installed-package originals. No font conversion, subsetting, or modification was performed.

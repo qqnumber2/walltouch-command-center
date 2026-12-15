@@ -1,0 +1,150 @@
+/* Approved Stillwater: the live foreground leaves the pond open. */
+.purpose-stillwater .purpose-brand { left: 5.5%; top: 3.1%; flex-direction: column; gap: 1.3cqw; }
+.purpose-stillwater .purpose-brand > svg { width: 5.2cqw; height: 5.2cqw; stroke: transparent; background: url("../../../../assets/themes/stillwater/clock-enso.png") center / contain no-repeat; }
+.purpose-stillwater .purpose-brand strong { font: 400 2cqw/1.2 "WallTouch Cormorant Garamond", Georgia, serif; letter-spacing: .36em; }
+.purpose-stillwater .purpose-brand small { margin-top: .5cqw; font: 1.55cqw/1.35 "WallTouch Manrope", sans-serif; }
+.purpose-stillwater .purpose-clock-slot { left: 56.5%; top: 3.5%; width: 39%; height: 22.3%; }
+.purpose-stillwater .purpose-clock.purpose-clock-stillwater .purpose-clock-time { top: 26%; font-size: 32cqw; letter-spacing: -.06em; }
+.purpose-stillwater .purpose-clock-time small { font-size: .26em; letter-spacing: -.025em; }
+.purpose-stillwater .purpose-clock-stillwater .purpose-clock-date { left: -131%; top: 36%; width: 90%; max-width: 90%; font: 7.1cqw/1.2 "WallTouch Cormorant Garamond", Georgia, serif; }
+.purpose-stillwater .concept-weather { left: 60%; top: 17.1%; width: 32%; height: 12.5%; }
+.purpose-stillwater .concept-weather-current { flex-basis: 45%; align-content: start; padding-bottom: 1.6cqw; }
+.purpose-stillwater .concept-weather-current > :is(.today-weather-artwork,.concept-weather-image) { width: 6.2cqw; height: 6.2cqw; left: 18%; top: 0; }
+.purpose-stillwater .concept-weather-current > :is(.concept-temperature,.concept-conditions) { margin-left: 40%; }
+.purpose-stillwater .concept-temperature { font: 5.8cqw/1 "WallTouch Cormorant Garamond", Georgia, serif; }
+.purpose-stillwater .concept-conditions { font: 1.8cqw/1.2 "WallTouch Manrope", sans-serif; white-space: nowrap; margin-top: .4cqw; }
+.purpose-stillwater .concept-forecast { padding-top: 1.4cqw; border-top: 1px solid #e4dec48c; }
+.purpose-stillwater .concept-forecast > button { gap: .7cqw; font: 1.65cqw/1.2 "WallTouch Cormorant Garamond", Georgia, serif; border-color: #e4dec491; }
+.purpose-stillwater .concept-forecast > button > span { opacity: 1; }
+.purpose-stillwater .concept-forecast :is(.today-weather-artwork,.concept-weather-image) { width: 4.7cqw; height: 4.7cqw; }
+.purpose-stillwater .concept-forecast strong { font: 1.8cqw/1.2 "WallTouch Manrope", sans-serif; }
+.purpose-stillwater .purpose-motto.stillwater-reference-motto { left: 5.5%; top: 17.1%; margin: 0; padding-top: 1.7cqw; font: 2.3cqw/1.1 "WallTouch Cormorant Garamond", Georgia, serif; }
+.purpose-stillwater .stillwater-reference-motto::before { content: ""; position: absolute; left: 0; top: 0; width: 4cqw; border-top: 2px solid #eee9d6; }
+.purpose-stillwater .purpose-calendar.reference-calendar { left: 5.5%; top: 27.9%; width: 50%; height: 20.5%; padding: 0; background: none; border: 0; }
+.purpose-stillwater .reference-calendar-heading { display: flex; align-items: center; margin: 0 0 2cqw; }
+.purpose-stillwater .reference-calendar-heading :is(h2,button) { margin: 0; font: 4.5cqw/1.1 "WallTouch Cormorant Garamond", Georgia, serif; text-align: left; }
+.purpose-stillwater .reference-calendar-heading button { display: inline-flex; align-items: center; gap: .4cqw; margin-left: auto; min-height: 44px; font: 1.8cqw/1.3 "WallTouch Manrope", sans-serif; }
+.purpose-stillwater .reference-calendar-heading button svg { width: 2cqw; height: 2cqw; }
+.purpose-stillwater .reference-calendar-events { position: relative; display: flex; flex-direction: column; gap: 1cqw; max-height: 22cqw; overflow-y: auto; border-left: 1px solid #d7d3bb; margin-left: 1cqw; }
+.purpose-stillwater .reference-event { position: relative; display: grid; grid-template-columns: 9cqw minmax(0,1fr); align-items: start; gap: 1.3cqw; flex-shrink: 0; width: 100%; min-height: 9cqw; padding: 1.1cqw 1cqw 1.1cqw 3.5cqw; text-align: left; border: 0; background: none; color: inherit; }
+.purpose-stillwater .reference-event::before { content: ""; position: absolute; top: 2.3cqw; left: -.85cqw; width: 1.65cqw; height: 1.65cqw; border: 2px solid #f5f2df; border-radius: 50%; background: #142421; }
+.purpose-stillwater .reference-event:first-child::before { background: #fff2d7; box-shadow: 0 0 1.7cqw #fd954b; }
+.purpose-stillwater .reference-event-time { padding-top: .3cqw; white-space: nowrap; font: 1.85cqw/1.4 "WallTouch Manrope", sans-serif; }
+.purpose-stillwater .reference-event-copy { display: flex; flex-direction: column; min-width: 0; gap: .5cqw; }
+.purpose-stillwater .reference-event-copy strong { font: 3.1cqw/1.05 "WallTouch Cormorant Garamond", Georgia, serif; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.purpose-stillwater .reference-event-copy small { font: 1.9cqw/1.3 "WallTouch Manrope", sans-serif; opacity: .8; }
+.purpose-stillwater .reference-calendar-plan { display: inline-flex; align-items: center; justify-content: center; gap: 1.8cqw; min-height: 5.9cqw; margin: 2cqw 0 0 7.2cqw; padding: 0 3cqw; border-radius: 5cqw; background: #b43720e8; color: #fff2de; font: 2.35cqw/1.2 "WallTouch Cormorant Garamond", Georgia, serif; }
+.purpose-stillwater .reference-calendar-plan svg { width: 2.7cqw; height: 2.7cqw; }
+.purpose-stillwater .purpose-task-slot { left: 67%; top: 34.1%; width: 27%; height: 16%; }
+.purpose-stillwater .today-task-list { display: flex; flex-direction: column; height: 100%; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; color: inherit; }
+.purpose-stillwater .today-task-list .today-module-heading { flex-shrink: 0; min-height: 4cqw; margin: 0 0 1.5cqw; font: 3.4cqw/1.1 "WallTouch Cormorant Garamond", Georgia, serif; }
+.purpose-stillwater .today-task-list .today-module-heading svg { display: none; }
+.purpose-stillwater .today-task-list .today-dense-rows { overflow-y: auto; }
+.purpose-stillwater .today-task-row { display: grid; grid-template-columns: 4.8cqw minmax(0,1fr); gap: 1cqw; min-height: 7.5cqw; border: 0; }
+.purpose-stillwater .today-task-toggle { padding: 0; align-self: start; min-height: 4.8cqw; }
+.purpose-stillwater .today-task-toggle svg { width: 3.6cqw; height: 3.6cqw; stroke-width: 1.3; }
+.purpose-stillwater .today-task-toggle[aria-pressed="true"] svg { padding: .4cqw; border-radius: 50%; background: #ece4c7; color: #182520; stroke-width: 2.5; }
+.purpose-stillwater .today-task-list .today-dense-action { padding: .4cqw 0; align-self: start; min-height: 4.8cqw; }
+.purpose-stillwater .today-task-list .today-entry-copy strong { font: 2.1cqw/1.3 "WallTouch Manrope", sans-serif; white-space: normal; }
+.purpose-stillwater .today-task-list .today-entry-copy small { font: 1.7cqw/1.35 "WallTouch Manrope", sans-serif; }
+.purpose-stillwater .today-task-row[data-task-completed] .today-entry-copy strong { text-decoration: line-through; }
+.purpose-stillwater .stillwater-add-task { position: absolute; right: 0; top: -.3cqw; width: 4.8cqw; height: 4.8cqw; }
+.purpose-stillwater .stillwater-add-task svg { width: 3cqw; height: 3cqw; stroke-width: 1.4; }
+.purpose-stillwater .today-task-list .today-compact-state[data-state-tone="quiet"] { display: none; }
+.purpose-stillwater .today-task-list .today-compact-state { font: 1.5cqw/1.3 "WallTouch Manrope", sans-serif; }
+.purpose-stillwater .stillwater-reference-tasks:has([data-home-task-controls]) > .stillwater-add-task { display: none; }
+.purpose-stillwater .home-tasks-toolbar { flex: 0 0 5cqw; gap: 0; padding: 0; margin-bottom: 1.2cqw; border: 0; }
+.purpose-stillwater .home-tasks-heading-icon { display: none; }
+.purpose-stillwater .today-task-mode-picker { width: auto; min-height: 4.8cqw; padding: 0; margin: 0; border: 0; background: none; font: 3.4cqw/1.1 "WallTouch Cormorant Garamond", Georgia, serif; }
+.purpose-stillwater .home-task-add { margin-left: auto; width: 4.8cqw; padding: 0; }
+.purpose-stillwater .home-task-add svg { width: 3cqw; height: 3cqw; }
+.purpose-stillwater .home-task-row { min-height: 7.5cqw; gap: 1cqw; border: 0; }
+.purpose-stillwater .home-task-check { width: 4.8cqw; min-height: 4.8cqw; padding: 0; align-self: start; }
+.purpose-stillwater .home-task-check svg { width: 3.6cqw; height: 3.6cqw; stroke-width: 1.3; }
+.purpose-stillwater .home-task-check[aria-pressed="true"] svg { padding: .4cqw; border-radius: 50%; background: #ece4c7; color: #182520; stroke-width: 2.5; }
+.purpose-stillwater .home-task-copy { min-height: 4.8cqw; padding: .4cqw 0; gap: .4cqw; align-self: start; }
+.purpose-stillwater .home-task-copy strong { font: 2.1cqw/1.3 "WallTouch Manrope", sans-serif; }
+.purpose-stillwater .home-task-copy small { display: block; font: 1.7cqw/1.35 "WallTouch Manrope", sans-serif; }
+.purpose-stillwater .home-tasks-footer { border: 0; min-height: 3cqw; font-size: 1.3cqw; }
+.purpose-stillwater .home-tasks-view-all { min-height: 3cqw; font-size: 1.3cqw; }
+.purpose-stillwater .purpose-lighting-slot { left: 1.4%; top: 73.2%; width: 97.2%; height: 6.3%; }
+.purpose-stillwater .concept-lighting { position: relative; inset: auto; display: flex; align-items: center; gap: 2cqw; width: 100%; height: 100%; padding: 1.2cqw 4.5cqw; border: 1px solid #c1d2bd80; border-radius: 8cqw; background: linear-gradient(110deg,#0f2423dc,#283129b8); box-shadow: inset 0 1px 1px #e4e1c64d; backdrop-filter: blur(14px); color: #f3eedb; }
+.purpose-stillwater .concept-atmosphere-title { flex-basis: 15%; font: 1.75cqw/1.35 "WallTouch Manrope", sans-serif !important; letter-spacing: 0; text-transform: lowercase; }
+.purpose-stillwater .concept-atmosphere-title::first-letter { text-transform: uppercase; }
+.purpose-stillwater .concept-scenes { flex: 0 1 31%; gap: 1cqw; }
+.purpose-stillwater .concept-scene-action > span { width: 4cqw; height: 4cqw; border: 0; box-shadow: none; }
+.purpose-stillwater .concept-scene-action:first-child { border-radius: 50%; background: radial-gradient(ellipse,#ebdb9430,transparent 75%); }
+.purpose-stillwater .concept-scene-action svg { width: 3.5cqw; height: 3.5cqw; stroke-width: 1.4; }
+.purpose-stillwater .concept-scene-action small { font: 1.6cqw/1.25 "WallTouch Manrope", sans-serif; }
+.purpose-stillwater .concept-scene-action[aria-label="All lights off"] { display: none; }
+.purpose-stillwater .concept-room-control { flex: 1; align-self: center; padding: 0 0 0 4.6cqw; border-color: #bfcab67a; }
+.purpose-stillwater .concept-room-control select { min-height: 2.6cqw; font-size: 1.25cqw; opacity: .78; }
+.purpose-stillwater .concept-room-control label { gap: 1.8cqw; }
+.purpose-stillwater .concept-room-control label svg { width: 3.7cqw; height: 3.7cqw; color: #f3eedb; flex-shrink: 0; }
+.purpose-stillwater .concept-room-control input { min-width: 0; width: 100%; }
+.purpose-stillwater .concept-room-control input::-webkit-slider-runnable-track { height: 1.15cqw; border: 1px solid #becbbb80; border-radius: 1cqw; background: linear-gradient(to right,#bbcabc 0 var(--concept-range-progress),#0f1c1866 var(--concept-range-progress) 100%); }
+.purpose-stillwater .concept-room-control input::-webkit-slider-thumb { width: 2.7cqw; height: 2.7cqw; margin-top: -.9cqw; background: #fff5e4; border: 0; box-shadow: none; }
+.purpose-stillwater .concept-room-control output { font: 2.35cqw/1.2 "WallTouch Cormorant Garamond", Georgia, serif; }
+.purpose-stillwater .purpose-music-slot { left: 5%; top: 81%; width: 91%; height: 5.9%; }
+.purpose-stillwater .concept-media { gap: 1.8cqw; padding: 0; background: #05171135; border: 0; }
+.purpose-stillwater .concept-media[data-reference-instrument="stillwater"] .concept-media-open { gap: 2.8cqw; padding-bottom: 1cqw; }
+.purpose-stillwater .concept-media-open :is(img,.concept-album-empty) { flex-basis: 10cqw; width: 10cqw; height: 10cqw; border: 1px solid #c9d1b65e; border-radius: 1cqw; }
+.purpose-stillwater .concept-media-open strong { font: 2.05cqw/1.35 "WallTouch Manrope", sans-serif; }
+.purpose-stillwater .concept-media-open small { font: 1.5cqw/1.3 "WallTouch Manrope", sans-serif; }
+.purpose-stillwater .concept-transport { gap: 1.1cqw; }
+.purpose-stillwater .concept-transport .concept-play { width: 6.8cqw; height: 6.8cqw; color: #d4e6d7; }
+.purpose-stillwater .concept-transport svg { width: 2.7cqw; height: 2.7cqw; }
+.purpose-stillwater .concept-volume { width: 18%; gap: 1.6cqw; }
+.purpose-stillwater .concept-volume > svg { width: 2.8cqw; flex-shrink: 0; }
+.purpose-stillwater .concept-volume input { min-width: 0; width: 100%; accent-color: #bbdbd2; }
+.purpose-stillwater .concept-media[data-reference-instrument="stillwater"] .concept-media-progress { left: 13cqw; top: auto; bottom: 12%; width: 28%; }
+.purpose-stillwater .concept-media[data-reference-instrument="stillwater"] .concept-media-progress progress { height: .35cqw; accent-color: #bbdbd2; }
+.purpose-stillwater .concept-media-progress progress::-webkit-progress-bar { background: #c0d1c14d; }
+.purpose-stillwater .concept-media-progress progress::-webkit-progress-value { background: #bbdbd2; }
+.purpose-stillwater .concept-media[data-reference-instrument="stillwater"] .concept-media-progress small { display: none; }
+
+@media (max-width: 620px) {
+  .purpose-stillwater .purpose-brand { flex-direction: row; }
+  .purpose-stillwater .purpose-clock-slot { left: auto; top: auto; width: 100%; height: 270px; }
+  .purpose-stillwater .purpose-clock-stillwater .purpose-clock-date { left: 0; top: 95%; width: 100%; max-width: none; text-align: center; font-size: 20px; }
+  .purpose-stillwater .concept-weather { position: relative; inset: auto; width: 100%; height: 220px; margin-top: 20px; }
+  .purpose-stillwater .concept-weather-current > :is(.today-weather-artwork,.concept-weather-image) { width: 80px; height: 80px; }
+  .purpose-stillwater .concept-temperature { font-size: 46px; }
+  .purpose-stillwater .concept-conditions { font-size: 16px; }
+  .purpose-stillwater .concept-forecast > button, .purpose-stillwater .concept-forecast strong { font-size: 14px; }
+  .purpose-stillwater .purpose-calendar.reference-calendar, .purpose-stillwater .purpose-task-slot, .purpose-stillwater .purpose-lighting-slot, .purpose-stillwater .purpose-music-slot { position: relative; inset: auto; width: 100%; height: auto; min-height: 0; }
+  .purpose-stillwater .reference-calendar-heading :is(h2,button) { font-size: 32px; }
+  .purpose-stillwater .reference-calendar-heading button { font-size: 14px; }
+  .purpose-stillwater .reference-calendar-heading button svg { width: 18px; height: 18px; }
+  .purpose-stillwater .reference-calendar-events { max-height: 240px; }
+  .purpose-stillwater .reference-event { grid-template-columns: 80px minmax(0,1fr); min-height: 76px; padding: 12px; }
+  .purpose-stillwater .reference-event-time, .purpose-stillwater .reference-event-copy small { font-size: 14px; }
+  .purpose-stillwater .reference-event-copy strong { font-size: 24px; }
+  .purpose-stillwater .reference-calendar-plan { min-height: 48px; font-size: 20px; padding: 0 20px; }
+  .purpose-stillwater .today-task-list .today-module-heading { font-size: 28px; }
+  .purpose-stillwater .today-task-list .today-dense-rows { max-height: 290px; }
+  .purpose-stillwater .today-task-row { grid-template-columns: 44px minmax(0,1fr); min-height: 64px; }
+  .purpose-stillwater .today-task-toggle svg { width: 28px; height: 28px; }
+  .purpose-stillwater .today-task-list .today-entry-copy strong { font-size: 17px; }
+  .purpose-stillwater .today-task-list .today-entry-copy small { font-size: 14px; }
+  .purpose-stillwater .today-task-mode-picker { font-size: 28px; }
+  .purpose-stillwater .home-task-row { min-height: 64px; }
+  .purpose-stillwater .home-task-check svg { width: 28px; height: 28px; }
+  .purpose-stillwater .home-task-copy strong { font-size: 17px; }
+  .purpose-stillwater .home-task-copy small { font-size: 14px; }
+  .purpose-stillwater .stillwater-add-task { width: 44px; height: 44px; }
+  .purpose-stillwater .stillwater-add-task svg { width: 26px; height: 26px; }
+  .purpose-stillwater .concept-lighting { min-height: 150px; padding: 14px; flex-wrap: wrap; gap: 12px; border-radius: 24px; }
+  .purpose-stillwater .concept-atmosphere-title { font-size: 14px !important; flex-basis: 25%; }
+  .purpose-stillwater .concept-scenes { flex-basis: 60%; }
+  .purpose-stillwater .concept-scene-action small { font-size: 14px; }
+  .purpose-stillwater .concept-room-control { flex-basis: 100%; padding: 0; border: 0; }
+  .purpose-stillwater .concept-room-control select { font-size: 13px; min-height: 32px; }
+  .purpose-stillwater .concept-room-control output { font-size: 22px; }
+  .purpose-stillwater .concept-media { min-height: 135px; flex-wrap: wrap; gap: 10px; }
+  .purpose-stillwater .concept-media-open { flex-basis: 62%; }
+  .purpose-stillwater .concept-media-open strong { font-size: 16px; }
+  .purpose-stillwater .concept-media-open small { font-size: 12px; }
+  .purpose-stillwater .concept-volume { display: flex; margin-left: auto; width: 48%; }
+  .purpose-stillwater .concept-media[data-reference-instrument="stillwater"] .concept-media-progress { left: 0; bottom: 14%; width: 42%; }
+}

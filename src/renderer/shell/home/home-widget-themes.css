@@ -1,0 +1,58 @@
+/* Reuse each authored Home's bundled typefaces; customization changes arrangement,
+   not the theme's typography or visual identity. */
+.home-widgets-host { --widget-clock-family: "WallTouch Manrope", sans-serif; --widget-body-family: "WallTouch Manrope", sans-serif; --widget-heading-family: var(--widget-clock-family); --widget-clock-weight: 400; }
+.home-widgets-host .widget-home, .home-widgets-host .home-widget-card .today-module { font-family: var(--widget-body-family); }
+.home-widgets-host .home-widget-card .today-module-heading { font-family: var(--widget-heading-family); }
+.home-widgets-host:is([data-widget-theme="open-house"], [data-widget-theme="gallery-two"], [data-widget-theme="bathysphere"]) { --widget-clock-family: "WallTouch Barlow Condensed", sans-serif; }
+.home-widgets-host[data-widget-theme="gallery-two"] { --widget-clock-weight: 200; }
+.home-widgets-host[data-widget-theme="colorful"] { --widget-clock-family: "WallTouch Inter", sans-serif; --widget-body-family: "WallTouch Inter", sans-serif; --widget-clock-weight: 600; }
+.home-widgets-host:is([data-widget-theme="techno"], [data-widget-theme="signal-lattice"], [data-widget-theme="deep-sea"]) { --widget-clock-family: "WallTouch Space Grotesk", sans-serif; --widget-body-family: "WallTouch Space Grotesk", sans-serif; }
+.home-widgets-host[data-widget-theme="signal-lattice"] { --widget-clock-weight: 300; }
+.home-widgets-host[data-widget-theme="deep-space"] { --widget-clock-weight: 320; --widget-body-family: "WallTouch Space Grotesk", sans-serif; }
+.home-widgets-host[data-widget-theme="bathysphere"] { --widget-body-family: "WallTouch Space Grotesk", sans-serif; }
+.home-widgets-host:is([data-widget-theme="fantasy"], [data-widget-theme="nature"], [data-widget-theme="moonlit-archive"], :is([data-widget-theme="living-canopy"], [data-widget-theme="living-canopy-cinematic"], [data-widget-theme="aurora-falls-cinematic"])) { --widget-clock-family: "WallTouch Cormorant Garamond", Georgia, serif; }
+.home-widgets-host:is([data-widget-theme="living-canopy"], [data-widget-theme="living-canopy-cinematic"], [data-widget-theme="aurora-falls-cinematic"]) { --widget-clock-weight: 420; }
+.home-widgets-host:is([data-widget-theme="techno"], [data-widget-theme="signal-lattice"]) .home-widget-card { border-radius: 12px; border-color: color-mix(in srgb, var(--wt-primary) 45%, transparent); box-shadow: inset 0 1px 0 color-mix(in srgb, var(--wt-primary) 25%, transparent), 0 10px 30px #0002; }
+.home-widgets-host:is([data-widget-theme="fantasy"], [data-widget-theme="moonlit-archive"]) .home-widget-card { border-radius: 10px 28px 28px 10px; border-left: 3px solid color-mix(in srgb, var(--wt-secondary) 65%, transparent); }
+.home-widgets-host[data-widget-theme="bathysphere"] .home-widget-card { border-color: color-mix(in srgb, var(--wt-secondary) 55%, transparent); }
+.home-widgets-host[data-widget-theme="deep-space"] .home-widget-card { border-color: color-mix(in srgb, var(--wt-primary) 38%, transparent); box-shadow: inset 0 1px 0 #aadaff26, 0 6px 24px #052c4638; }
+.home-widgets-host[data-widget-theme="colorful"] .home-widget-card { border-radius: 22px; border-color: color-mix(in srgb, var(--wt-secondary) 25%, transparent); }
+.home-widgets-host:is([data-widget-theme="colorful"], [data-widget-theme="open-house"], [data-widget-theme="gallery-two"]) .home-widget-card:is([data-home-widget="clock"], [data-home-widget="weather"]) { text-shadow: none; }
+/* These compositions paint their own environment instead of relying on the
+   stage's decoded base. Keep that same art when their content becomes a grid. */
+.home-widgets-host:is([data-widget-theme="open-house"], [data-widget-theme="gallery-two"], [data-widget-theme="colorful"], [data-widget-theme="deep-space"]) .widget-home { background-position: center top; background-size: cover; background-repeat: no-repeat; }
+.home-widgets-host[data-widget-theme="open-house"] .widget-home { background-image: linear-gradient(#20180f38, #20180f55), url("../../assets/themes/open-house/gallery-environment.webp"); }
+.home-widgets-host[data-widget-theme="gallery-two"] .widget-home { background-image: linear-gradient(#20180f38, #20180f55), url("../../assets/themes/gallery-two/gallery-environment.webp"); }
+.home-widgets-host[data-widget-theme="colorful"] .widget-home { background-image: linear-gradient(#fff7f838, #fff8f18f), url("../../assets/themes/colorful/daybook-environment.webp"); }
+/* Prism's illustration stays bright at night. Its Home content keeps dark ink
+   and light glass instead of inheriting white text from the settings palette. */
+.home-widgets-host[data-widget-theme="colorful"] .widget-home { --wt-surfaceText: #3f2569; --wt-mutedText: #685b7c; --wt-surface: #fff9f5; --wt-surfaceElevated: #f2eafa; color: var(--wt-surfaceText); }
+.home-widgets-host[data-widget-theme="deep-space"] .widget-home { background-image: linear-gradient(#01070f2e, #01070f60), url("../../assets/themes/deep-space/starfall-environment.webp"); }
+.home-widgets-host:is([data-widget-theme="open-house"], [data-widget-theme="gallery-two"]) .widget-home { color: #f8f2e8; }
+.home-widgets-host:is([data-widget-theme="open-house"], [data-widget-theme="gallery-two"]) .home-widget-card:not([data-home-widget="clock"]):not([data-home-widget="weather"]) { background: rgb(49 43 35 / 34%); border-color: rgb(244 231 201 / 24%); }
+@media (forced-colors: none) {
+  .home-widgets-host:is([data-widget-theme="open-house"], [data-widget-theme="gallery-two"]) .home-widget-card { text-shadow: 0 1px 3px rgb(24 15 10 / 65%); }
+}
+/* Purpose theme grids retain the authored scenery and material identity. */
+.home-widgets-host:is([data-widget-theme="voltage"], [data-widget-theme="stillwater"], [data-widget-theme="playhouse"]) .widget-home { background-position: center top; background-size: cover; background-repeat: no-repeat; }
+.home-widgets-host[data-widget-theme="voltage"] { --widget-clock-family: "WallTouch Space Grotesk", sans-serif; --widget-body-family: "WallTouch Inter", sans-serif; }
+.home-widgets-host[data-widget-theme="voltage"] .widget-home { background-image: linear-gradient(#04132120, #04132150), url("../../assets/themes/voltage/scene-master.webp"); color: #e9f5ff; }
+.home-widgets-host[data-widget-theme="voltage"] .home-widget-card { background: rgb(4 19 31 / 58%); border-radius: 14px; border-color: #81defa45; box-shadow: inset 0 1px 0 #a4e8fb17; }
+.home-widgets-host[data-widget-theme="voltage"] .home-widget-card .today-module-heading { color: #b9efff; letter-spacing: .12em; }
+.home-widgets-host[data-widget-theme="stillwater"] { --widget-clock-family: "WallTouch Cormorant Garamond", Georgia, serif; --widget-body-family: "WallTouch Inter", sans-serif; }
+.home-widgets-host[data-widget-theme="stillwater"] .widget-home { background-image: linear-gradient(#12251b35, #12251b60), url("../../assets/themes/stillwater/scene-master.webp"); color: #f4f0df; }
+.home-widgets-host[data-widget-theme="stillwater"] .home-widget-card { background: rgb(19 34 25 / 46%); border-radius: 4px; border-color: #dedec330; box-shadow: none; }
+.home-widgets-host[data-widget-theme="stillwater"] .home-widget-card .today-module-heading { font-weight: 500; font-size: 1.25em; color: #efe5ca; }
+.home-widgets-host[data-widget-theme="playhouse"] { --widget-clock-family: "WallTouch Manrope", sans-serif; --widget-body-family: "WallTouch Manrope", sans-serif; }
+.home-widgets-host[data-widget-theme="playhouse"] .widget-home { background-image: url("../../assets/themes/playhouse/scene-master.webp"); --wt-surfaceText: #21354b; --wt-mutedText: #565b59; --wt-surface: #fff6e6; --wt-surfaceElevated: #f1e4cf; color: #21354b; }
+.home-widgets-host[data-widget-theme="playhouse"] .home-widget-card { background: rgb(255 246 226 / 91%); border-radius: 26px; border-color: #c8b18b75; box-shadow: 0 6px 16px #42271817; text-shadow: none; }
+.home-widgets-host[data-widget-theme="playhouse"] .home-widget-card[data-home-widget="tasks"] { background: #dfe7cb; }
+.home-widgets-host[data-widget-theme="playhouse"] .home-widget-card[data-home-widget="spotify"] { background: #ecdba6; }
+.home-widgets-host:is([data-widget-theme="voltage"], [data-widget-theme="stillwater"], [data-widget-theme="playhouse"]) .home-widget-card:is([data-home-widget="clock"], [data-home-widget="weather"]) { background: transparent; backdrop-filter: none; }
+/* Theme accent borders belong to cards, not the open clock/weather hero. */
+.home-widgets-host[data-widget-theme] .home-widget-card:is([data-home-widget="clock"], [data-home-widget="weather"]) { border-color: transparent; box-shadow: none; }
+@media (forced-colors: active) {
+  .home-widgets-host[data-widget-theme] .widget-home { background: Canvas; color: CanvasText; }
+  .home-widgets-host[data-widget-theme] .home-widget-card,
+  .home-widgets-host[data-widget-theme] .home-widget-card:not([data-home-widget="clock"]):not([data-home-widget="weather"]) { background: Canvas; border-color: CanvasText; box-shadow: none; backdrop-filter: none; }
+}

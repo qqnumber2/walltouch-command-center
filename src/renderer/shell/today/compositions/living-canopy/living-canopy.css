@@ -1,0 +1,538 @@
+.canopy-atrium {
+  --canopy-ink: #f8faea;
+  --canopy-sage: #d9edae;
+  --canopy-muted: rgb(239 244 220 / 82%);
+  --canopy-line: rgb(233 229 170 / 32%);
+  --canopy-glass-strong: rgb(10 31 19 / 54%);
+  --canopy-dock-safe: clamp(9rem, 10vh, 15rem);
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  display: grid;
+  align-content: start;
+  gap: clamp(0.75rem, 1.35vw, 1.35rem);
+  width: 100%;
+  min-height: 100%;
+  padding: clamp(1.1rem, 2.65vw, 2.4rem);
+  padding-bottom: var(--canopy-dock-safe);
+  overflow: hidden;
+  color: var(--canopy-ink);
+  background: transparent;
+  font-family: "WallTouch Manrope", sans-serif;
+  font-size: clamp(1rem, 1.35vw, 1.32rem);
+}
+
+.canopy-atrium[data-composition="aurora-falls-atrium"] {
+  --canopy-ink: #e5f4f1;
+  --canopy-sage: #65dfd1;
+  --canopy-muted: rgb(229 244 241 / 82%);
+  --canopy-line: rgb(181 162 228 / 32%);
+  --canopy-glass-strong: rgb(6 26 36 / 54%);
+}
+
+.canopy-atrium[data-composition="aurora-falls-atrium"]::before {
+  background: linear-gradient(180deg, rgb(6 26 36 / 38%) 0 20%, rgb(13 42 52 / 16%) 36%, rgb(6 26 36 / 34%) 100%);
+}
+
+.canopy-atrium::before {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  background: linear-gradient(180deg, rgb(3 18 10 / 34%) 0 20%, rgb(5 22 13 / 15%) 36%, rgb(4 20 12 / 30%) 100%);
+  content: "";
+  pointer-events: none;
+}
+
+.canopy-foliage {
+  position: absolute;
+  z-index: -1;
+  bottom: 7%;
+  left: -24%;
+  width: min(68%, 58rem);
+  height: auto;
+  transform: translate3d(0, 0, 0) rotate(-1deg);
+  transform-origin: 10% 42%;
+  opacity: 0.52;
+  pointer-events: none;
+  user-select: none;
+  will-change: auto;
+}
+
+.canopy-atrium[data-ambient-motion="drift"] .canopy-foliage {
+  animation: canopy-foliage-sway 14s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes canopy-foliage-sway {
+  from { transform: translate3d(-0.25rem, 0.1rem, 0) rotate(-1.3deg); }
+  to { transform: translate3d(0.4rem, -0.2rem, 0) rotate(0.45deg); }
+}
+
+.canopy-hero,
+.canopy-household-ribbons,
+.canopy-day-columns,
+.canopy-portfolio-ribbon,
+.canopy-living-band {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+}
+
+.canopy-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(13rem, 0.64fr);
+  align-items: center;
+  column-gap: clamp(1rem, 2vw, 2rem);
+  min-height: clamp(11.5rem, 20vh, 31rem);
+  padding: 0.6rem 1rem;
+  text-shadow: 0 2px 18px rgb(0 18 9 / 82%);
+}
+
+.canopy-eyebrow {
+  grid-column: 1 / -1;
+  align-self: end;
+  color: #cfea8a;
+  font-size: 0.78em;
+  font-weight: 650;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+.canopy-hero .today-hero-period { display: none; }
+
+.canopy-hero .today-hero-clock time {
+  font-family: "WallTouch Cormorant Garamond", serif;
+  font-size: clamp(5.5rem, 17vw, 15rem);
+  font-weight: 420;
+  letter-spacing: -0.055em;
+  line-height: 1.15;
+}
+
+.canopy-hero .today-clock-day-period {
+  font-family: "WallTouch Cormorant Garamond", serif;
+  font-weight: 500;
+}
+
+.canopy-hero .today-hero-date {
+  margin: 0.65rem 0 0;
+  color: var(--canopy-muted);
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.canopy-hero .today-weather-scene {
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: end;
+  gap: 0.4rem 0.75rem;
+  min-width: 0;
+  text-align: right;
+}
+
+.canopy-hero .today-weather-condition {
+  grid-row: 1 / 4;
+  align-self: center;
+  color: #f1d680;
+}
+
+.canopy-hero .today-weather-condition svg {
+  width: clamp(3rem, 5.5vw, 5.5rem);
+  height: clamp(3rem, 5.5vw, 5.5rem);
+  filter: drop-shadow(0 0 10px rgb(246 217 126 / 26%));
+}
+
+.canopy-hero .today-weather-temperature {
+  font-family: "WallTouch Cormorant Garamond", serif;
+  font-size: clamp(3rem, 6vw, 6rem);
+  font-weight: 480;
+  line-height: 0.92;
+}
+
+.canopy-hero :is(.today-weather-range, .today-weather-location) {
+  color: var(--canopy-muted);
+  text-align: right;
+}
+
+.canopy-hero .today-weather-forecast {
+  padding-top: 0.65rem;
+  border-color: rgb(238 235 188 / 34%);
+}
+
+.canopy-household-ribbons {
+  display: grid;
+  gap: 0;
+  overflow: hidden;
+  border: 1px solid var(--canopy-line);
+  border-radius: 1.65rem;
+  background: linear-gradient(90deg, rgb(12 39 23 / 54%), rgb(38 66 38 / 38%));
+  box-shadow: inset 0 1px 0 rgb(255 252 218 / 6%), 0 10px 28px rgb(0 15 8 / 10%);
+  backdrop-filter: blur(10px) saturate(112%);
+}
+
+.canopy-house {
+  min-height: 4.5rem;
+  padding-inline: clamp(0.85rem, 1.6vw, 1.6rem);
+}
+
+.canopy-agenda {
+  padding: 0.45rem clamp(1rem, 2vw, 2rem) 0.65rem;
+  border-top: 1px solid rgb(237 235 189 / 22%);
+}
+
+.canopy-agenda .today-dense-action {
+  min-height: 4.5rem;
+  padding-inline: 0.8rem;
+  border-left: 2px solid var(--canopy-sage);
+}
+
+.canopy-agenda .today-compact-state { padding-bottom: 0.45rem; }
+
+.canopy-day-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+  align-items: start;
+  gap: inherit;
+}
+
+.canopy-day-columns:has(> :only-child) { grid-template-columns: minmax(0, min(100%, 46rem)); }
+
+.canopy-paper {
+  min-width: 0;
+  padding: clamp(0.9rem, 1.7vw, 1.7rem);
+  border: 1px solid var(--canopy-line);
+  border-radius: 1.65rem;
+  background: linear-gradient(145deg, rgb(19 48 29 / 44%), rgb(8 29 17 / 38%));
+  box-shadow: inset 0 1px 0 rgb(255 251 220 / 6%), 0 12px 30px rgb(0 15 8 / 11%);
+  backdrop-filter: blur(10px) saturate(110%);
+}
+
+.canopy-paper .today-module-heading {
+  margin-bottom: 0.6rem;
+  color: #fbf8e8;
+  font-family: "WallTouch Cormorant Garamond", serif;
+  font-size: clamp(1.15rem, 1.7vw, 1.7rem);
+  font-weight: 560;
+  letter-spacing: 0.02em;
+}
+
+.canopy-paper .today-module-heading > span { color: var(--canopy-sage); }
+.canopy-paper .today-dense-rows { gap: 0.2rem; }
+.canopy-paper .today-dense-action { border-bottom: 1px solid rgb(232 238 198 / 20%); }
+
+.canopy-atrium .today-entry-copy strong {
+  font-weight: 520;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.32;
+}
+
+.canopy-atrium .today-entry-copy small {
+  color: var(--canopy-muted);
+  font-size: clamp(14px, 1.15vw, 18px);
+  white-space: normal;
+  line-height: 1.38;
+}
+
+.canopy-paper .today-compact-state {
+  margin-top: 0.5rem;
+  color: var(--canopy-muted);
+  flex-wrap: wrap;
+}
+
+.canopy-tasks .today-task-toggle,
+.canopy-paper .today-module-open,
+.canopy-paper .today-compact-action { color: var(--canopy-sage); }
+
+.canopy-portfolio-ribbon {
+  display: grid;
+  grid-template-columns: minmax(11rem, 0.58fr) minmax(15rem, 1.42fr) auto;
+  align-items: center;
+  min-height: 8rem;
+  border-radius: 1.65rem;
+  background: linear-gradient(90deg, var(--canopy-glass-strong), rgb(34 65 36 / 44%));
+}
+
+.canopy-portfolio-ribbon .today-module-heading { margin-bottom: 0; }
+.canopy-portfolio-ribbon .portfolio-sparkline {
+  height: 5rem;
+  min-height: 5rem;
+  color: #c9f2b0;
+  filter: drop-shadow(0 0 5px rgb(179 236 145 / 22%));
+}
+.canopy-portfolio-ribbon .today-portfolio-copy strong {
+  font-family: "WallTouch Cormorant Garamond", serif;
+  font-size: clamp(1.7rem, 2.6vw, 2.7rem);
+  font-weight: 540;
+}
+.canopy-portfolio-ribbon .today-portfolio-copy :is(span, small) { color: var(--canopy-muted); }
+.canopy-portfolio-ribbon .today-portfolio-holdings { display: grid; gap: 0.35rem; min-width: 0; }
+.canopy-portfolio-ribbon .today-portfolio-holdings > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.2rem 0.75rem;
+  font-size: clamp(14px, 1.4vw, 21px);
+}
+.canopy-portfolio-ribbon .today-portfolio-holdings :is(strong, span, small) { white-space: nowrap; }
+
+.canopy-living-band {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.04fr);
+  gap: inherit;
+  align-items: start;
+}
+
+.canopy-living-band:has(> :only-child) { grid-template-columns: minmax(0, min(100%, 46rem)); }
+.canopy-photo { padding: 0; overflow: hidden; }
+.canopy-photo .today-photo-action { height: clamp(8.5rem, 15vh, 20rem); padding: 0; }
+.canopy-photo .today-photo-action img { opacity: 0.82; }
+.canopy-recipe .today-recipe-image { max-height: clamp(6.5rem, 10vh, 12rem); }
+
+@media (min-width: 1000px) and (min-height: 1400px) {
+  .canopy-paper .today-module-heading { font-size: clamp(28px, 2.15vw, 34px); }
+  .canopy-atrium .today-entry-copy strong { font-size: clamp(26px, 2vw, 32px); }
+  .canopy-atrium .today-entry-copy small { font-size: clamp(22px, 1.6vw, 26px); }
+  .canopy-paper .today-compact-state { font-size: 22px; }
+  .canopy-portfolio-ribbon .today-portfolio-copy strong { font-size: clamp(38px, 3.1vw, 48px); }
+}
+
+@media (min-width: 601px) and (max-width: 820px) {
+  .canopy-atrium {
+    --canopy-dock-safe: clamp(8.5rem, 10vh, 10rem);
+    grid-template-areas:
+      "hero hero"
+      "house house"
+      "tasks briefing"
+      "tasks portfolio"
+      "living living";
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    gap: 0.5rem;
+    padding-inline: 1rem;
+    padding-top: 0.5rem;
+  }
+  .canopy-hero { min-height: 11rem; padding-block: 0; column-gap: 0.5rem; }
+  .canopy-hero .today-weather-scene { grid-template-columns: 2.5rem 4rem minmax(0, 1fr); gap: 0.1rem 0.35rem; }
+  .canopy-hero .today-weather-condition { grid-column: 1; grid-row: 1 / 3; }
+  .canopy-hero .today-weather-condition svg { width: 2.5rem; height: 2.5rem; }
+  .canopy-hero .today-weather-temperature { grid-column: 2; grid-row: 1 / 3; align-self: center; }
+  .canopy-hero .today-weather-label { grid-column: 3; grid-row: 1; }
+  .canopy-hero .today-weather-range { grid-column: 3; grid-row: 2; }
+  .canopy-hero .today-weather-location { grid-column: 1 / -1; }
+  .canopy-hero .today-weather-forecast { margin-top: 0.35rem; padding-top: 0.35rem; }
+  .canopy-hero .today-forecast-day { grid-template-columns: 1fr 1fr; gap: 0.1rem; align-items: center; }
+  .canopy-hero .today-forecast-art { grid-column: 2; grid-row: 1 / 3; width: 30px; }
+  .canopy-hero .today-forecast-day strong { grid-column: 1 / -1; }
+  .canopy-hero .today-forecast-day small { grid-column: 1 / -1; }
+  .canopy-hero .today-hero-clock time { font-size: clamp(5.5rem, 16vw, 7.25rem); }
+  .canopy-hero { grid-area: hero; }
+  .canopy-household-ribbons { grid-area: house; }
+  .canopy-atrium .canopy-agenda { gap: 0.35rem; padding-block: 0.25rem; }
+  .canopy-agenda .today-compact-state { padding-bottom: 0; }
+  .canopy-day-columns { display: contents; }
+  .canopy-tasks { grid-area: tasks; align-content: start; align-self: start; }
+  .canopy-briefing { grid-area: briefing; }
+  .canopy-paper { padding: 0.5rem; }
+  .canopy-paper .today-module-heading { margin-bottom: 0; }
+  .canopy-paper .today-dense-action { padding-block: 0.25rem; }
+  .canopy-portfolio-ribbon { grid-area: portfolio; }
+  .canopy-living-band {
+    grid-area: living;
+    grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr);
+    gap: 0.5rem;
+  }
+  .canopy-recipe {
+    display: grid;
+    grid-template-columns: 5.25rem minmax(0, 1fr) 4.5rem;
+    grid-template-rows: auto;
+    gap: 0.35rem 0.55rem;
+    padding: 0.55rem;
+  }
+  .canopy-recipe .today-module-heading { grid-column: 1; grid-row: 1; margin: 0; }
+  .canopy-recipe .today-recipe-image { grid-column: 3; grid-row: 1; width: 4.5rem; height: 4.5rem; align-self: center; }
+  .canopy-recipe .today-recipe-action { grid-column: 2; grid-row: 1; min-height: 4.5rem; }
+  .canopy-recipe:has(.today-recipe-image-state) { grid-template-columns: 5.25rem minmax(0, 1fr); }
+  .canopy-recipe .today-recipe-image-state { grid-column: 1 / -1; grid-row: 2; margin: 0; }
+  .canopy-photo { padding: 0; align-self: stretch; }
+  .canopy-photo .today-photo-action { height: 100%; min-height: 4.5rem; }
+  .canopy-photo .today-photo-action img { position: absolute; inset: 0; }
+  .canopy-household-ribbons { border-radius: 1.5rem; }
+  .canopy-portfolio-ribbon {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 4.5rem;
+    gap: 0.35rem;
+    min-height: 6.75rem;
+  }
+  .canopy-portfolio-ribbon .portfolio-sparkline { height: 3.5rem; min-height: 3.5rem; }
+}
+
+@media (max-width: 600px) {
+  .canopy-day-columns,
+  .canopy-living-band,
+  .canopy-hero,
+  .canopy-portfolio-ribbon { grid-template-columns: 1fr; }
+  .canopy-house { flex-wrap: wrap; }
+  .canopy-hero .today-weather-scene { justify-content: start; text-align: left; }
+  .canopy-hero :is(.today-weather-range, .today-weather-location) { text-align: left; }
+  .canopy-foliage { left: -42%; width: 95%; }
+}
+
+@media (prefers-reduced-motion: reduce), (forced-colors: active) {
+  .canopy-atrium[data-ambient-motion] .canopy-foliage {
+    animation: none !important;
+    transform: none;
+    will-change: auto;
+  }
+}
+
+@media (forced-colors: active) {
+  .canopy-atrium { background: Canvas; color: CanvasText; }
+  .canopy-foliage { display: none; }
+  .canopy-paper, .canopy-household-ribbons {
+    border: 2px solid CanvasText;
+    background: Canvas;
+    color: CanvasText;
+    box-shadow: none;
+    backdrop-filter: none;
+  }
+}
+/* The preferred glasshouse reference: open hero, separate ribbons, paired cards. */
+.home-widgets-host .canopy-reference { display:block; container-type:inline-size; padding:0; overflow:visible; }
+.canopy-reference-frame { display:grid; grid-template-rows:33vw auto minmax(30vw,auto) auto 25vw auto; gap:1.5vw; padding:5.8vw 3vw 13vw; min-height:177.777vw; box-sizing:border-box; }
+.canopy-reference .canopy-hero { min-height:0; padding:0 2vw; grid-template-columns:1.2fr .8fr; align-content:center; gap:1.5vw; }
+.canopy-reference .canopy-eyebrow { font-size:2vw; letter-spacing:.28em; align-self:auto; }
+.canopy-reference .canopy-hero-clock { align-self:start; }
+.canopy-reference .today-hero-clock time { font-size:16vw; line-height:1; font-weight:400; }
+.canopy-reference .today-clock-day-period { font-size:.3em; }
+.canopy-reference .today-hero-date { font-size:1.9vw; letter-spacing:.12em; font-weight:400; margin-top:1vw; }
+.canopy-reference .today-weather-scene { grid-column:2; grid-row:1/3; display:grid; grid-template-columns:12vw 1fr; justify-content:stretch; align-self:center; gap:.6vw 1vw; }
+.canopy-reference .today-weather-condition { grid-column:1; grid-row:1/4; }
+.canopy-reference .today-weather-condition .today-weather-artwork { width:12vw; height:12vw; }
+.canopy-reference .today-weather-temperature { grid-column:2; font-size:8vw; text-align:left; }
+.canopy-reference .today-weather-label { grid-column:2; font:2.4vw/1.2 'WallTouch Cormorant Garamond',serif; text-align:left; }
+.canopy-reference .today-weather-range { grid-column:2; font-size:1.6vw; text-align:left; }
+.canopy-reference .today-weather-location { grid-column:2; font-size:1.7vw; text-align:left; }
+.canopy-reference .today-weather-forecast { grid-column:1/-1; margin-top:1vw; padding-top:1.5vw; }
+.canopy-reference .today-forecast-day { font-size:1.7vw; }
+.canopy-reference .today-forecast-art { width:4vw; height:4vw; }
+.canopy-reference .canopy-household-ribbons { display:grid; gap:1vw; overflow:visible; border:0; border-radius:0; background:none; box-shadow:none; backdrop-filter:none; }
+.canopy-reference :is(.canopy-house,.canopy-agenda,.canopy-paper) { border:1px solid #e7e4aa80; border-radius:2.4vw; background:linear-gradient(110deg,#152b1dd4,#40533685); backdrop-filter:blur(6px); box-shadow:inset 0 1px 0 #fff3; }
+.canopy-reference .canopy-house { min-height:6.4vw; padding:1vw 2vw; }
+.canopy-reference .canopy-house .today-entry-copy strong { font-size:2.2vw; }
+.canopy-reference .canopy-agenda { padding:1vw 2vw; }
+.canopy-reference .canopy-agenda .today-calendar-mode-picker { display:none; }
+.canopy-reference .canopy-agenda .today-dense-action { min-height:7vw; }
+.canopy-reference .canopy-agenda .today-entry-copy strong { font-size:2vw; }
+.canopy-reference .canopy-agenda .today-entry-copy small { font-size:1.7vw; }
+.canopy-reference .canopy-agenda .today-compact-state { font-size:1.4vw; }
+.canopy-reference .canopy-day-columns { grid-template-columns:1fr 1fr; align-items:stretch; }
+.canopy-reference .canopy-paper { padding:2vw; }
+.canopy-reference .canopy-paper :is(h2,.today-module-heading) { font:500 3vw/1.2 'WallTouch Cormorant Garamond',serif; margin:0 0 1.4vw; }
+.canopy-reference .canopy-paper .today-entry-copy strong { font-size:2.2vw; font-weight:450; }
+.canopy-reference .canopy-paper .today-entry-copy small { font-size:1.7vw; }
+.canopy-reference .canopy-paper .today-dense-action { min-height:8vw; border-radius:0; }
+.canopy-reference .canopy-tasks .home-task-row { min-height:8vw; }
+.canopy-reference .canopy-tasks .home-task-copy strong { font-size:2.2vw; }
+.canopy-reference .canopy-tasks .home-task-copy small { font-size:1.7vw; }
+.canopy-reference .canopy-portfolio-ribbon { container-type:normal; display:grid; grid-template-columns:1fr 1.7fr; gap:1vw 2vw; align-items:center; }
+.canopy-reference .canopy-portfolio-ribbon .today-portfolio-copy { grid-column:1; grid-row:1; }
+.canopy-reference .canopy-portfolio-ribbon .today-portfolio-copy > span { font:3vw/1.2 'WallTouch Cormorant Garamond',serif; }
+.canopy-reference .canopy-portfolio-ribbon .today-portfolio-copy strong { font-size:4.3vw; }
+.canopy-reference .canopy-portfolio-ribbon .today-portfolio-copy small { font-size:1.8vw; }
+.canopy-reference .canopy-portfolio-ribbon .today-portfolio-holdings { display:none; }
+.canopy-reference .canopy-portfolio-ribbon .today-portfolio-visual { grid-column:2; grid-row:1/3; }
+.canopy-reference .canopy-portfolio-ribbon > .today-module-open { grid-column:1; grid-row:2; justify-self:start; font-size:1.8vw; }
+.canopy-reference .canopy-portfolio-ribbon .portfolio-sparkline { width:100%; height:6vw; min-height:0; }
+.canopy-reference .canopy-portfolio-ribbon .today-portfolio-context { grid-column:1/-1; margin:0; font-size:1.3vw; }
+.canopy-reference .canopy-portfolio-visual figcaption { font-size:1.4vw; }
+.canopy-reference .canopy-portfolio-visual small { font-size:1.2vw; }
+.canopy-reference .canopy-living-band { grid-template-columns:1fr 1fr; align-items:stretch; }
+.canopy-reference .canopy-photo { padding:0; }
+.canopy-reference .canopy-photo .today-photo-action { height:100%; min-height:22vw; }
+.canopy-reference .canopy-empty { display:flex; flex-direction:column; justify-content:space-between; gap:2vw; text-align:left; font-size:2vw; }
+.canopy-reference .canopy-empty strong { font:4vw/1.1 'WallTouch Cormorant Garamond',serif; }
+.canopy-reference .canopy-recipe .today-recipe-image { height:13vw; max-height:13vw; object-fit:cover; }
+.canopy-reference .canopy-more-link { justify-self:center; align-self:center; color:inherit; text-decoration:none; font-size:1.8vw; padding:1vw; min-height:72px; }
+.canopy-more { display:grid; grid-template-columns:1fr 1fr; gap:2vw; padding:3vw 3vw 16vw; background:#11291bed; }
+.canopy-more .concept-lighting { height:auto; }
+.canopy-more .concept-media { display:flex; flex-direction:column; gap:20px; }
+.canopy-more .concept-media-open { display:flex; gap:20px; }
+.canopy-more .concept-media-open img { width:110px; height:110px; }
+.canopy-more .concept-media-progress { position:static; width:100%; }
+.canopy-more .concept-volume { width:100%; }
+.canopy-more .concept-transport { display:flex; justify-content:space-around; }
+.canopy-music-links { display:flex; flex-wrap:wrap; gap:1vw; margin-bottom:2vw; }
+.canopy-music-links button { min-height:72px; }
+.canopy-drawing { grid-column:1/-1; height:600px; display:flex; flex-direction:column; }
+.canopy-drawing .studio-home-board { flex:1; background:#edf0de; border-radius:20px; overflow:hidden; }
+.portrait-shell:has(.canopy-reference)[data-active-module='today'] .portrait-dock-shell { position:absolute; grid-area:1/1/-1/-1; bottom:1.5%; left:3%; right:3%; width:94%; }
+@media(max-width:820px) {
+ .canopy-reference-frame { display:flex; flex-direction:column; gap:18px; padding:100px 20px 150px; }
+ .canopy-reference .canopy-hero { min-height:280px; }
+ .canopy-reference .canopy-day-columns { display:grid; }
+ .canopy-reference .canopy-paper { padding:18px; }
+ .canopy-reference .canopy-house { flex-wrap:wrap; }
+ .canopy-reference .canopy-paper :is(h2,.today-module-heading) { font-size:26px; }
+ .canopy-reference .canopy-paper .today-entry-copy strong,.canopy-reference .canopy-tasks .home-task-copy strong { font-size:21px; }
+ .canopy-reference .canopy-paper .today-entry-copy small,.canopy-reference .canopy-tasks .home-task-copy small { font-size:16px; }
+ .canopy-reference .canopy-more-link,.canopy-reference .canopy-empty { font-size:18px; }
+ .canopy-reference .canopy-empty strong { font-size:32px; }
+ .canopy-more { grid-template-columns:1fr; padding-bottom:160px; }
+ .canopy-reference .canopy-photo .today-photo-action { min-height:260px; }
+}
+@media(max-width:600px) {
+ .canopy-reference .canopy-hero { display:flex; flex-direction:column; align-items:stretch; }
+ .canopy-reference .canopy-eyebrow { font-size:18px; }
+ .canopy-reference .today-hero-clock time { font-size:88px; }
+ .canopy-reference .today-hero-date { font-size:16px; }
+ .canopy-reference .today-weather-scene { grid-template-columns:90px 1fr; }
+ .canopy-reference .today-weather-condition .today-weather-artwork { width:90px; height:90px; }
+ .canopy-reference .today-weather-temperature { font-size:60px; }
+ .canopy-reference :is(.today-weather-label,.today-weather-range,.today-weather-location,.today-forecast-day) { font-size:18px; }
+ .canopy-reference .canopy-day-columns,.canopy-reference .canopy-living-band,.canopy-reference .canopy-portfolio-ribbon { display:flex; flex-direction:column; }
+ .canopy-reference .canopy-portfolio-ribbon .today-portfolio-copy strong { font-size:40px; }
+ .canopy-reference .canopy-portfolio-ribbon :is(.today-portfolio-copy small,.today-portfolio-context,.today-portfolio-visual figcaption) { font-size:16px; }
+ .canopy-reference .canopy-portfolio-ribbon .portfolio-sparkline { height:90px; }
+ .canopy-reference .canopy-portfolio-visual { width:100%; }
+}
+.canopy-reference .canopy-eyebrow { grid-column:1; grid-row:1; }
+.canopy-reference .today-hero-clock { grid-column:1; grid-row:2; align-self:start; }
+.canopy-reference .canopy-hero { grid-template-rows:auto auto; }
+.canopy-reference .canopy-hero > .concept-weather { grid-column:2; grid-row:1/3; display:flex; flex-direction:column; justify-content:center; gap:1.8vw; height:auto; }
+.canopy-reference .concept-weather-current { display:grid; grid-template-columns:12vw 1fr; gap:.5vw 1vw; }
+.canopy-reference .concept-weather-current > .concept-weather-image { position:static; grid-column:1; grid-row:1/4; width:12vw; height:12vw; object-fit:contain; }
+.canopy-reference .concept-weather-current > :is(.concept-temperature,.concept-conditions,.concept-location) { grid-column:2; margin:0; text-align:left; }
+.canopy-reference .concept-temperature { font:8vw/1 'WallTouch Cormorant Garamond',serif; }
+.canopy-reference .concept-conditions { font:2.5vw/1.1 'WallTouch Cormorant Garamond',serif; }
+.canopy-reference .concept-location { font-size:1.7vw; }
+.canopy-reference .concept-location small { display:block; }
+.canopy-reference .concept-forecast { display:flex; gap:1vw; border-top:1px solid #fff6; padding-top:1.6vw; }
+.canopy-reference .concept-forecast button { display:flex; flex:1; flex-direction:column; font-size:1.5vw; background:none; }
+.canopy-reference .concept-forecast img { height:4vw; width:4vw; object-fit:contain; }
+.canopy-reference .concept-forecast strong { font-size:1.7vw; }
+@media(max-width:600px) {
+ .canopy-reference .concept-weather-current { grid-template-columns:90px 1fr; }
+ .canopy-reference .concept-weather-current > .concept-weather-image { width:90px; height:90px; }
+ .canopy-reference .concept-temperature { font-size:60px; }
+ .canopy-reference :is(.concept-conditions,.concept-location,.concept-forecast button,.concept-forecast strong) { font-size:18px; }
+ .canopy-reference .concept-forecast img { width:50px; height:50px; }
+}
+.home-widgets-host .today-composition.canopy-reference { padding:0!important; }
+.canopy-reference .concept-weather-current,.canopy-reference .concept-forecast button { background:none; border:0; box-shadow:none; border-radius:0; padding:0; }
+.canopy-reference .concept-weather-current { width:100%; }
+.canopy-reference .canopy-reference-frame { grid-template-rows:33vw auto minmax(30vw,auto) auto 24vw auto; }
+.canopy-reference .canopy-portfolio-ribbon { padding:1.5vw 2vw; }
+@media(max-width:820px) {
+ .canopy-reference .canopy-day-columns > * { grid-area:auto; }
+ .canopy-reference .canopy-day-columns { grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:stretch; }
+ .canopy-reference .canopy-portfolio-ribbon { grid-area:auto; }
+ .canopy-reference .canopy-living-band { grid-area:auto; }
+ .canopy-reference .canopy-living-band > * { grid-area:auto; min-width:0; }
+ .canopy-reference .canopy-recipe { display:flex; flex-direction:column; }
+ .canopy-reference .canopy-recipe .today-recipe-image { width:100%; height:160px; max-height:160px; }
+ .canopy-reference .canopy-living-band { grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
+}
+@media(max-width:600px) {
+ .canopy-reference .canopy-day-columns,.canopy-reference .canopy-living-band { display:flex; flex-direction:column; }
+}
+/* Embedded drawing surfaces keep Excalidraw's internal canvas inside the card. */
+.canopy-reference .canopy-drawing { overflow:hidden; }

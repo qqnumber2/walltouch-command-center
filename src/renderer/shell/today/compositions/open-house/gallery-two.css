@@ -1,0 +1,38 @@
+/* Gallery 2 owns the terrace redesign. The original Gallery rules stay intact. */
+.gallery-two-dashboard {
+  --gallery-glass: rgb(61 61 55 / 34%);
+  --gallery-glass-soft: rgb(61 61 55 / 28%);
+  grid-template-rows: clamp(15rem, 21vh, 20rem) auto auto;
+  padding: clamp(2rem, 5vw, 3rem);
+  padding-bottom: var(--gallery-dock-safe);
+  background-image: url("../../../../assets/themes/gallery-two/gallery-environment.webp");
+}
+.gallery-two-dashboard .gallery-hero-scrim {
+  background-image: linear-gradient(90deg, rgb(18 12 8 / 48%), rgb(18 12 8 / 18%));
+  mask-image: linear-gradient(transparent, black 22% 72%, transparent);
+}
+.gallery-two-dashboard .today-hero-clock time {
+  font-size: clamp(6rem, 16vw, 12rem);
+  font-weight: 200;
+}
+.gallery-two-dashboard .today-hero-date { font-weight: 400; }
+.gallery-two-dashboard :is(.gallery-panel, .gallery-house-dock) { backdrop-filter: blur(12px) saturate(75%); }
+.gallery-two-dashboard :is(.gallery-panel, .gallery-house-dock)[data-gallery-frost="ready"] { backdrop-filter: none; }
+.gallery-two-dashboard :is(.gallery-panel, .gallery-house-dock)[data-gallery-frost="ready"]::before { filter: blur(12px) saturate(75%); }
+.gallery-two-dashboard .gallery-panel-major { background: var(--gallery-glass); }
+.gallery-two-dashboard .today-module-heading { font-weight: 450; }
+.gallery-two-dashboard .today-dense-action { border-radius: 0; }
+.gallery-two-dashboard .today-entry-copy strong { font-weight: 400; }
+.gallery-two-dashboard :is(.gallery-briefing, .gallery-house-dock) { background: var(--gallery-glass-soft); }
+@media (min-width: 1000px) and (min-height: 1400px) {
+  .gallery-two-dashboard { grid-template-rows: clamp(500px, 23vh, 660px) minmax(min-content, 1fr) auto; }
+  .gallery-two-dashboard .today-hero-clock time { font-size: clamp(176px, 15vw, 224px); }
+  .gallery-two-dashboard .gallery-hero-scrim { mask-image: linear-gradient(transparent, black 20% 75%, transparent); }
+}
+@media (max-width: 820px) {
+  .gallery-two-dashboard { padding-inline: clamp(1rem, 5vw, 2.5rem); }
+}
+@media (forced-colors: active) {
+  .gallery-two-dashboard { background: Canvas; }
+  .gallery-two-dashboard :is(.gallery-panel, .gallery-house-dock) { background: Canvas; backdrop-filter: none; }
+}

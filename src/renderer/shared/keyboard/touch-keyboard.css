@@ -1,0 +1,57 @@
+.wt-touch-keyboard {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 2147483000;
+  width: 100%;
+  max-width: none;
+  max-height: 54dvh;
+  margin: 0;
+  padding: 16px max(16px, calc((100vw - 1120px) / 2)) 20px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  color: var(--wt-surfaceText, #f0f5f8);
+  background: var(--wt-surface, #10242d);
+  border: 1px solid var(--wt-border, #48616d);
+  border-radius: 24px 24px 0 0;
+  box-shadow: 0 -12px 42px #0005;
+  font-family: "Segoe UI Variable Text", "Segoe UI", sans-serif;
+}
+.wt-touch-keyboard::backdrop { background: transparent; pointer-events: none; }
+.wt-touch-keyboard > header { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 12px; }
+.wt-touch-keyboard h2 { margin: 3px 0 0; font-size: 22px; overflow-wrap: anywhere; }
+.wt-touch-keyboard small { font-size: 11px; letter-spacing: .18em; opacity: .75; }
+.wt-keyboard-rows { display: grid; gap: 8px; }
+.wt-keyboard-row, .wt-keyboard-actions { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; }
+.wt-touch-keyboard button { min-width: 72px; min-height: 72px; padding: 10px 14px; border: 1px solid var(--wt-border, #48616d); border-radius: 12px; color: inherit; background: var(--wt-surfaceElevated, #203a48); font-size: 19px; font-weight: 600; cursor: pointer; touch-action: manipulation; }
+.wt-touch-keyboard button:active { filter: brightness(1.3); }
+.wt-touch-keyboard button:focus-visible { outline: 3px solid var(--wt-focus, #96d6f4); outline-offset: -4px; }
+.wt-keyboard-row button { flex: 1 0 72px; max-width: 104px; padding: 0; font-size: 26px; }
+.wt-keyboard-actions { margin-top: 10px; }
+.wt-keyboard-actions button { flex: 1 0 100px; }
+.wt-keyboard-actions .wt-keyboard-space { flex-grow: 2; }
+.wt-touch-keyboard .wt-keyboard-done, .wt-touch-keyboard [aria-pressed="true"] { color: var(--wt-onPrimary, #10242d); background: var(--wt-primary, #a9e4ce); }
+.wt-touch-keyboard[data-numeric="true"] .wt-keyboard-rows { max-width: 500px; margin: auto; }
+.wt-touch-keyboard output { display: block; text-align: center; font-size: 24px; margin-bottom: 8px; }
+html[data-touch-keyboard-open] #root { height: calc(100% - var(--wt-keyboard-height, 0px)); }
+html[data-touch-keyboard-open] [data-interface-version="2"].portrait-shell { height: calc(100dvh - var(--wt-keyboard-height)); min-height: 0; }
+html[data-touch-keyboard-open] [data-interface-version="2"][data-portrait-layout="single-column"] [data-portrait-scroll-owner] { block-size: calc(100dvh - var(--wt-keyboard-height)); }
+html[data-touch-keyboard-open] .sheet-backdrop { bottom: var(--wt-keyboard-height); padding-top: 16px; padding-bottom: 16px; }
+/* A completed page-in transform otherwise makes fixed sheets relative to the
+   already-shrunken page, reserving the keyboard height twice. */
+html[data-touch-keyboard-open] .page:has(.sheet-backdrop) { animation: none !important; transform: none !important; }
+html[data-touch-keyboard-open] dialog[open] { max-height: calc(100dvh - var(--wt-keyboard-height) - 32px); margin-top: 16px; margin-bottom: auto; overflow: auto; }
+/* The keyboard temporarily replaces navigation. On compact layouts the dock
+   otherwise floats over the very field the user is trying to edit. */
+html[data-touch-keyboard-open] :is(.portrait-dock-shell, .embedded-dock) { visibility: hidden; pointer-events: none; }
+@media (max-width: 850px) {
+  .wt-touch-keyboard { padding: 10px 10px 12px; }
+  .wt-keyboard-row, .wt-keyboard-actions { gap: 5px; }
+  .wt-keyboard-row button { flex-basis: calc((100vw - 72px) / 10); min-width: 48px; min-height: 58px; font-size: 22px; }
+  .wt-keyboard-actions button, .wt-touch-keyboard > header button { min-width: 80px; min-height: 58px; padding: 8px; font-size: 16px; }
+  .wt-touch-keyboard h2 { font-size: 18px; }
+}
+@media (forced-colors: active) {
+  .wt-touch-keyboard, .wt-touch-keyboard button { color: CanvasText; background: Canvas; border-color: ButtonText; }
+  .wt-touch-keyboard .wt-keyboard-done, .wt-touch-keyboard [aria-pressed="true"] { color: HighlightText; background: Highlight; }
+}

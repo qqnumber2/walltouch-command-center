@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "themeId": "fantasy",
+  "relativePath": "fantasy/cinematic-loop-v1.mp4",
+  "sha256": "2167be6bf631410a635e436d16db1b6f6f06939ff87f467960e019ec10589230",
+  "bytes": 3567644,
+  "width": 900,
+  "height": 1600,
+  "durationSeconds": 12,
+  "fps": 24,
+  "codec": "h264",
+  "audio": false,
+  "sourceRelativePath": "fantasy/base.webp",
+  "sourceSha256": "11197f9cfc03b259e9c850733aad1d4cedf41f65cdf97c208b6700fac5489f96",
+  "generationMethod": "Existing theme artwork with local GSAP/WebGL/Playwright/FFmpeg render"
+}

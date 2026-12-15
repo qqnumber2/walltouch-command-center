@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "owner": "WallTouch Traffic Lab import",
+  "inputSha256": "b016343b7a6435d16c9ad554a9669436a094ec75bbcd4e744d27452889ade165",
+  "bundleSha256": "866b6a1ac98e387f1cfbe060d41a3c919633cb411dbacf4c599249e895b4c72b",
+  "nodeVersion": "v24.18.0",
+  "npmVersion": "11.16.0",
+  "files": [
+    {
+      "path": "assets/index-BtVrbqHw.css",
+      "bytes": 53270,
+      "sha256": "cc388dd228cf7f52017da36d0dfea41752626105ea670ea81b353ca0fd65e002"
+    },
+    {
+      "path": "assets/index-D6n_aUow.js",
+      "bytes": 340251,
+      "sha256": "961764e9fca6fc058c0e0cff86ba9e34933c109e5da9cefa9c6eb212ccd13a29"
+    },
+    {
+      "path": "assets/simulationWorker-8CBvjI2l.js",
+      "bytes": 91857,
+      "sha256": "0a7ee6155a3cc8020ef6b9a4ecc6eae4408c753dead0ede7d6094c38e31f7cf2"
+    },
+    {
+      "path": "favicon.svg",
+      "bytes": 292,
+      "sha256": "9df696716ac73c8fc1b45c54006a43acd3f1c8d2fa21cee1823b2338122a6de7"
+    },
+    {
+      "path": "index.html",
+      "bytes": 617,
+      "sha256": "401b0947b027b08b783ad5ff3f0d731d21e1d3e736bb6d73cf3f6ade920a26b4"
+    }
+  ]
+}

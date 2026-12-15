@@ -1,0 +1,45 @@
+/* Final reference alignment; scoped so all other themes and custom layouts survive. */
+.purpose-theme .concept-forecast > button { border-radius: 0; }
+.purpose-theme .home-tasks-rows,.purpose-theme .reference-calendar-events { scrollbar-width: none; }
+.purpose-theme :is(.home-tasks-rows,.reference-calendar-events)::-webkit-scrollbar { display: none; }
+.purpose-theme .concept-media[data-reference-instrument] .concept-media-progress progress { flex: none; min-height: 0; height: .5cqw; }
+.purpose-theme .concept-media[data-reference-instrument] .concept-media-progress progress::-webkit-progress-bar { background: #a3b9bf44; border-radius: 8px; }
+.purpose-theme .concept-media[data-reference-instrument] .concept-media-progress progress::-webkit-progress-value { background: var(--concept-accent); border-radius: 8px; }
+.purpose-theme .concept-media[data-reference-instrument] .concept-media-open :is(img,.concept-album-empty) { flex-shrink: 0; }
+.purpose-voltage .purpose-clock-voltage time small { grid-area: auto; inset: 3cqw auto auto 0; }
+.purpose-voltage .purpose-clock-voltage .purpose-minute { transform: scaleX(1.14); transform-origin: left center; }
+.purpose-voltage .purpose-clock-voltage .purpose-clock-date { margin-top: 1cqw; }
+.purpose-voltage .concept-room-control svg.reference-dial-face { width: 100%; height: 100%; color: #bdefff; }
+.purpose-voltage .concept-room-control .reference-dial-center > svg { width: 5cqw; height: 5cqw; color: #deffff; }
+.purpose-voltage .voltage-reference-lighting .concept-room-control { top: 0; }
+.purpose-voltage .voltage-reference-lighting .concept-room-control .reference-dial-center { top: 27%; bottom: 15%; }
+.purpose-voltage .voltage-reference-music .concept-media[data-reference-instrument] .concept-media-progress { bottom: auto; align-items: stretch; }
+.purpose-voltage .concept-media[data-reference-instrument] .concept-media-progress progress::-webkit-progress-value { background: #83ecff; box-shadow: 0 0 .7cqw #3ddaff; }
+.purpose-voltage .home-task-copy { border-radius: 0; }
+.purpose-stillwater .purpose-clock.purpose-clock-stillwater .purpose-clock-time { font-family: Georgia, "Times New Roman", serif; font-size: 31.5cqw; top: 25%; }
+.purpose-stillwater .purpose-clock-stillwater .purpose-clock-date { white-space: normal; }
+.purpose-stillwater .purpose-clock-date > span { display: block; }
+.purpose-stillwater .purpose-clock-enso { transform: scaleY(.88); transform-origin: top center; }
+.purpose-stillwater .reference-calendar-plan { width: max-content; max-width: calc(100% - 7.2cqw); margin-top: auto; flex: 0 0 5.9cqw; align-self: flex-start; }
+.purpose-stillwater .reference-calendar-events { flex: 1; }
+.purpose-stillwater .concept-media[data-reference-instrument="stillwater"] .concept-media-progress { align-items: stretch; height: auto; }
+.purpose-stillwater .concept-media[data-reference-instrument="stillwater"] .concept-media-progress progress { flex: none; width: 100%; height: .4cqw; }
+.purpose-stillwater .concept-media[data-reference-instrument] .concept-media-open { align-self: center; padding-bottom: 0; }
+.purpose-stillwater .concept-media[data-reference-instrument] .concept-media-open > span:not(.concept-album-empty) { padding-bottom: 1.7cqw; }
+.purpose-stillwater .concept-media[data-reference-instrument] .concept-media-progress progress::-webkit-progress-value { background: #bbdbd2; }
+.purpose-stillwater .home-tasks-footer { display: none; }
+.purpose-playhouse .purpose-clock-spindle { position: absolute; width: 6.2%; height: 6.2%; left: 46.9%; top: 46.9%; border-radius: 50%; background: radial-gradient(at 28% 20%, #ffaf82, #ed694b 40%, #b33520); box-shadow: .5cqw .5cqw .5cqw #10292788; }
+.purpose-playhouse .playhouse-reference-tasks .today-task-list { height: 100%; min-height: 0; padding: 0; background: transparent; box-shadow: none; }
+.purpose-playhouse .playhouse-reference-tasks .home-tasks-rows { max-height: none; }
+.purpose-playhouse .playhouse-reference-tasks .home-tasks-footer { display: none; }
+.purpose-playhouse .playhouse-reference-tasks .home-task-row { min-height: 8cqw; grid-template-columns: 6cqw minmax(0,1fr); }
+.purpose-playhouse .playhouse-reference-tasks .home-task-copy { padding: .7cqw 0; border-radius: 0; }
+.purpose-playhouse .concept-media[data-reference-instrument] .concept-media-progress progress::-webkit-progress-value { background: #173b3c; }
+.purpose-playhouse .playhouse-reference-music .concept-volume { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: .8cqw; }
+.purpose-playhouse .playhouse-reference-music .concept-volume > svg { width: 2.7cqw; height: 2.7cqw; }
+@media (max-width:620px) {
+  .purpose-theme .concept-media[data-reference-instrument] .concept-media-progress progress { min-height: 3px; }
+  .purpose-stillwater .purpose-clock.purpose-clock-stillwater .purpose-clock-time { font-size: 30cqw; }
+  .purpose-stillwater .reference-calendar-plan { margin-top: 16px; min-height: 48px; }
+  .purpose-playhouse .playhouse-reference-music .reference-dial-playhouse { min-width: 48px; min-height: 48px; }
+}

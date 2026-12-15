@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "themeId": "voltage",
+  "relativePath": "voltage/cinematic-loop-v1.mp4",
+  "sha256": "0ebc76b5ee2fff5deecba232e2b69a986173473402c9b56075144074b9f12e61",
+  "bytes": 2529626,
+  "width": 900,
+  "height": 1600,
+  "durationSeconds": 12,
+  "fps": 24,
+  "codec": "h264",
+  "audio": false,
+  "sourceRelativePath": "voltage/scene-master.webp",
+  "sourceSha256": "b9609d5d38bc2a0d573fb2fdac26cedb3768dc7465eb5eb3b7cbca05c6d5c852",
+  "generationMethod": "Existing theme artwork with local GSAP/WebGL/Playwright/FFmpeg render"
+}

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "themeId": "stillwater",
+  "relativePath": "stillwater/cinematic-loop-v1.mp4",
+  "sha256": "d6de0a2908fb85a786c145c6d743e2fbbdd5cfe0c1854776f6e114365901a4a0",
+  "bytes": 9996411,
+  "width": 900,
+  "height": 1600,
+  "durationSeconds": 12,
+  "fps": 24,
+  "codec": "h264",
+  "audio": false,
+  "sourceRelativePath": "stillwater/scene-master.webp",
+  "sourceSha256": "805b77b0a985f1ca25047b3964ccbd681db56ef57095ab05431b7ad9815d7404",
+  "generationMethod": "Original Stillwater artwork and built-in ImageGen koi sprites with local GSAP/WebGL/Playwright/FFmpeg render"
+}

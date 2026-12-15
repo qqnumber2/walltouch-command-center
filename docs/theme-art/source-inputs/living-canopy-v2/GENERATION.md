@@ -1,0 +1,30 @@
+# Living Canopy — botanical atrium, 2026-09-10
+
+Generated with the built-in image-generation tool (not the CLI). These are project-owned generated images, not downloaded stock images. The UI target is synthetic design guidance, not a screenshot of working integrations. Its account values, recipes and household claims must never be copied into production data.
+
+## Inputs
+
+- `docs/theme-art/references/illustrated-nature.png`: botanical identity only. Its flat illustration, chunky cards and obsolete privacy UI are not implementation targets.
+- `docs/theme-art/references/approved-gallery-home-dashboard.jpg`: approved material and craft quality, not Gallery's layout.
+
+## Target prompt
+
+Use case: ui-mockup. Create a premium portrait 720x1280 design target for WallTouch Living Canopy, an intimate botanical home atrium dashboard. References: image 1 is the prior low-fidelity green theme, use only botanical identity, never its chunky shapes or obsolete lock/private UI. Image 2 is the approved Gallery quality bar for material subtlety and real environmental depth, NOT its layout. Design an original layered-ribbon composition, not Gallery's card grid. Background: sophisticated painterly botanical conservatory, delicate fern and olive-leaf canopy peripheral, muted moss/jade glass, slender warm bronze greenhouse ribs, dappled amber light and a tiny distant water court visible through bottom breathing space. Subtle depth, tactile handcrafted botanical illustration with realistic light, not flat vector or cartoon. No wildlife, owls, characters. Top 25%: generous elegant light-weight clock '6:20 PM', 'Thursday, September 10', small 'LIVING CANOPY' eyebrow left; expressive sun/cloud weather '72°', 'Partly cloudy', 'Atlanta' at upper right with compact Fri/Sat/Sun highs/lows/rain forecasts beneath. Central area: a thin home-status ribbon then a three-column agenda ribbon '11:30 Contractor walkthrough', '2:00 Pick up groceries', '6:30 Family dinner'. Below: asymmetric reading columns Tasks left and Briefing right, discreet hairlines and transparent green glass. Lower area: slim Investments sparkline ribbon, a Recipe and Family photos row with small actual images. All text crisp readable ivory, restrained sage accent, light strokes, comfortable density. Floating bottom capsule five simple line icons and labels Home, Media, Today, Board, Apps, small settings icon. No lock, owner mode, private shields, giant connection buttons. Full bleed, edge-to-edge, no phone frame. UI perfectly aligned, one viewport, no wasteful empty half-screen. Render a complete target screen; runtime will implement real text separately.
+
+Output saved as `docs/theme-art/targets/living-canopy-today-v2.png`. Original output basename: `exec-f60a31bb-d80b-45e8-913b-6944af298623.png`.
+
+## Environment prompt
+
+Edit the referenced Living Canopy target into a production background asset only. Preserve this exact intimate botanical conservatory environment, bronze arched ribs, delicate leaves around edges, fern layers, jade/moss palette, warm filtered late afternoon light, lower water court and tactile painterly depth. REMOVE EVERY interface element entirely: all typography/text/numbers, clock, weather/sun/cloud icons, dividers, glass panels/cards/capsules, charts, food photos and thumbnails, controls, navigation, logos and decorative UI icons. Fill those areas with continuous environment, not dark blank rectangular holes. Output portrait 9:16 high quality full bleed 1440x2560 if possible. IMPORTANT CONTENT SAFE ZONES: upper-left clock area and upper-right weather area should have restrained dark-moss low-contrast soft detail, no direct sun or bright beams behind them; central middle 65% should have soft distant botanical detail with contrast controlled, not a busy leaf wall. Most crisp foliage and warm specular highlights on narrow outer edges and lower 20%. Far background conservatory in soft atmospheric focus; foreground leaves tactile. No people, wildlife, owls, cartoon primitives, added furniture, labels, UI, frames, flat vector shapes or watermark. This is a clean standalone environmental backdrop, not a screenshot.
+
+Output: `environment.png`. Original output basename: `exec-35f9ab46-6609-4b89-a9cf-b7d6b37493a4.png`.
+
+## Foliage prompt
+
+Use case: background-extraction. Generate ONE production transparent-background botanical foreground sprite matching the painterly realistic olive and fern foliage of the referenced Living Canopy conservatory. Only a delicate slender olive branch extending inward from the LEFT frame edge with several small clusters of narrow deep-green leaves, warm gold rim light. Fine believable leaf veins and soft shading, premium detailed botanical illustration, not vector. Arrangement: stem enters at middle left, curves gently downward/right to a fine tip, leafy cluster occupies lower-left and left quarter, leaves taper to right. Intended as a peripheral gently swaying foreground in a green-glass dashboard, so no giant leaf shapes and no central busy mass. LANDSCAPE 3:2 canvas, actual fully transparent alpha background and all gaps between leaves transparent. Absolutely no greenhouse, water, pots, panels, text, shadows on a background, checkerboard, rectangular opaque backdrop, glow cloud or extra objects. Produce a clean isolated cutout with antialiased edges. Preserve style and light from reference, not its full scene.
+
+Output: `foliage.png`. Original output basename: `exec-a899e80b-7345-4608-8dfc-998a10335bed.png`. Inspected RGBA metadata: 1536x1024, alpha minimum 0, maximum 254. Runtime conversion must retain alpha.
+
+## Review limits
+
+The generated target chose serif display type, added a slogan, used six equal navigation labels and invented household status. These are not requirements: preserve the actual five-route dock plus compact Settings, actual service state, and live data. The environment has bright upper-right light, so the renderer must provide a quiet weather backing. A generated target alone is not evidence of integrated visual completion.

@@ -1,0 +1,13 @@
+native/display-watch/WallTouch.DisplayWatch.cs text eol=lf
+docs/theme-art/**/*.md text eol=lf
+docs/theme-art/**/*.json text eol=lf
+docs/theme-art/**/*.txt text eol=lf
+docs/theme-art/source-inputs/immersive-worlds-scene.html text eol=lf
+resources/provisioning/*.ps1 text eol=crlf
+resources/pokemon-guide/source/*.html text eol=crlf
+resources/**/*.png -text
+resources/traffic-lab/app/** -text
+resources/traffic-lab/traffic-lab-manifest.json text eol=lf
+resources/RESOURCE-MANIFEST.json text eol=lf
+src/main/provisioning/resourceManifest.generated.ts text eol=lf
+resources/voice/** -text

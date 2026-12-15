@@ -1,0 +1,9 @@
+.home-spotify-dialog { box-sizing: border-box; width: min(980px, calc(100vw - 48px)); max-height: calc(100dvh - 64px); padding: 0; overflow: auto; overscroll-behavior: contain; color: var(--wt-surfaceText); border: 1px solid var(--wt-border); border-radius: 30px; background: color-mix(in srgb, var(--wt-surface) 88%, transparent); box-shadow: 0 26px 100px #0009; backdrop-filter: blur(28px) saturate(1.15); }
+.home-spotify-dialog::backdrop { background: color-mix(in srgb, #02050b 72%, transparent); backdrop-filter: blur(8px); }
+.home-spotify-dialog > header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 24px 28px; border-bottom: 1px solid var(--wt-border); background: color-mix(in srgb, var(--wt-surface) 90%, transparent); backdrop-filter: blur(24px); }
+.home-spotify-dialog h1 { margin: 4px 0 0; font-family: var(--wt-today-display-family, inherit); font-size: clamp(34px, 4vw, 54px); font-weight: 500; }
+.home-spotify-dialog > header button { width: 72px; height: 72px; flex: none; border-radius: 50%; border: 1px solid var(--wt-border); color: inherit; background: var(--wt-surfaceElevated); }
+.home-spotify-dialog > header button svg { width: 28px; height: 28px; }
+.home-spotify-dialog-body { box-sizing: border-box; height: clamp(300px, 70dvh, 650px); min-height: 0; padding: 28px; }
+.home-spotify-dialog .home-spotify { height: 100%; min-height: 0; overflow: auto; border-radius: 24px; background: color-mix(in srgb, var(--wt-surfaceElevated) 72%, transparent); }
+@media (max-width: 700px) { .home-spotify-dialog { width: calc(100vw - 20px); max-height: calc(100dvh - 20px); border-radius: 22px; } .home-spotify-dialog > header, .home-spotify-dialog-body { padding: 18px; } }

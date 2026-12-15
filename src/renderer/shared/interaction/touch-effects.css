@@ -1,0 +1,12 @@
+.touch-effects-layer { position: absolute; inset: 0; overflow: hidden; pointer-events: none !important; contain: strict; }
+.touch-effects-layer--app, .touch-effects-layer--home { position: fixed; z-index: 2147483646; }
+.touch-effects-layer > canvas { width: 100%; height: 100%; display: block; pointer-events: none !important; }
+.touch-effects-layer[data-touch-effects-mode="off"], .touch-effects-layer[data-touch-effects-paused="true"] { visibility: hidden; }
+.touch-effects-settings { display: grid; gap: 10px; margin: 0 0 18px; padding: 18px; border: 1px solid var(--wt-border); border-radius: 18px; color: var(--wt-surfaceText); }
+.touch-effects-settings h2, .touch-effects-settings p { margin: 0; }
+.touch-effects-settings p { font-size: .88rem; color: var(--wt-mutedText); }
+.touch-effects-settings .wt-segmented { max-width: 540px; }
+.touch-effects-preview { position: relative; isolation: isolate; height: 170px; overflow: hidden; border: 1px dashed var(--wt-border); border-radius: 12px; background: #142d3b; color: #daeff3; touch-action: none; user-select: none; }
+.touch-effects-preview > span { position: absolute; inset: 0; display: grid; place-content: center; padding: 20px; text-align: center; pointer-events: none; }
+@media (prefers-reduced-motion: reduce), (forced-colors: active) { .touch-effects-layer { display: none; } }
+@media (forced-colors: active) { .touch-effects-preview { background: Canvas; color: CanvasText; border-color: CanvasText; } }

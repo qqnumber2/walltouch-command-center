@@ -1,0 +1,45 @@
+.home-hue-choices {
+  --home-text: var(--wt-surfaceText); --home-surface: var(--wt-surface); --home-line: var(--wt-border); --home-accent: var(--wt-primary); --home-reading-surface: var(--wt-surfaceElevated);
+  box-sizing: border-box; width: min(960px, calc(100vw - 32px)); max-height: calc(100dvh - 48px); padding: 0;
+  color: var(--wt-surfaceText); background: var(--wt-surface); border: 1px solid var(--wt-border); border-radius: 28px;
+  box-shadow: 0 24px 90px #0007; overflow: hidden; font: 20px/1.45 "WallTouch Manrope", sans-serif;
+}
+.home-hue-choices[open] { display: flex; flex-direction: column; }
+.home-hue-choices::backdrop { background: #071015b3; }
+.home-hue-choices .home-hue-choices-header { display: flex; flex: none; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 28px; border-bottom: 1px solid var(--wt-border); }
+.home-hue-choices-header > div { display: flex; align-items: center; gap: 14px; }
+.home-hue-choices .home-hue-choices-header h2 { margin: 0; font: 500 30px/1.2 "WallTouch Manrope", sans-serif; }
+.home-hue-choices.home-hue-choices button { color: inherit; font: inherit; border: 1px solid var(--wt-border); border-radius: 16px; background: var(--wt-surfaceElevated); padding: 12px; }
+.home-hue-choices.home-hue-choices button:disabled { opacity: .5; }
+.home-hue-choices.home-hue-choices button:focus-visible { outline: 3px solid var(--wt-primary); outline-offset: 3px; }
+.home-hue-choices .home-hue-choices-header > button { display: grid; place-items: center; flex: none; width: 72px; border-radius: 50%; }
+.home-hue-choices .home-hue-choices-body { min-height: 0; overflow: auto; overscroll-behavior: contain; touch-action: pan-y; padding: 24px; }
+.home-hue-choices .home-hue-saved-scenes { margin-bottom: 24px; }
+.home-hue-choices .home-hue-saved-scenes h3 { margin: 0 0 16px; font: 500 24px/1.3 "WallTouch Manrope", sans-serif; }
+.home-hue-choices .home-hue-saved-scenes > div { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+.home-hue-choices .home-hue-saved-scenes button { display: flex; align-items: center; gap: 12px; text-align: left; overflow-wrap: anywhere; }
+.home-hue-choices .home-hue-saved-scenes button svg { width: 24px; height: 24px; flex: none; }
+.home-hue-choices .hue-mood-heading h2 { margin: 5px 0 8px; font: 500 28px/1.3 "WallTouch Manrope", sans-serif; }
+.home-hue-choices .hue-mood-panel p, .home-hue-choices .home-hue-saved-scenes p { margin: 12px 0 0; font-size: 18px; }
+.home-hue-choices .hue-mood-panel { padding: 20px; }
+.home-hue-choices .hue-mood-panel :is(input, select) { box-sizing: border-box; }
+.home-hue-choices .hue-mood-presets > button { min-height: 120px; }
+.home-hue-choices .hue-mood-presets strong { font-size: 19px; }
+.home-hue-choices .hue-mood-presets button[aria-pressed="true"] { outline: 2px solid var(--wt-primary); outline-offset: 2px; background: color-mix(in srgb, var(--wt-primary) 16%, var(--wt-surface)); }
+.concept-orbital .concept-scenes .concept-scene-action > span { width: 7.1cqw; height: 7.1cqw; }
+.world-home .concept-lighting .concept-scenes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); width: 100%; flex: none; gap: .5cqw; }
+.world-home .concept-scenes .concept-scene-action { padding: 0; min-height: 64px; }
+.world-home .concept-scenes .concept-scene-action > span { width: 6cqw; height: 6cqw; min-width: 44px; min-height: 44px; }
+.canopy-reference .concept-scenes .concept-scene-action > span { width: 7cqw; height: 7cqw; }
+.purpose-voltage .voltage-reference-lighting .concept-lighting .concept-scenes { margin-top: 1cqw; margin-bottom: 1cqw; gap: .8cqw; }
+.purpose-voltage .voltage-reference-lighting .concept-scenes .concept-scene-action { min-height: max(64px, 7cqw); }
+.purpose-voltage .voltage-reference-lighting .concept-scenes .concept-scene-action > span { width: 6.2cqw; height: 6.2cqw; }
+@media (max-width: 600px) {
+  .home-hue-choices .home-hue-choices-header { padding: 16px; }
+  .home-hue-choices .home-hue-choices-header h2 { font-size: 24px; }
+  .home-hue-choices .home-hue-choices-body { padding: 16px; }
+  .home-hue-choices .hue-mood-panel { padding: 16px; }
+  .home-hue-choices .hue-mood-presets { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .home-hue-choices .hue-mood-presets > button { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .home-hue-choices .hue-mood-presets > button > * { grid-column: 1; }
+}

@@ -1,0 +1,118 @@
+/* Foreground measurements follow voltage-approved.png (948 × 1659). */
+@media (min-width: 621px) {
+  /* Keep the authored canvas from leaving a strip on taller fullscreen displays. */
+  .home-widgets-host .today-composition.purpose-voltage { min-height: 100dvh; }
+}
+
+.purpose-voltage .purpose-brand { left: 7.3%; top: 1.9%; gap: 2.2cqw; }
+.purpose-voltage .purpose-brand > svg { width: 3cqw; height: 3cqw; color: #c8f35b; }
+.purpose-voltage .purpose-brand strong { font-size: 2.65cqw; letter-spacing: .54em; }
+.purpose-voltage .purpose-brand small { font-size: 1.6cqw; line-height: 1.35; color: #afcedd; }
+.purpose-voltage .voltage-reference-motto { position: absolute; left: 54.4%; top: 10.1%; color: #caf6ff; font: 600 1.22cqw/1.65 "WallTouch Space Grotesk", sans-serif; text-transform: uppercase; text-shadow: 0 0 .6cqw #29c6ff; transform: skewY(9deg) scaleX(.8); transform-origin: top left; }
+
+.purpose-voltage .purpose-clock-slot { left: 7.5%; top: 8.6%; width: 38%; height: 19.2%; }
+.purpose-voltage .purpose-clock-voltage .purpose-clock-time { position: relative; display: grid; grid-template-columns: 1fr; justify-content: start; font-family: "WallTouch Space Grotesk", sans-serif; font-size: 50cqw; font-weight: 700; letter-spacing: -.075em; line-height: .81; }
+.purpose-voltage .purpose-clock-voltage .purpose-hour { grid-area: 1 / 1; padding-left: 13cqw; }
+.purpose-voltage .purpose-clock-voltage .purpose-minute { grid-area: 2 / 1; margin-top: 1.8cqw; }
+.purpose-voltage .purpose-clock-voltage :is(.purpose-hour,.purpose-minute) { width: fit-content; background: linear-gradient(#f5feff 7%, #8bdaf0 47%, #c9f6ff 64%, #5fbbd6 90%); background-clip: text; -webkit-text-fill-color: transparent; -webkit-text-stroke: .35cqw #c0faff; text-shadow: 0 0 3cqw #35dfff80; }
+.purpose-voltage .purpose-clock-voltage time small { position: absolute; inset: 3cqw auto auto 0; padding: 0; margin: 0; color: #c2eef6; font: 400 6.7cqw/1 "WallTouch Manrope", sans-serif; letter-spacing: 0; text-shadow: none; }
+.purpose-voltage .purpose-clock-voltage .purpose-clock-date { margin-top: 5cqw; width: 112%; max-width: none; font: 400 5.7cqw/1.35 "WallTouch Manrope", sans-serif; white-space: nowrap; }
+
+.purpose-voltage .concept-weather { left: 64.5%; top: 9.9%; width: 30%; height: 13.7%; }
+.purpose-voltage .concept-weather-current { flex-basis: 51%; align-content: start; padding-top: .7cqw; }
+.purpose-voltage .concept-weather-current > :is(.today-weather-artwork,.concept-weather-image) { width: 10.5cqw; height: 10.5cqw; left: 0; top: 0; }
+.purpose-voltage .concept-weather-current > :is(.concept-temperature,.concept-conditions) { margin-left: 38%; }
+.purpose-voltage .concept-temperature { font-size: 7.2cqw; font-weight: 400; line-height: 1; }
+.purpose-voltage .concept-conditions { font-size: 2.1cqw; line-height: 1.5; }
+.purpose-voltage .concept-location { display: none; }
+.purpose-voltage .concept-forecast { border-color: #a9d7e555; padding-top: 1.5cqw; }
+.purpose-voltage .concept-forecast > button { padding: 0 .4cqw; text-transform: uppercase; font-size: 1.55cqw; gap: .6cqw; }
+.purpose-voltage .concept-forecast :is(.today-weather-artwork,.concept-weather-image) { width: 5cqw; height: 5cqw; }
+.purpose-voltage .concept-forecast strong { font-size: 1.85cqw; font-weight: 400; }
+.purpose-voltage .concept-forecast small { display: none; }
+
+.purpose-voltage .voltage-reference-lighting { left: 6.2%; top: 29%; width: 65.5%; height: 22.8%; border: 1px solid #8bd7e22b; border-radius: 0; padding: 0 2cqw; background: linear-gradient(105deg, #0410178c, #05192580); }
+.purpose-voltage .voltage-reference-lighting > h2 { height: 5.2cqw; margin: 0; display: flex; gap: 1.5cqw; font-size: 2cqw; letter-spacing: .35em; }
+.purpose-voltage .voltage-reference-lighting > h2::after { content: ""; height: 1px; background: #9de5ef80; flex: 1; order: 1; }
+.purpose-voltage .voltage-reference-lighting > h2 > small { order: 2; font-size: 1.25cqw; letter-spacing: .14em; white-space: nowrap; color: #a7d9ed; }
+.purpose-voltage .voltage-reference-lighting .concept-lighting { grid-template-columns: 60% 40%; height: calc(100% - 5.2cqw); background: transparent; }
+.purpose-voltage .voltage-reference-lighting .concept-atmosphere-title { display: none; }
+.purpose-voltage .voltage-reference-lighting .reference-dial-center > output { order: 0; font-size: 4.7cqw; }
+.purpose-voltage .voltage-reference-lighting .concept-scenes { grid-column: 2; margin: 1.8cqw 0 3cqw; gap: 1.7cqw; justify-content: start; }
+.purpose-voltage .voltage-reference-lighting .concept-scene-action { min-height: 7.7cqw; gap: 2cqw; }
+.purpose-voltage .voltage-reference-lighting .concept-scene-action > span { width: 7.2cqw; height: 7.2cqw; }
+.purpose-voltage .voltage-reference-lighting .concept-scene-action small { font-size: 2.05cqw; }
+.purpose-voltage .voltage-reference-lighting .concept-scene-action:first-child { border-color: #a1f7ff; box-shadow: 0 0 1.5cqw #4deaff80, inset 0 0 1cqw #3baded40; }
+
+.purpose-voltage .purpose-calendar { left: 6.2%; top: 53.3%; width: 87.6%; height: 7.6%; border: 0; border-bottom: 1px solid #92d8f03b; padding: 0; background: linear-gradient(90deg, #040e178a, #040e1733); }
+.purpose-voltage .reference-calendar-heading { font-size: 2cqw; letter-spacing: .38em; text-transform: uppercase; }
+.purpose-voltage .reference-calendar-heading h2 { flex: 1; display: flex; align-items: center; gap: 2cqw; font-size: 2cqw; letter-spacing: .38em; }
+.purpose-voltage .reference-calendar-heading h2::after { content: ""; flex: 1; height: 1px; background: #9bdcec66; }
+.purpose-voltage .reference-calendar-heading > button { font-size: 1.45cqw; letter-spacing: .12em; }
+.purpose-voltage .reference-calendar-events { min-height: 0; }
+.purpose-voltage .reference-event { min-height: 8.4cqw; }
+.purpose-voltage .reference-event-time { min-width: 17cqw; padding-right: 3cqw; border-right: 1px solid #a2e7ff88; text-align: center; color: #8ce9ff; font-size: 2.45cqw; }
+.purpose-voltage .reference-event-copy { padding-left: 3cqw; }
+.purpose-voltage .reference-event-copy strong { font-size: 2.5cqw; font-weight: 400; }
+.purpose-voltage .reference-event-copy small { font-size: 1.8cqw; color: #afd5ec; }
+
+.purpose-voltage .voltage-reference-tasks { left: 6.2%; top: 61.3%; width: 87.6%; height: 15.4%; padding: 0; border: 0; background: linear-gradient(90deg, #030d1780, #07142145); }
+.purpose-voltage .voltage-reference-tasks .today-task-list { height: 100%; display: flex; flex-direction: column; gap: 0; min-height: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; background: none; color: #eaf4fc; }
+.purpose-voltage .voltage-reference-tasks .home-tasks-toolbar { flex: 0 0 5.4cqw; margin: 0 0 .5cqw; gap: 1.8cqw; }
+.purpose-voltage .voltage-reference-tasks .home-tasks-heading-icon { display: none; }
+.purpose-voltage .voltage-reference-tasks .home-tasks-toolbar::after { content: ""; flex: 1; height: 1px; background: #9bdcec66; order: 1; }
+.purpose-voltage .voltage-reference-tasks .today-task-mode-picker { flex: 0 1 auto; width: 10.2cqw; min-height: 44px; padding: 0; border: 0; margin: 0; background: transparent; font: 400 2cqw "WallTouch Manrope", sans-serif; letter-spacing: .36em; text-transform: uppercase; appearance: none; }
+.purpose-voltage .voltage-reference-tasks .home-tasks-toolbar > .home-task-add { order: 2; display: inline-flex; align-items: center; gap: 2cqw; width: auto; height: 5cqw; min-height: 44px; color: #8ee9ff; border-radius: 0; }
+.purpose-voltage .voltage-reference-tasks .home-tasks-toolbar > .home-task-add::after { content: "Add task"; font: 400 1.8cqw "WallTouch Manrope", sans-serif; white-space: nowrap; padding-right: 1cqw; }
+.purpose-voltage .voltage-reference-tasks [data-home-tasks-mode="lists"] .home-tasks-toolbar > .home-task-add::after { content: "Add list"; }
+.purpose-voltage .voltage-reference-tasks [data-home-tasks-mode="reminders"] .home-tasks-toolbar > .home-task-add::after { content: "Add reminder"; }
+.purpose-voltage .voltage-reference-tasks [data-home-tasks-mode="reminders"] .today-task-mode-picker { width: 19cqw; }
+.purpose-voltage .voltage-reference-tasks .home-tasks-toolbar > .home-task-add svg { width: 5cqw; height: 5cqw; padding: .9cqw; border: 1px solid #7ad8ff; border-radius: 50%; box-shadow: 0 0 1cqw #138dff35; }
+.purpose-voltage .voltage-reference-tasks :is(.home-tasks-rows,.today-dense-rows) { flex: 1; min-height: 0; max-height: none; overflow-y: auto; scrollbar-width: none; }
+.purpose-voltage .voltage-reference-tasks :is(.home-tasks-rows,.today-dense-rows)::-webkit-scrollbar { display: none; }
+.purpose-voltage .voltage-reference-tasks :is(.home-task-row,.today-task-row) { grid-template-columns: 6.4cqw minmax(0, 1fr); gap: 1.8cqw; border: 0; min-height: 7.2cqw; }
+.purpose-voltage .voltage-reference-tasks :is(.home-task-copy,.today-dense-action) { min-height: 7.2cqw !important; padding: .6cqw 0; gap: .4cqw; border-bottom: 1px solid #99cce247; }
+.purpose-voltage .voltage-reference-tasks :is(.home-task-row,.today-task-row):last-child :is(.home-task-copy,.today-dense-action) { border-bottom: 0; }
+.purpose-voltage .voltage-reference-tasks :is(.home-task-copy,.today-entry-copy) strong { font: 400 2cqw/1.35 "WallTouch Manrope", sans-serif; }
+.purpose-voltage .voltage-reference-tasks :is(.home-task-copy,.today-entry-copy) small { font: 400 1.45cqw/1.3 "WallTouch Manrope", sans-serif; color: #aecce0; opacity: 1; }
+.purpose-voltage .voltage-reference-tasks :is(.home-task-check,.today-task-toggle) { place-self: center; width: 5.5cqw; height: 5.5cqw; min-height: 44px !important; min-width: 44px !important; display: grid; place-items: center; padding: 0; }
+.purpose-voltage .voltage-reference-tasks :is(.home-task-check,.today-task-toggle) svg { width: 4.1cqw; height: 4.1cqw; stroke-width: 1.5; }
+.purpose-voltage .voltage-reference-tasks :is(.home-task-check,.today-task-toggle)[aria-pressed="true"] svg { color: #123226; background: #cef767; padding: .6cqw; border-radius: 50%; stroke-width: 3; }
+.purpose-voltage .voltage-reference-tasks .home-tasks-footer { display: none; }
+.purpose-voltage .voltage-reference-tasks .today-module-heading { min-height: 5.4cqw; font: 400 2cqw "WallTouch Manrope", sans-serif; letter-spacing: .35em; }
+.purpose-voltage .voltage-reference-tasks .today-module-heading svg { display: none; }
+.purpose-voltage .voltage-reference-tasks .today-compact-state { font-size: 1.3cqw; }
+
+.purpose-voltage .voltage-reference-music { left: 3.3%; top: 77%; width: 90.7%; height: 8.7%; padding: 1.5cqw 3.8cqw; border: 1px solid #9bd7e545; border-radius: 1cqw; background: linear-gradient(110deg, #000911ae, #07172180); }
+.purpose-voltage .voltage-reference-music .concept-media { height: 100%; }
+.purpose-voltage .voltage-reference-music .concept-media-open { gap: 3cqw; }
+.purpose-voltage .voltage-reference-music .concept-media[data-reference-instrument] .concept-media-open { padding-bottom: 0; }
+.purpose-voltage .voltage-reference-music .concept-media-open > span:not(.concept-album-empty) { padding-bottom: 2.5cqw; }
+.purpose-voltage .voltage-reference-music .concept-media-open :is(img,.concept-album-empty) { width: 11.8cqw; height: 11.4cqw; flex-basis: 11.8cqw; border-radius: 1cqw; }
+.purpose-voltage .voltage-reference-music .concept-media-open strong { font-size: 2.4cqw; font-weight: 400; }
+.purpose-voltage .voltage-reference-music .concept-media-open small { font-size: 1.7cqw; color: #bbdaec; }
+.purpose-voltage .voltage-reference-music .concept-transport { gap: 2cqw; }
+.purpose-voltage .voltage-reference-music .concept-transport .concept-play { width: 8.8cqw; height: 8.8cqw; border: 2px solid #95efff; background: #000d1366; }
+.purpose-voltage .voltage-reference-music .concept-transport svg { width: 3.6cqw; height: 3.6cqw; }
+.purpose-voltage .voltage-reference-music .concept-media[data-reference-instrument] .concept-media-progress { left: 14.8cqw; top: 72%; width: 39.5%; }
+.purpose-voltage .voltage-reference-music .concept-media-progress small { position: absolute; right: 0; bottom: 1.2cqw; color: #acc5d8; }
+
+@media (max-width: 620px) {
+  .purpose-voltage :is(.purpose-clock-slot,.concept-weather,.voltage-reference-lighting,.purpose-calendar,.voltage-reference-tasks,.voltage-reference-music) { position: relative; inset: auto; width: 100%; }
+  .purpose-voltage .purpose-brand { top: 24px; left: 22px; }
+  .purpose-voltage .purpose-brand strong { font-size: 25px; }
+  .purpose-voltage .purpose-brand small { font-size: 13px; }
+  .purpose-voltage .voltage-reference-motto { display: none; }
+  .purpose-voltage .purpose-clock-slot { height: 300px; }
+  .purpose-voltage .concept-weather { height: 220px; }
+  .purpose-voltage .voltage-reference-lighting { height: 310px; }
+  .purpose-voltage .purpose-calendar { height: 140px; }
+  .purpose-voltage .voltage-reference-tasks { height: 300px; }
+  .purpose-voltage .voltage-reference-music { height: 150px; }
+  .purpose-voltage .voltage-reference-tasks :is(.home-task-copy,.today-entry-copy) strong { font-size: 16px; }
+  .purpose-voltage .voltage-reference-tasks :is(.home-task-copy,.today-entry-copy) small { font-size: 12px; }
+  .purpose-voltage .voltage-reference-tasks .home-tasks-toolbar > .home-task-add::after { font-size: 13px; }
+  .purpose-voltage .voltage-reference-tasks .today-task-mode-picker { width: 100px; font-size: 17px; }
+  .purpose-voltage .voltage-reference-tasks .home-tasks-toolbar { min-height: 48px; }
+  .purpose-voltage .voltage-reference-tasks .home-task-check svg { width: 30px; height: 30px; }
+}

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "themeId": "signal-lattice",
+  "relativePath": "signal-lattice/cinematic-loop-v1.mp4",
+  "sha256": "8e5a423483becca71d1ea1f59f9270d995ec875e8e01e89cbdb55ac153869ec9",
+  "bytes": 1156300,
+  "width": 900,
+  "height": 1600,
+  "durationSeconds": 12,
+  "fps": 24,
+  "codec": "h264",
+  "audio": false,
+  "sourceRelativePath": "signal-lattice/base.webp",
+  "sourceSha256": "fff8dbfb1645a9b99442c7a8d5d97a0e51077f1e4794f7229c70d3e5d60296bd",
+  "generationMethod": "Existing theme artwork with local GSAP/WebGL/Playwright/FFmpeg render"
+}

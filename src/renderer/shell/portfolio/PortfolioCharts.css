@@ -1,0 +1,46 @@
+.portfolio-chart-card { padding: clamp(22px, 2.3vw, 34px); border: 1px solid var(--border-subtle, #ffffff26); border-radius: 26px; background: color-mix(in srgb, var(--surface, #14231c) 32%, transparent); }
+.portfolio-chart-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px; }
+.portfolio-chart-heading h2 { margin: 5px 0 0; }
+.portfolio-chart-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+.portfolio-chart-tabs button { min-width: 64px; min-height: 52px; padding: 10px 16px; border-radius: 18px; border: 1px solid transparent; color: inherit; background: transparent; font: inherit; cursor: pointer; }
+.portfolio-chart-tabs button[aria-pressed="true"] { border-color: var(--accent, #c6df96); background: color-mix(in srgb, var(--accent, #c6df96) 16%, transparent); }
+.portfolio-chart-card button:focus-visible, .portfolio-price-plot:focus-visible { outline: 3px solid var(--accent, #c6df96); outline-offset: 3px; }
+.portfolio-chart-note { font-size: clamp(14px, 1.2vw, 18px); line-height: 1.55; opacity: .7; margin: 14px 0 0; }
+.portfolio-allocation-body { display: grid; grid-template-columns: minmax(190px, .9fr) minmax(230px, 1.1fr); align-items: center; gap: 24px; margin-top: 24px; }
+.portfolio-donut-wrap { position: relative; width: min(100%, 330px); justify-self: center; }
+.portfolio-donut { display: block; width: 100%; overflow: visible; }
+.portfolio-color-0 { --chart-color: var(--accent, #b9dc91); } .portfolio-color-1 { --chart-color: #77c5bd; } .portfolio-color-2 { --chart-color: #b6a3dc; } .portfolio-color-3 { --chart-color: #e7ba76; } .portfolio-color-4 { --chart-color: #dd9797; } .portfolio-color-5 { --chart-color: #a1aebc; }
+.portfolio-donut circle { stroke: var(--chart-color); transition: stroke-width 140ms; }
+.portfolio-donut-detail { position: absolute; inset: 23%; display: flex; flex-direction: column; justify-content: center; text-align: center; gap: 8px; pointer-events: none; }
+.portfolio-donut-detail strong { font-size: clamp(20px, 2vw, 32px); overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.portfolio-donut-detail span, .portfolio-donut-detail small { font-size: clamp(12px, 1.15vw, 17px); opacity: .8; }
+.portfolio-allocation-legend { display: grid; gap: 4px; }
+.portfolio-allocation-legend button { display: flex; align-items: center; gap: 13px; min-height: 66px; padding: 10px 14px; color: inherit; font: inherit; text-align: left; border: 1px solid transparent; border-radius: 14px; background: transparent; cursor: pointer; }
+.portfolio-allocation-legend button[aria-pressed="true"] { border-color: var(--border-subtle, #ffffff40); background: #ffffff0b; }
+.portfolio-allocation-legend i { width: 10px; height: 10px; border-radius: 50%; background: var(--chart-color); flex: none; }
+.portfolio-allocation-legend span { flex: 1; } .portfolio-allocation-legend small { display: block; font-size: .78em; opacity: .7; margin-top: 4px; } .portfolio-allocation-legend strong { font-size: .9em; font-weight: 500; }
+.portfolio-price-value { display: flex; flex-wrap: wrap; align-items: baseline; gap: 18px; margin: 24px 0 10px; }
+.portfolio-price-value strong { font-size: clamp(30px, 3vw, 46px); font-variant-numeric: tabular-nums; font-weight: 400; }
+.portfolio-price-value span { font-size: clamp(17px, 1.5vw, 22px); }
+.portfolio-price-quote, .portfolio-history-close { display: grid; gap: 5px; min-width: 0; }
+.portfolio-price-quote { padding-right: 24px; border-right: 1px solid var(--border-subtle, #ffffff26); }
+.portfolio-price-value > span { align-self: end; padding-bottom: 6px; }
+.portfolio-price-value time { white-space: nowrap; }
+.portfolio-price-positive { color: var(--wt-success, #b9dc91); } .portfolio-price-negative { color: var(--wt-danger, #efacac); }
+.portfolio-price-chart-frame { position: relative; padding-right: 76px; margin-top: 18px; }
+.portfolio-price-plot { display: block; width: 100%; height: clamp(180px, 18vw, 280px); overflow: visible; touch-action: pan-y; }
+.portfolio-price-grid { stroke: currentColor; opacity: .12; stroke-dasharray: 4 6; }
+.portfolio-price-line { fill: none; stroke: var(--accent, #b9dc91); stroke-width: 3; vector-effect: non-scaling-stroke; stroke-linejoin: round; stroke-linecap: round; }
+.portfolio-price-axis { position: absolute; right: 0; inset-block: 0; display: flex; flex-direction: column; justify-content: space-between; font-size: 14px; opacity: .65; font-variant-numeric: tabular-nums; }
+.portfolio-price-dates { display: flex; justify-content: space-between; font-size: 14px; opacity: .65; margin: 8px 76px 12px 0; }
+.portfolio-price-inspect { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; min-height: 52px; font-size: 17px; }
+.portfolio-price-inspect input { flex: 1; min-width: 100px; min-height: 44px; accent-color: var(--accent, #b9dc91); cursor: ew-resize; }
+.portfolio-sparkline { display: block; width: 100%; height: 78px; overflow: visible; }
+.portfolio-chart-selector { display: flex; align-items: center; gap: 14px; margin: 10px 0 22px; font-size: 18px; flex-wrap: wrap; }
+.portfolio-chart-selector select { font: inherit; color: inherit; background: var(--surface, #14231c); border: 1px solid var(--wt-border, #ffffff40); padding: 12px 18px; min-height: 54px; border-radius: 16px; }
+.portfolio-holding-select { background: none; border: 0; color: inherit; text-align: left; font: inherit; padding: 8px 0; min-height: 60px; cursor: pointer; }
+.portfolio-holding-select[aria-pressed="true"] strong { color: var(--wt-primary, #b9dc91); }
+@media (max-width: 620px) { .portfolio-allocation-body { grid-template-columns: 1fr; } .portfolio-donut-wrap { max-width: 260px; } .portfolio-chart-card { padding: 18px; } .portfolio-price-chart-frame { padding-right: 62px; } .portfolio-price-axis { font-size: 12px; } }
+.portfolio-chart-card, .portfolio-sparkline { --accent: var(--wt-primary, #b9dc91); --border-subtle: var(--wt-border, #ffffff26); }
+.portfolio-chart-region { scroll-margin-top: 22px; margin-top: 24px; }
+.portfolio-route-summary > .portfolio-allocation { margin-top: 24px; }

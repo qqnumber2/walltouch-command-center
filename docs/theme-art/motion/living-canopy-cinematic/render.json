@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "themeId": "living-canopy-cinematic",
+  "relativePath": "living-canopy-cinematic/loop.mp4",
+  "sha256": "640689a0b10db92a3347be044887fd07fcc33ccdc993b3d5a569ccdedb1ef6e3",
+  "bytes": 14198095,
+  "width": 900,
+  "height": 1600,
+  "durationSeconds": 12,
+  "fps": 24,
+  "codec": "h264",
+  "audio": false,
+  "sourceRelativePath": "living-canopy/environment-v2.webp",
+  "sourceSha256": "697f9b0a51163e75afdb477caa2150563ea543bd2748e3302939e4879acdacc0",
+  "generationMethod": "Local GSAP/Hyperframes render"
+}

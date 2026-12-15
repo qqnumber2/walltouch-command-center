@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "themeId": "deep-space",
+  "relativePath": "deep-space/cinematic-loop-v1.mp4",
+  "sha256": "376ed73ce72616c228f10c7a4a14e5827ff65020328c98d00f399da7577374e8",
+  "bytes": 1475385,
+  "width": 900,
+  "height": 1600,
+  "durationSeconds": 12,
+  "fps": 24,
+  "codec": "h264",
+  "audio": false,
+  "sourceRelativePath": "deep-space/starfall-environment.webp",
+  "sourceSha256": "99a4ab230d503a8c60dd519534f101c7f0b0ca94228033a08cc094680de9473c",
+  "generationMethod": "Existing theme artwork with local GSAP/WebGL/Playwright/FFmpeg render"
+}

@@ -1,0 +1,29 @@
+.studio-home-board { position: relative; isolation: isolate; display: flex; flex-direction: column; min-width: 0; min-height: 0; width: 100%; height: 100%; background: transparent; color: #163d85; container-type: inline-size; --wt-surfaceText: #163d85; --wt-surface: #fff7e9; --wt-surfaceElevated: #f5ead6; --wt-border: #7c8eac; --wt-primary: #1745a2; --wt-onPrimary: #fff7e9; --wt-focus: #1745a2; }
+.studio-home-board button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-width: 44px; min-height: 48px; padding: 6px 10px; border: 1px solid transparent; border-radius: 12px; color: inherit; background: transparent; font: inherit; font-size: 16px; touch-action: manipulation; cursor: pointer; }
+.studio-home-board button:disabled { opacity: .45; cursor: default; }
+.studio-home-board :is(button, textarea):focus-visible { outline: 3px solid #1745a2; outline-offset: 2px; }
+.studio-home-board button svg { width: 23px; height: 23px; flex-shrink: 0; }
+.studio-home-board button[aria-pressed="true"] { border-color: #1745a2; }
+.studio-home-board__expand { position: absolute; z-index: 4; right: 8px; top: 8px; }
+.studio-home-board__canvas { position: relative; flex: 1; min-height: 140px; touch-action: none; overscroll-behavior: contain; }
+.studio-home-board__canvas .excalidraw { --color-primary: #1745a2; background: transparent; }
+/* Excalidraw switches to MobileMenu at the embedded paper width. Its top and
+   bottom bars are siblings of the canvas, outside the desktop UI wrapper. */
+.studio-home-board__canvas .excalidraw :is(.layer-ui__wrapper, .App-menu, .App-top-bar, .App-bottom-bar, .HintViewer) { display: none; }
+.studio-home-board__toolbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 2px; z-index: 2; margin: 8px 8px 20px; padding: 5px; border: 1px solid rgb(255 255 255 / 75%); border-radius: 18px; background: rgb(255 249 234 / 35%); box-shadow: 0 3px 8px rgb(97 74 37 / 12%); }
+.studio-home-board .studio-home-board__pen[aria-pressed="true"] { color: #fff7e9; background: #1745a2; }
+.studio-home-board__inks { display: flex; gap: 0; }
+.studio-home-board__inks button { padding: 4px; border-radius: 50%; }
+.studio-home-board__inks span { width: 24px; height: 24px; border-radius: 50%; border: 1px solid rgb(255 255 255 / 50%); }
+.studio-home-board .studio-home-board__add { border: 1.5px solid currentColor; border-radius: 999px; padding-inline: 14px; }
+.studio-home-board__status, .studio-home-board__notice { position: absolute; z-index: 5; inset: 8px 60px auto 12px; margin: 0; padding: 8px 12px; border-radius: 12px; background: #fff7e9; color: #163d85; font-size: 15px; }
+.studio-home-board__notice { border: 1px solid #98652e; }
+.studio-home-board__notice button { text-decoration: underline; }
+.studio-home-board__save-state { position: absolute; bottom: 1px; left: 18px; margin: 0; font-size: 11px; opacity: .75; pointer-events: none; }
+.studio-home-board__note { position: absolute; z-index: 6; inset: 60px 20px auto; display: grid; gap: 14px; padding: 20px; border: 1px solid #b2a58d; border-radius: 14px; background: #fff7e9; box-shadow: 0 8px 30px #39271433; }
+.studio-home-board__note label { display: grid; gap: 8px; }
+.studio-home-board__note textarea { box-sizing: border-box; width: 100%; min-height: 130px; resize: vertical; padding: 12px; color: #163d85; background: #fffaf1; border: 1px solid #7c8eac; border-radius: 8px; font: inherit; font-size: 20px; }
+.studio-home-board__note > div { display: flex; justify-content: flex-end; gap: 10px; }
+.studio-home-board__note button { border-color: currentColor; }
+@container (max-width: 480px) { .studio-home-board__toolbar { justify-content: center; } .studio-home-board__toolbar > button { padding-inline: 7px; font-size: 14px; } .studio-home-board__inks button { min-width: 44px; } }
+@media (forced-colors: active) { .studio-home-board { color: CanvasText; } .studio-home-board :is(button, textarea), .studio-home-board__toolbar, .studio-home-board__note, .studio-home-board__notice { color: CanvasText; background: Canvas; border-color: CanvasText; box-shadow: none; } .studio-home-board button[aria-pressed="true"] { outline: 2px solid Highlight; } .studio-home-board__inks span { forced-color-adjust: none; } }

@@ -1,0 +1,114 @@
+[data-interface-version="2"] .route-swipe-region {
+  display: grid;
+  grid-area: 1 / 1;
+  block-size: 100%;
+  min-block-size: 0;
+  min-inline-size: 0;
+  overflow: clip;
+  position: relative;
+  touch-action: pan-y;
+}
+
+[data-interface-version="2"] .route-swipe-preview {
+  display: grid;
+  grid-area: 1 / 1;
+  min-block-size: 0;
+  transform: translate3d(var(--wt-route-swipe-x, 0px), 0, 0);
+  transition: transform 180ms cubic-bezier(.2, .8, .2, 1);
+}
+
+.route-top-pull-zone {
+  inset: 0 0 auto;
+  position: absolute;
+  touch-action: none;
+  z-index: 25;
+}
+
+.route-swipe-region[data-route-swipe-enabled="false"] .route-top-pull-zone { pointer-events: none; }
+
+[data-interface-version="2"] .route-swipe-preview > .theme-stage {
+  grid-area: 1 / 1;
+  min-block-size: 0;
+}
+
+[data-interface-version="2"] .route-swipe-region[data-reduced-motion="true"] .route-swipe-preview {
+  transition: none;
+}
+
+[data-interface-version="2"] .route-swipe-error {
+  background: var(--wt-danger, #a43d42);
+  border-radius: 10px;
+  bottom: calc(var(--wt-portrait-control-band) + 16px);
+  color: #fff;
+  left: 50%;
+  margin: 0;
+  max-width: min(32rem, calc(100% - 36px));
+  padding: 10px 14px;
+  position: absolute;
+  transform: translateX(-50%);
+  z-index: 20;
+}
+
+[data-interface-version="2"] .quick-settings-pull-tab {
+  align-items: flex-start;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  color: var(--wt-surfaceText, #fff);
+  display: flex;
+  height: 72px;
+  justify-content: center;
+  left: 50%;
+  min-width: 84px;
+  padding: 10px 24px 0;
+  position: fixed;
+  top: 0;
+  transform: translateX(-50%);
+  z-index: 30;
+}
+
+[data-interface-version="2"] .quick-settings-pull-tab::before {
+  background: currentColor;
+  border-radius: 999px;
+  content: "";
+  height: 3px;
+  opacity: .75;
+  width: 34px;
+}
+
+.quick-settings-sheet {
+  background: var(--wt-surface, #20313a);
+  border: 1px solid var(--wt-border, #78909c);
+  border-radius: 0 0 24px 24px;
+  color: var(--wt-surfaceText, #fff);
+  margin: 0 auto;
+  max-height: min(80dvh, 760px);
+  max-width: min(760px, calc(100vw - 32px));
+  padding: 22px;
+  width: 100%;
+}
+
+.board-page-container { display: flex; flex-direction: column; height: 100%; min-height: 0; }
+.board-page-container > :is(.board-view, .board-canvas) { flex: 1; min-height: 0; }
+.board-page-swipe-handle { flex: 0 0 auto; min-height: 48px; display: flex; align-items: center; justify-content: center; margin: 72px 18px 8px; border: 1px solid var(--wt-border); border-radius: 24px; font: inherit; touch-action: pan-y; }
+.board-page-preview { padding: 32px; }
+
+.quick-settings-sheet::backdrop { background: rgba(0, 0, 0, .52); }
+.quick-settings-sheet > header { align-items: center; display: flex; justify-content: space-between; }
+.quick-settings-sheet h2 { margin: 4px 0 0; }
+.quick-settings-sheet nav { display: grid; gap: 10px; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 22px 0; }
+.quick-settings-sheet button { min-height: 56px; }
+.quick-settings-sheet button { border: 1px solid var(--wt-border, #78909c); border-radius: 12px; color: inherit; background: color-mix(in srgb, var(--wt-surfaceElevated, #304852) 90%, transparent); font: inherit; padding: 10px 14px; }
+.quick-settings-sheet [role="radiogroup"] { display: flex; gap: 10px; }
+.quick-settings-sheet .quick-sound-option { flex: 1; }
+.quick-settings-sheet .quick-sound-option[aria-checked="true"] { background: var(--wt-primary, #8ed7ff); color: var(--wt-onPrimary, #10252f); }
+.quick-settings-sheet button:focus-visible, [data-interface-version="2"] .quick-settings-pull-tab:focus-visible { outline: 4px solid var(--wt-focus, #8ed7ff); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  [data-interface-version="2"] .route-swipe-preview { transition: none; }
+}
+
+@media (forced-colors: active) {
+  [data-interface-version="2"] .quick-settings-pull-tab { background: transparent; color: ButtonText; }
+  .quick-settings-sheet, .quick-settings-sheet button { background: Canvas; border-color: ButtonText; color: CanvasText; }
+}

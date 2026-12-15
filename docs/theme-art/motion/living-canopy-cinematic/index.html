@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=900, height=1600">
+<title>Living Canopy Cinematic — seamless loop</title>
+<script src="gsap.min.js"></script>
+<style>
+* { box-sizing: border-box; }
+html,body { margin:0; width:900px; height:1600px; overflow:hidden; background:#102018; }
+#canopy-cinema { position:relative; width:900px; height:1600px; overflow:hidden; isolation:isolate; }
+.plate,.wind,.pool,.light { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
+.plate { object-fit:cover; }
+.wind { mask-image:radial-gradient(ellipse 38% 38% at 17% 29%,black 30%,transparent 85%); }
+.pool { mask-image:linear-gradient(transparent 83%,black 91%),linear-gradient(90deg,transparent 24%,black 60%); mask-composite:intersect; }
+.near-leaves { position:absolute; left:-24%; bottom:7%; width:68%; transform-origin:10% 42%; opacity:0.56; }
+.right-leaves { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; mask-image:radial-gradient(ellipse 24% 15% at 104% 2%,black 48%,transparent 84%); transform-origin:100% 0; }
+.light { opacity:0.14; background:linear-gradient(121deg,transparent 36%,rgb(255 231 167 / 40%) 39%,transparent 42%,transparent 48%,rgb(255 227 156 / 30%) 52%,transparent 56%); mask-image:radial-gradient(ellipse 60% 48% at 80% 24%,black 20%,transparent 84%); transform-origin:90% 0; }
+.pollen-orbit { position:absolute; width:60px; height:30px; }
+.pollen { display:block; position:absolute; width:3px; height:3px; border-radius:50%; background:#FAFBEA; box-shadow:0 0 5px 2px rgb(227 199 123 / 35%); }
+.filters { position:absolute; width:0; height:0; }
+</style>
+</head>
+<body>
+<div id="canopy-cinema" class="clip" data-composition-id="canopy-cinema" data-start="0" data-duration="12" data-track-index="0" data-width="900" data-height="1600" data-layout-ignore>
+<svg class="filters" aria-hidden="true"><defs>
+<filter id="breeze" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.007" numOctaves="2" seed="17" result="noise"/><feDisplacementMap id="wind-displacement" in="SourceGraphic" in2="noise" scale="12" xChannelSelector="R" yChannelSelector="G"/></filter>
+<filter id="ripples" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB"><feTurbulence type="turbulence" baseFrequency="0.018 0.12" numOctaves="2" seed="23" result="noise"/><feDisplacementMap id="water-displacement" in="SourceGraphic" in2="noise" scale="4" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs></svg>
+<img class="plate" src="environment-v2.webp" alt="">
+<svg class="wind" viewBox="0 0 900 1600" aria-hidden="true"><image href="environment-v2.webp" width="900" height="1600" filter="url(#breeze)"/></svg>
+<svg class="pool" viewBox="0 0 900 1600" aria-hidden="true"><image href="environment-v2.webp" width="900" height="1600" filter="url(#ripples)"/></svg>
+<img class="right-leaves" src="environment-v2.webp" alt=""><div class="light"></div>
+<img class="near-leaves" src="foliage-v2.webp" alt=""><div id="pollen" aria-hidden="true"></div>
+</div>
+<script>
+// One ambient scene: fully formed at the loop seam, no intro or outro.
+const tl=gsap.timeline({paused:true});
+tl.to('#wind-displacement',{attr:{scale:34},duration:3,repeat:3,yoyo:true,ease:'sine.inOut'},0);
+tl.to('#water-displacement',{attr:{scale:20},duration:1,repeat:11,yoyo:true,ease:'power1.inOut'},0);
+tl.fromTo('.near-leaves',{rotation:-2.6,x:-5,y:1},{rotation:2.2,x:10,y:-5,duration:3,repeat:3,yoyo:true,ease:'sine.inOut'},0);
+tl.to('.right-leaves',{rotation:1.8,x:3,y:4,duration:2,repeat:5,yoyo:true,ease:'power1.inOut'},0);
+tl.to('.light',{opacity:0.38,rotation:3.2,x:-18,duration:6,repeat:1,yoyo:true,ease:'sine.inOut'},0);
+for(let i=0;i<22;i++){
+ const orbit=document.createElement('span'); orbit.className='pollen-orbit';
+ orbit.style.left=`${150+(i*137)%675}px`; orbit.style.top=`${130+(i*223)%1180}px`;
+ const dot=document.createElement('i'); dot.className='pollen'; dot.style.opacity=String(0.15+i%5*0.09); dot.style.transform=`scale(${0.45+i%4*0.2})`;
+ orbit.append(dot); document.querySelector('#pollen').append(orbit);
+ tl.fromTo(orbit,{rotation:i*31},{rotation:i*31+(i%2?360:-360),duration:12,ease:'none'},0);
+ tl.to(dot,{opacity:0.65,duration:i%2?2:3,repeat:i%2?5:3,yoyo:true,ease:'power2.inOut'},0);
+}
+window.__timelines={'canopy-cinema':tl};
+</script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+:root {
+  color: #f5fafb;
+  background: #071c24;
+  font-family: "Segoe UI Variable Text", "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+button { font: inherit; }
+
+.dock-bar {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  width: 100%;
+  height: 100%;
+  gap: var(--wt-dock-gap);
+  padding: var(--wt-dock-padding-y) var(--wt-dock-padding-x);
+  background: linear-gradient(180deg, #0a2630, #06171e);
+  border-top: 2px solid #315461;
+}
+
+.dock-button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: min(72px, 100%) !important;
+  min-height: min(72px, 100%) !important;
+  gap: 10px;
+  padding: 8px;
+  color: #d7e4e8;
+  cursor: pointer;
+  background: transparent;
+  border: 2px solid transparent;
+  border-radius: 14px;
+  font-size: clamp(14px, 1.15vw, 23px);
+  font-weight: 650;
+}
+
+.dock-button svg { width: clamp(22px, 1.65vw, 34px); height: clamp(22px, 1.65vw, 34px); }
+.dock-button:hover, .dock-button:focus-visible { color: #fff; background: #123641; border-color: #3bd5e4; outline: none; }
+.dock-button:disabled { color: #78909a; cursor: not-allowed; opacity: .72; }
+.dock-button.selected::before { position: absolute; top: -9px; left: 18%; width: 64%; height: 6px; content: ""; background: #3bd5e4; border-radius: 0 0 5px 5px; }
+.dock-home { color: #071b15; background: #a7fa4a; }
+.dock-home:hover, .dock-home:focus-visible { color: #071b15; background: #bdff70; border-color: #fff; }
+.dock-icon-wrap { position: relative; display: grid; place-items: center; }
+.dock-lock { position: absolute; right: -8px; bottom: -7px; width: 15px !important; height: 15px !important; padding: 2px; color: #07151b; background: #b4a5ff; border-radius: 50%; }
+
+@media (max-width: 1300px) {
+  .dock-button { flex-direction: column; gap: 2px; font-size: 12px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dock-button { transition: color 90ms ease, background 90ms ease, border-color 90ms ease; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button { transform: none !important; }
+}

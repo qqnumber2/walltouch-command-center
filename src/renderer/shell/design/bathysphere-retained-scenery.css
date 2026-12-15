@@ -1,0 +1,24 @@
+.bathysphere-stage-life { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+[data-interface-version="2"] .bathysphere-stage-life [data-decoded-theme-surface="bathysphere-jellyfish-v2"] {
+  inset: auto 8% 6.5% auto;
+  width: clamp(200px, 24vw, 320px);
+  height: auto;
+  aspect-ratio: 1;
+  opacity: .76;
+  transform-origin: 65% 35%;
+  will-change: auto;
+}
+[data-interface-version="2"] .bathysphere-stage-life[data-bathysphere-motion="animated"] [data-decoded-theme-surface="bathysphere-jellyfish-v2"] {
+  animation: bathysphere-jellyfish-drift 22s ease-in-out infinite alternate;
+  animation-delay: var(--bathysphere-phase, 0ms);
+  will-change: transform;
+}
+[data-interface-version="2"] .bathysphere-stage-life[data-bathysphere-fixed="true"] .theme-retained-surface { animation-play-state: paused; }
+@keyframes bathysphere-jellyfish-drift {
+  from { transform: translate(-30px, 24px) rotate(-6deg) scale(.96); }
+  to { transform: translate(24px, -28px) rotate(5deg) scale(1.04); }
+}
+@media (prefers-reduced-motion: reduce), (forced-colors: active) {
+  [data-interface-version="2"] .bathysphere-stage-life .theme-retained-surface { animation: none !important; transform: none; will-change: auto; }
+}
+@media (forced-colors: active) { .bathysphere-stage-life { display: none; } }

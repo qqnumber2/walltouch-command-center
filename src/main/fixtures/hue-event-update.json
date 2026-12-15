@@ -1,0 +1,40 @@
+[
+  {
+    "creationtime": "2026-09-02T08:00:00Z",
+    "id": "event-1",
+    "type": "update",
+    "data": [
+      {
+        "id": "light-pendant",
+        "type": "light",
+        "on": { "on": false },
+        "dimming": { "brightness": 19.6 }
+      },
+      {
+        "id": "zigbee-pendant",
+        "type": "zigbee_connectivity",
+        "status": "disconnected"
+      }
+    ]
+  },
+  {
+    "creationtime": "2026-09-02T08:00:01Z",
+    "id": "event-2",
+    "type": "add",
+    "data": [
+      {
+        "id": "scene-evening",
+        "type": "scene",
+        "metadata": { "name": "Evening" },
+        "group": { "rid": "room-kitchen", "rtype": "room" },
+        "actions": []
+      }
+    ]
+  },
+  {
+    "creationtime": "2026-09-02T08:00:02Z",
+    "id": "event-3",
+    "type": "delete",
+    "data": [{ "id": "scene-focus", "type": "scene" }]
+  }
+]

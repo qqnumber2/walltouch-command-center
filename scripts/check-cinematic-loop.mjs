@@ -1,0 +1,45 @@
+import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
+import { readFile, mkdir, writeFile, copyFile } from 'node:fs/promises';
+import { resolve, join } from 'node:path';
+import { execFileSync } from 'node:child_process';
+import sharp from 'sharp';
+
+const root = resolve(import.meta.dirname, '..');
+assert(process.argv.slice(2).every(arg => arg === '--aurora'), 'Usage: node scripts/check-cinematic-loop.mjs [--aurora]');
+const aurora = process.argv.includes('--aurora');
+const themeId = aurora ? 'aurora-falls-cinematic' : 'living-canopy-cinematic';
+const sourceRelativePath = aurora ? 'aurora-falls-cinematic/environment-v1.webp' : 'living-canopy/environment-v2.webp';
+const tools = join(root, '.tmp/canopy-cinema-tools/node_modules');
+const ffmpeg = process.env.HYPERFRAMES_FFMPEG_PATH ?? join(tools, 'ffmpeg-static/ffmpeg.exe');
+const ffprobe = process.env.HYPERFRAMES_FFPROBE_PATH ?? join(tools, 'ffprobe-static/bin/win32/x64/ffprobe.exe');
+const video = join(root, 'src/renderer/assets/themes', themeId, 'loop.mp4');
+const output = join(root, aurora ? 'artifacts/aurora-falls/loop' : 'artifacts/cinematic-theme/loop');
+await mkdir(output, { recursive: true });
+const metadata = JSON.parse(execFileSync(ffprobe, ['-v', 'error', '-show_streams', '-show_format', '-of', 'json', video], { encoding: 'utf8', windowsHide: true }));
+assert.equal(metadata.streams.length, 1, 'Wallpaper must contain video only, no audio');
+const stream = metadata.streams[0];
+assert.equal(stream.codec_name, 'h264');
+assert.equal(stream.width, 900); assert.equal(stream.height, 1600);
+assert.equal(stream.avg_frame_rate, '24/1');
+assert.equal(Number(metadata.format.duration), 12);
+const pixels = [];
+for (const [name, at] of [['start', '0'], ['middle', '3'], ['end', '11.958333']]) {
+  const path = join(output, `${name}.png`);
+  execFileSync(ffmpeg, ['-y', '-v', 'error', '-ss', at, '-i', video, '-frames:v', '1', path], { windowsHide: true });
+  pixels.push(await sharp(path).removeAlpha().raw().toBuffer());
+}
+const meanDifference = (a, b) => a.reduce((sum, value, i) => sum + Math.abs(value - b[i]), 0) / a.length;
+const movement = meanDifference(pixels[0], pixels[1]);
+const seam = meanDifference(pixels[0], pixels[2]);
+assert(movement > 0.5, `Background must visibly change, got ${movement}`);
+assert(seam < movement * 0.4, `Loop boundary change must be small relative to peak movement, got ${seam}/${movement}`);
+const bytes = await readFile(video);
+const sourceBytes = await readFile(join(root, 'src/renderer/assets/themes', sourceRelativePath));
+const record = { version: 1, themeId, relativePath: themeId + '/loop.mp4', sha256: createHash('sha256').update(bytes).digest('hex'), bytes: bytes.length, width: 900, height: 1600, durationSeconds: 12, fps: 24, codec: 'h264', audio: false, sourceRelativePath, sourceSha256: createHash('sha256').update(sourceBytes).digest('hex'), generationMethod: aurora ? 'Built-in ImageGen artwork with local GSAP/WebGL/Playwright/FFmpeg render' : 'Local GSAP/Hyperframes render' };
+await writeFile(join(root, 'docs/theme-art/motion', themeId, 'render.json'), `${JSON.stringify(record, null, 2)}\n`);
+await mkdir(join(root, 'docs/theme-art/reviews', themeId), { recursive: true });
+await copyFile(join(output, 'middle.png'), join(root, 'docs/theme-art/reviews', themeId, 'comparison.png'));
+const result = { verdict: 'PASS', ...record, meanMovement: movement, meanLoopSeam: seam, seamToMovementRatio: seam / movement };
+await writeFile(join(output, 'result.json'), `${JSON.stringify(result, null, 2)}\n`);
+console.log(JSON.stringify(result));

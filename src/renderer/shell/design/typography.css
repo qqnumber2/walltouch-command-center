@@ -1,0 +1,8 @@
+@font-face { font-family: "WallTouch Inter"; src: url("../../assets/fonts/Inter-Variable.woff2") format("woff2"); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "WallTouch Barlow Condensed"; src: url("../../assets/fonts/BarlowCondensed-Regular.woff2") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "WallTouch Barlow Condensed"; src: url("../../assets/fonts/BarlowCondensed-SemiBold.ttf") format("truetype"); font-style: normal; font-weight: 600; font-display: swap; }
+@font-face { font-family: "WallTouch Chakra Petch"; src: url("../../assets/fonts/ChakraPetch-SemiBold.ttf") format("truetype"); font-style: normal; font-weight: 600; font-display: swap; }
+@font-face { font-family: "WallTouch Barlow Condensed"; src: url("../../assets/fonts/BarlowCondensed-ExtraLight.ttf") format("truetype"); font-style: normal; font-weight: 200; font-display: swap; }
+@font-face { font-family: "WallTouch Manrope"; src: url("../../assets/fonts/Manrope-Variable.woff2") format("woff2"); font-style: normal; font-weight: 200 800; font-display: swap; }
+@font-face { font-family: "WallTouch Space Grotesk"; src: url("../../assets/fonts/SpaceGrotesk-Variable.woff2") format("woff2"); font-style: normal; font-weight: 300 700; font-display: swap; }
+@font-face { font-family: "WallTouch Cormorant Garamond"; src: url("../../assets/fonts/CormorantGaramond-Variable.woff2") format("woff2"); font-style: normal; font-weight: 300 700; font-display: swap; }

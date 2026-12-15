@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "gain": 0.08,
+  "generator": "scripts/generate-audio-assets.mjs",
+  "provenance": "docs/audio/PROVENANCE.md",
+  "assets": [
+    {
+      "id": "commit",
+      "path": "commit.wav",
+      "sha256": "15f5d1c08237c80c4c9697aced466b6a9b972489c81d5915831c03b7d170cc94",
+      "sampleRate": 48000,
+      "channels": 1,
+      "bitsPerSample": 16,
+      "frames": 2784,
+      "durationMs": 58,
+      "peakSample": 14000,
+      "decodedBytes": 11136,
+      "method": "deterministic-js-synthesis-v1",
+      "ownership": "WallTouch Project original",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "failure",
+      "path": "failure.wav",
+      "sha256": "2d7da199f5abb27b188e4c9cdc39e412f8525d674a6a68607c82f4926da19bf9",
+      "sampleRate": 48000,
+      "channels": 1,
+      "bitsPerSample": 16,
+      "frames": 3936,
+      "durationMs": 82,
+      "peakSample": 14000,
+      "decodedBytes": 15744,
+      "method": "deterministic-js-synthesis-v1",
+      "ownership": "WallTouch Project original",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "swipe",
+      "path": "swipe.wav",
+      "sha256": "eb1e49b11ff676e0cd05fdb44d0dd2cce227f00fb54fcdd722659d063eb26a1b",
+      "sampleRate": 48000,
+      "channels": 1,
+      "bitsPerSample": 16,
+      "frames": 2208,
+      "durationMs": 46,
+      "peakSample": 14000,
+      "decodedBytes": 8832,
+      "method": "deterministic-js-synthesis-v1",
+      "ownership": "WallTouch Project original",
+      "license": "CC0-1.0"
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=900, height=1600">
+<title>WallTouch — cinematic worlds</title>
+<script src="/gsap.min.js"></script>
+<style>
+* { box-sizing: border-box; }
+html,body { margin:0; width:900px; height:1600px; overflow:hidden; background:#061922; }
+#theme-world { position:relative; width:900px; height:1600px; overflow:hidden; --phase:0; }
+canvas { display:block; width:100%; height:100%; }
+</style>
+</head>
+<body>
+<div id="theme-world" data-composition-id="theme-world" data-start="0" data-duration="12" data-track-index="0" data-width="900" data-height="1600" data-layout-ignore>
+<canvas width="900" height="1600" aria-label="Existing WallTouch artwork with cinematic environmental motion"></canvas>
+</div>
+<script>
+const canvas=document.querySelector('canvas');
+const gl=canvas.getContext('webgl',{alpha:false,antialias:false,preserveDrawingBuffer:true});
+if(!gl) throw new Error('Offline rendering requires WebGL');
+const vertex='attribute vec2 position; varying vec2 uv; void main(){uv=(position+1.0)*0.5;gl_Position=vec4(position,0.0,1.0);}';
+const fragment=`
+precision highp float;
+varying vec2 uv;
+uniform sampler2D plate;
+uniform float phase;
+uniform int kind;
+const float TAU=6.28318530718;
+float band(float p,float a,float b,float feather){return smoothstep(a-feather,a,p)*(1.0-smoothstep(b,b+feather,p));}
+float blob(vec2 p,vec2 center,vec2 size){return exp(-dot((p-center)/size,(p-center)/size));}
+float hash(float n){return fract(sin(n*127.1)*43758.5453);}
+// Soft projected branch silhouettes, not displacement of the source materials.
+float leafShadow(vec2 p,vec2 origin,float sway){
+ vec2 v=(p-origin)*vec2(1.0,1.7778);
+ v.x+=sway;
+ float shade=0.0;
+ for(int i=0;i<7;i++){
+  float n=float(i),side=mod(n,2.0)*2.0-1.0;
+  vec2 c=vec2(n*0.041+side*0.018, n*0.054+side*(0.013+hash(n+4.0)*0.026));
+  vec2 d=v-c;
+  float angle=side*(0.38+hash(n+16.0)*0.80),cs=cos(angle),sn=sin(angle);
+  vec2 leaf=vec2(d.x*cs+d.y*sn,-d.x*sn+d.y*cs);
+  vec2 size=vec2(0.040+hash(n+11.0)*0.021,0.016+hash(n+23.0)*0.009);
+  shade=max(shade,1.0-smoothstep(0.25,1.30,length(leaf/size)));
+ }
+ return shade;
+}
+vec3 samplePlate(vec2 p){return texture2D(plate,vec2(clamp(p.x,0.001,0.999),1.0-clamp(p.y,0.001,0.999))).rgb;}
+// Periodic rain cells travel down the glass without translating source pixels.
+float rainStreaks(vec2 p,float density,float cycles){
+ vec2 grid=vec2(p.x*density,p.y*24.0);
+ float column=floor(grid.x),offset=hash(column+93.0);
+ float cell=mod(floor(grid.y-phase*cycles*24.0+offset*24.0),24.0);
+ float x=fract(grid.x)-0.22-0.55*hash(column+19.0);
+ float y=fract(grid.y-phase*cycles*24.0+offset*24.0);
+ float streak=exp(-pow(x/0.065,2.0))*band(y,0.18,0.50+0.27*hash(column+7.0),0.05);
+ return streak*(0.35+0.65*hash(column+cell*5.0));
+}
+void main(){
+ vec2 p=vec2(uv.x,1.0-uv.y),q=p;
+ float t=phase*TAU;
+ vec3 original=samplePlate(p);
+ float edge=band(p.x,0.04,0.96,0.04)*band(p.y,0.035,0.965,0.035);
+ float green=smoothstep(0.01,0.075,original.g-original.b)*smoothstep(-0.04,0.02,original.g-original.r);
+ float blue=smoothstep(0.04,0.18,original.b-original.r);
+ vec3 light=vec3(0.0);
+ float gain=1.0;
+ if(kind==0){
+   float windowMask=band(p.x,0.18,0.68,0.03);
+   float clouds=windowMask*band(p.y,0.05,0.40,0.03);
+   float trees=windowMask*band(p.y,0.405,0.57,0.025);
+   q.x+=edge*(clouds*0.016*sin(t+p.y*6.0)+trees*0.004*sin(t*2.0+p.y*14.0));
+   q.y+=edge*clouds*0.003*(cos(t)-1.0);
+   gain+=0.045*sin(t-0.5)*blob(p,vec2(0.62,0.39),vec2(0.8,0.6));
+   light+=vec3(1.0,0.68,0.27)*0.025*(0.5+0.5*sin(t+p.x*8.0))*blob(p,vec2(0.86,0.44),vec2(0.3,0.5));
+ }else if(kind==1){
+   float opening=band(p.x,0.45,0.855,0.012);
+   float sunBlock=smoothstep(0.035,0.08,length((p-vec2(0.725,0.26))*vec2(1.0,1.7778)));
+   q.x+=edge*opening*band(p.y,0.01,0.25,0.02)*sunBlock*0.014*sin(t+p.y*9.0);
+   float leaves=(1.0-smoothstep(0.26,0.36,p.x))*band(p.y,0.28,0.94,0.04);
+   q.x+=edge*leaves*0.005*sin(t*2.0+p.y*12.0);
+   float shadows=(1.0-smoothstep(0.39,0.43,p.x))*band(p.y,0.16,0.43,0.03);
+   q.x+=edge*shadows*0.003*sin(t+p.y*14.0);
+   gain+=0.065*sin(t+p.x*3.0)*blob(p,vec2(0.68,0.67),vec2(0.5,0.65));
+ }else if(kind==2){
+   float sunBlock=smoothstep(0.05,0.12,length((p-vec2(0.73,0.205))*vec2(1.0,1.7778)));
+   float clouds=(1.0-smoothstep(0.46,0.68,p.y))*sunBlock;
+   q.x+=edge*clouds*(0.030*sin(t+p.y*9.0)+0.007*sin(t*2.0+p.x*6.0));
+   q.y+=edge*clouds*0.009*(cos(t+p.x*5.0)-cos(p.x*5.0));
+   light+=vec3(1.0,0.66,0.36)*0.018*(0.5+0.5*sin(t))*blob(p,vec2(0.73,0.22),vec2(0.3,0.24));
+ }else if(kind==3){
+   float core=exp(-pow((p.x-0.5)/0.038,2.0));
+   float cyan=smoothstep(0.04,0.18,original.g-original.r);
+   q.x+=edge*core*0.0015*sin(p.y*160.0-t*6.0);
+   gain+=cyan*(0.20*sin(t*2.0-p.y*15.0)+0.08*sin(t*3.0+p.x*20.0));
+   light+=vec3(0.13,0.84,1.0)*core*0.13*pow(0.5+0.5*sin(p.y*25.0+t*3.0),4.0);
+   light+=vec3(0.55,1.0,0.13)*green*0.10*pow(0.5+0.5*sin(p.y*35.0-t*2.0),5.0);
+ }else if(kind==4){
+   vec2 delta=(p-vec2(0.5,0.325))*vec2(1.0,1.7778);
+   float angle=atan(delta.y,delta.x);
+   float orbit=band(p.y,0.14,0.46,0.05)*blue;
+   gain+=orbit*0.32*sin(angle*3.0-t*2.0);
+   light+=vec3(0.20,0.52,1.0)*blob(p,vec2(0.5,0.326),vec2(0.22,0.14))*(0.018+0.027*sin(t));
+   float star=smoothstep(0.36,0.78,max(original.b,original.g))*band(p.y,0.0,0.15,0.01);
+   gain+=star*0.20*sin(t*2.0+p.x*75.0+p.y*88.0);
+ }else if(kind==5){
+   float column=band(p.x,0.21,0.49,0.055)*band(p.y,0.02,0.75,0.08);
+   q.x+=edge*column*0.004*sin(p.y*24.0+t*2.0);
+   q.y+=edge*column*0.002*sin(p.x*20.0-t*2.0);
+   float rays=pow(0.5+0.5*sin(p.x*24.0/(p.y+0.5)+t),5.0);
+   light+=vec3(0.18,0.66,0.84)*rays*column*0.065;
+   gain+=0.20*sin(t*2.0)*blob(p,vec2(0.66,0.305),vec2(0.12,0.075));
+ }else if(kind==6){
+   float outer=1.0-band(p.x,0.24,0.78,0.10);
+   float moonBlock=smoothstep(0.07,0.14,length((p-vec2(0.135,0.057))*vec2(1.0,1.7778)));
+   float clouds=outer*moonBlock*(1.0-smoothstep(0.30,0.65,p.y));
+   q.x+=edge*clouds*0.009*sin(t+p.y*8.0);
+   float falls=blue*band(p.y,0.24,0.96,0.035)*pow(0.5+0.5*sin(p.x*49.0),4.0);
+   gain+=falls*0.16*sin(p.y*100.0-t*6.0);
+   light+=vec3(0.40,0.62,1.0)*0.026*(0.5+0.5*sin(t+p.x*11.0))*band(p.y,0.12,0.78,0.1);
+ }else if(kind==7){
+   float foliage=green*(1.0-band(p.x,0.34,0.71,0.12));
+   q.x+=edge*foliage*0.0035*sin(t+p.y*11.0);
+   float fall=band(p.y,0.14,0.37,0.015)*exp(-pow((p.x-(0.72-(p.y-0.12)*0.9))/0.022,2.0));
+   float pool=blob(p,vec2(0.64,0.65),vec2(0.15,0.07));
+   q.x+=edge*(fall*0.002*sin(p.y*140.0-t*6.0)+pool*0.004*sin(p.y*230.0+t*3.0));
+   gain+=fall*0.16*sin(p.y*180.0-t*6.0)+pool*0.09*sin(p.y*120.0-t*3.0);
+   light+=vec3(0.66,0.78,0.49)*0.035*(0.5+0.5*sin(t+p.x*10.0))*blob(p,vec2(0.52,0.45),vec2(0.4,0.35));
+ }else if(kind==8){
+   float trace=smoothstep(0.06,0.24,original.g-original.r);
+   gain+=trace*(0.28*sin(t*2.0-p.y*18.0)+0.15*sin(t+p.x*23.0));
+   vec2 radar=(p-vec2(0.115,0.823))*vec2(1.0,1.7778);
+   float sweep=pow(0.5+0.5*cos(atan(radar.y,radar.x)-t),28.0)*(1.0-smoothstep(0.10,0.21,length(radar)));
+   light+=vec3(0.26,0.83,0.65)*sweep*0.08;
+   vec2 packet=vec2(0.82+0.19*cos(t),0.147+0.046*sin(t));
+   light+=vec3(0.60,1.0,0.20)*blob(p,packet,vec2(0.008,0.0045))*0.65;
+ }else if(kind==9){
+   float ocean=band(p.x,0.10,0.90,0.07)*band(p.y,0.03,0.94,0.025);
+   float surface=1.0-smoothstep(0.13,0.30,p.y);
+   q.x+=edge*ocean*surface*0.009*sin(t*2.0+p.y*50.0);
+   q.y+=edge*ocean*surface*0.0025*sin(t*2.0+p.x*18.0);
+   float rays=pow(0.5+0.5*sin((p.x-0.45)*22.0/(p.y+0.7)+t),7.0);
+   light+=vec3(0.32,0.78,0.78)*ocean*rays*0.07;
+   gain+=ocean*0.075*sin(t+p.y*12.0);
+ }else if(kind==10){
+   float fire=blob(p,vec2(0.13,0.422),vec2(0.026,0.022))+blob(p,vec2(0.918,0.421),vec2(0.026,0.022))+blob(p,vec2(0.332,0.694),vec2(0.03,0.02))+blob(p,vec2(0.907,0.644),vec2(0.025,0.025));
+   q.x+=fire*0.0017*sin(t*5.0+p.y*40.0);
+   float warm=smoothstep(0.02,0.12,original.r-original.b);
+   gain+=warm*(0.13*sin(t*3.0+p.y*9.0)+0.055*sin(t*7.0+p.x*16.0));
+   light+=vec3(1.0,0.48,0.13)*fire*(0.06+0.035*sin(t*3.0));
+   light+=vec3(0.40,0.42,0.76)*blob(p,vec2(0.65+0.02*sin(t),0.58),vec2(0.20,0.43))*0.028*(0.5+0.5*sin(t+1.0));
+ }else if(kind==11){
+   // Visible breeze-driven foliage shadows: plaster, shelf and dial stay locked.
+   float wall=band(p.x,0.085,0.96,0.025)*band(p.y,0.025,0.805,0.025);
+   float shelf=band(p.y,0.231,0.255,0.006)+band(p.y,0.323,0.345,0.006);
+   float shade=leafShadow(p,vec2(0.62,0.05),0.067*sin(t))
+     +0.72*leafShadow(p,vec2(0.60,0.37),0.078*sin(t+0.6))
+     +0.55*leafShadow(p,vec2(0.20,0.61),0.061*sin(t+1.1));
+   float windowBar=exp(-pow((p.x-p.y*0.70-0.12-0.045*sin(t))/0.019,2.0));
+   gain-=wall*(1.0-min(shelf,1.0))*(0.23*min(shade,1.0)+0.075*windowBar);
+ }else if(kind==12){
+   float windowMask=band(p.x,0.10,0.91,0.035)*band(p.y,0.008,0.28,0.015);
+   float horizon=exp(-pow((p.y-(0.286-0.063*p.x))/0.025,2.0));
+   float atmosphere=blob(p,vec2(0.50+0.30*sin(t),0.245-0.018*sin(t)),vec2(0.19,0.045));
+   light+=vec3(0.16,0.55,1.0)*windowMask*(horizon*0.055+atmosphere*0.13);
+   // Independent stars visibly drift behind the stationary precision dial.
+   for(int i=0;i<34;i++){
+     float n=float(i),life=fract(phase+hash(n+31.0));
+     vec2 star=vec2(0.13+0.70*hash(n+8.0)+0.16*(life-0.5),0.012+0.21*hash(n+19.0)+0.020*sin(t+n));
+     float opacity=smoothstep(0.0,0.12,life)*(1.0-smoothstep(0.88,1.0,life));
+     float d=length((p-star)*vec2(1.0,1.7778));
+     light+=vec3(0.65,0.84,1.0)*windowMask*opacity*(0.78*exp(-pow(d/0.0018,2.0))+0.07*exp(-pow(d/0.006,2.0)));
+   }
+   float meteorPhase=fract(phase+0.08);
+   float meteorLife=clamp((meteorPhase-0.12)/0.15,0.0,1.0);
+   vec2 head=vec2(0.24+0.47*meteorLife,0.035+0.105*meteorLife);
+   vec2 delta=(p-head)*vec2(1.0,1.7778);
+   vec2 direction=normalize(vec2(0.47,0.105*1.7778));
+   float along=dot(delta,direction),across=abs(delta.x*direction.y-delta.y*direction.x);
+   float tail=band(along,-0.115,0.0,0.006)*exp(along*23.0)*exp(-pow(across/0.0014,2.0));
+   float meteorVisible=smoothstep(0.12,0.145,meteorPhase)*(1.0-smoothstep(0.245,0.27,meteorPhase));
+   light+=vec3(0.68,0.86,1.0)*windowMask*meteorVisible*(tail*0.75+blob(p,head,vec2(0.0032,0.0018))*0.9);
+ }else if(kind==13){
+   // The entire clock and paper region are excluded from moving light.
+   float clock=band(p.x,0.04,0.56,0.015)*band(p.y,0.082,0.23,0.02);
+   float wall=(1.0-smoothstep(0.24,0.26,p.y))*(1.0-clock);
+   float desk=smoothstep(0.90,0.92,p.y)*(1.0-smoothstep(0.95,0.995,p.x));
+   float shadows=leafShadow(p,vec2(0.61,0.005),0.083*sin(t))
+     +0.65*leafShadow(p,vec2(0.32,-0.09),0.072*sin(t+0.5))
+     +leafShadow(p,vec2(0.57,0.86),0.077*sin(t+0.8));
+   float windowBar=exp(-pow((p.x-p.y*0.62-0.39-0.055*sin(t))/0.015,2.0));
+   gain-=(wall+desk)*(0.26*min(shadows,1.0)+0.10*windowBar);
+ }else if(kind==14){
+   // Rain stays outdoors, and no source coordinate changes are applied.
+   float windowMask=band(p.x,0.492,0.993,0.006)*band(p.y,0.005,0.420,0.008);
+   float mullions=band(p.x,0.620,0.631,0.004)+band(p.x,0.772,0.782,0.004);
+   float plants=blob(p,vec2(0.77,0.386),vec2(0.14,0.058))+blob(p,vec2(0.985,0.312),vec2(0.08,0.090));
+   windowMask*=1.0-clamp(mullions+plants,0.0,1.0);
+   windowMask*=1.0-smoothstep(0.325,0.338,p.y)*smoothstep(0.68,0.73,p.x);
+   // Integer cycle counts make all rain cells return at twelve seconds.
+   float rain=rainStreaks(p,112.0,3.0)+0.45*rainStreaks(p+vec2(0.003,0.012),173.0,5.0);
+   light+=vec3(0.48,0.69,0.85)*windowMask*rain*0.15;
+   float city=windowMask*band(p.y,0.08,0.419,0.01)*smoothstep(0.24,0.57,max(original.r,max(original.g,original.b)));
+   gain+=city*(0.20*sin(t*2.0+p.x*73.0+p.y*151.0)+0.10*sin(t*5.0+p.y*101.0));
+   float floorReflection=band(p.x,0.38,0.79,0.04)*band(p.y,0.451,0.576,0.012)*blue;
+   gain+=floorReflection*0.12*sin(p.y*161.0-t*3.0+p.x*24.0);
+ }else if(kind==15){
+   // Only open water refracts: stone banks, residence and spout remain locked.
+   float leftBank=0.30-0.17*smoothstep(0.64,0.85,p.y);
+   float pond=band(p.x,leftBank,0.985,0.018)*band(p.y,0.556,0.863,0.012);
+   float spout=blob(p,vec2(0.94,0.592),vec2(0.075,0.070));
+   pond*=1.0-clamp(spout,0.0,1.0);
+   q.x+=pond*0.0018*sin(p.y*196.0-t*4.0+p.x*11.0);
+   q.y+=pond*0.00065*sin(p.x*82.0+t*3.0+p.y*31.0);
+   for(int i=0;i<18;i++){
+     float n=float(i),life=fract(phase*4.0+hash(n+51.0));
+     vec2 center=vec2(0.33+0.59*hash(n+83.0),0.575+0.260*hash(n+14.0));
+     vec2 delta=(p-center)*vec2(1.0,3.3);
+     float radius=0.006+life*0.060;
+     float ring=exp(-pow((length(delta)-radius)/0.0018,2.0));
+     float second=exp(-pow((length(delta)-radius*0.72)/0.0013,2.0));
+     float envelope=smoothstep(0.0,0.15,life)*(1.0-smoothstep(0.55,1.0,life));
+     light+=vec3(0.52,0.61,0.61)*pond*(ring+second*0.38)*envelope*0.12;
+   }
+   float reflection=pond*smoothstep(0.06,0.25,original.r-original.b);
+   gain+=reflection*0.10*sin(p.y*187.0-t*4.0+p.x*8.0);
+   float outdoor=band(p.x,0.035,0.515,0.02)*band(p.y,0.14,0.50,0.02);
+   light+=vec3(0.50,0.61,0.64)*outdoor*rainStreaks(p,92.0,4.0)*0.085;
+ }else if(kind==16){
+   // Light and shadows move over the fixed sculpted plaster; the camera does not.
+   float wall=band(p.x,0.30,0.96,0.025)*band(p.y,0.026,0.70,0.018);
+   float clock=1.0-smoothstep(0.205,0.225,length((p-vec2(0.312,0.189))*vec2(1.0,1.75)));
+   float shadows=leafShadow(p,vec2(0.60,0.06),0.058*sin(t))
+     +0.70*leafShadow(p,vec2(0.54,0.31),0.066*sin(t+0.70))
+     +0.55*leafShadow(p,vec2(0.32,0.50),0.052*sin(t+1.10));
+   gain-=wall*(1.0-clock)*min(shadows,1.0)*0.19;
+ }
+ vec3 color=samplePlate(q)*gain+light;
+ if(kind==11){
+   for(int i=0;i<22;i++){
+     float n=float(i),life=fract(phase+hash(n+7.0));
+     vec2 mote=vec2(0.14+0.70*hash(n+29.0)+0.023*sin(t+n),0.05+0.72*(1.0-life));
+     float opacity=pow(sin(life*3.14159265359),2.0);
+     float d=length((p-mote)*vec2(1.0,1.7778));
+     color+=vec3(1.0,0.77,0.33)*opacity*(0.38*exp(-pow(d/0.0028,2.0))+0.06*exp(-pow(d/0.008,2.0)));
+   }
+ }
+ // Sparse suspended particles follow closed or faded paths; no random clock.
+ if(kind==0||kind==1||kind==4||kind==5||kind==7||kind==9||kind==10){
+   for(int i=0;i<14;i++){
+     float n=float(i),life=fract(phase+hash(n+2.0));
+     float x=0.12+0.76*hash(n+19.0)+0.015*sin(t+n);
+     float y=0.10+0.77*(1.0-life);
+     float opacity=pow(sin(life*3.14159265359),2.0);
+     float radius=(kind==5||kind==9)?0.0028:0.0015;
+     float d=length((p-vec2(x,y))*vec2(1.0,1.7778));
+     float particle=exp(-pow(d/radius,2.0))*opacity;
+     vec3 tint=(kind==0||kind==1||kind==7||kind==10)?vec3(1.0,0.83,0.49):vec3(0.43,0.80,1.0);
+     color+=tint*particle*((kind==4)?0.45:0.24);
+   }
+ }
+ gl_FragColor=vec4(color,1.0);
+}`;
+function shader(type,source){const item=gl.createShader(type);gl.shaderSource(item,source);gl.compileShader(item);if(!gl.getShaderParameter(item,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(item));return item;}
+const program=gl.createProgram();gl.attachShader(program,shader(gl.VERTEX_SHADER,vertex));gl.attachShader(program,shader(gl.FRAGMENT_SHADER,fragment));gl.linkProgram(program);
+if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(program));gl.useProgram(program);
+const buffer=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buffer);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,-1,1,1,-1,1,1]),gl.STATIC_DRAW);
+const position=gl.getAttribLocation(program,'position');gl.enableVertexAttribArray(position);gl.vertexAttribPointer(position,2,gl.FLOAT,false,0,0);
+const phaseLocation=gl.getUniformLocation(program,'phase');
+const texture=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,texture);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);
+const kinds=['open-house','gallery-two','colorful','techno','deep-space','deep-sea','fantasy','nature','signal-lattice','bathysphere','moonlit-archive','solstice','orbital','studio','voltage','stillwater','playhouse'];
+const theme=new URLSearchParams(location.search).get('theme');
+if(!kinds.includes(theme))throw new Error('Unknown cinematic theme');
+gl.uniform1i(gl.getUniformLocation(program,'kind'),kinds.indexOf(theme));
+let ready=false;
+function draw(){if(!ready)return;gl.uniform1f(phaseLocation,parseFloat(document.querySelector('#theme-world').style.getPropertyValue('--phase'))||0);gl.drawArrays(gl.TRIANGLES,0,6);}
+const source=new Image();source.onload=()=>{gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,source);ready=true;draw();document.documentElement.dataset.artReady='true';};source.onerror=()=>{throw new Error('Source artwork failed to load');};source.src='/source/'+theme;
+const timeline=gsap.timeline({paused:true});timeline.to('#theme-world',{'--phase':1,duration:12,ease:'none',onUpdate:draw},0);window.__timelines={'theme-world':timeline};
+</script>
+</body>
+</html>

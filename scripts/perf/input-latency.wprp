@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WindowsPerformanceRecorder Version="1.0" Author="WallTouch">
+  <Profiles>
+    <SystemCollector Id="WallTouchSystemCollector" Name="WallTouch process lineage collector">
+      <BufferSize Value="1024" />
+      <Buffers Value="64" />
+    </SystemCollector>
+    <EventCollector Id="WallTouchInputCollector" Name="WallTouch input and presentation collector">
+      <BufferSize Value="1024" />
+      <Buffers Value="128" />
+    </EventCollector>
+    <SystemProvider Id="WallTouchSystemProvider">
+      <Keywords>
+        <Keyword Value="ProcessThread" />
+        <Keyword Value="Loader" />
+      </Keywords>
+    </SystemProvider>
+    <EventProvider Id="WallTouchWin32k" Name="8c416c79-d49b-4f01-a467-e56d3aa8234c" Level="5"><Keywords><Keyword Value="0xffffffffffffffff" /></Keywords></EventProvider>
+    <EventProvider Id="WallTouchDwmCore" Name="9e9bba3c-2e38-40cb-99f4-9e8281425164" Level="5"><Keywords><Keyword Value="0xffffffffffffffff" /></Keywords></EventProvider>
+    <EventProvider Id="WallTouchDxgi" Name="ca11c036-0102-4a2d-a6ad-f03cfed5d3c9" Level="5"><Keywords><Keyword Value="0xffffffffffffffff" /></Keywords></EventProvider>
+    <EventProvider Id="WallTouchDxgKrnl" Name="802ec45a-1e99-4b83-9920-87c98277ba9d" Level="5"><Keywords><Keyword Value="0xffffffffffffffff" /></Keywords></EventProvider>
+    <EventProvider Id="WallTouchD3d9" Name="783aca0a-790e-4d7f-8451-aa850511c6b9" Level="5"><Keywords><Keyword Value="0xffffffffffffffff" /></Keywords></EventProvider>
+    <Profile Id="WallTouchInput.Verbose.File" Name="WallTouchInput" Description="Win32k input plus DXGI, D3D9, DxgKrnl, and DWM display lineage" LoggingMode="File" DetailLevel="Verbose">
+      <Collectors>
+        <SystemCollectorId Value="WallTouchSystemCollector"><SystemProviderId Value="WallTouchSystemProvider" /></SystemCollectorId>
+        <EventCollectorId Value="WallTouchInputCollector">
+          <EventProviders>
+            <EventProviderId Value="WallTouchWin32k" />
+            <EventProviderId Value="WallTouchDwmCore" />
+            <EventProviderId Value="WallTouchDxgi" />
+            <EventProviderId Value="WallTouchDxgKrnl" />
+            <EventProviderId Value="WallTouchD3d9" />
+          </EventProviders>
+        </EventCollectorId>
+      </Collectors>
+    </Profile>
+  </Profiles>
+</WindowsPerformanceRecorder>

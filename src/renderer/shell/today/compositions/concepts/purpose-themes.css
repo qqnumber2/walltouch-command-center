@@ -1,0 +1,279 @@
+/* Purpose-built Homes: raster scenery, live foreground controls, independent layouts. */
+.home-widgets-host .today-composition.purpose-theme { aspect-ratio: 948 / 1659; color: #e7f6ff; font-family: "WallTouch Manrope", sans-serif; background: #091421; --concept-accent: #8cecff; }
+.purpose-theme :is(.purpose-clock-slot,.purpose-lighting-slot,.purpose-music-slot,.purpose-portfolio-slot,.purpose-photo-slot,.purpose-recipe-slot,.purpose-task-slot,.purpose-board-slot,.purpose-calendar) { position: absolute; min-width: 0; }
+.purpose-theme .purpose-brand { position: absolute; left: 6%; top: 2%; display: flex; align-items: flex-start; gap: 1.5cqw; }
+.purpose-brand > svg { width: 3.5cqw; height: 3.5cqw; color: var(--concept-accent); }
+.purpose-brand strong { font-size: 2.7cqw; font-weight: 500; letter-spacing: .36em; }
+.purpose-brand small { display: block; margin-top: .7cqw; font-size: 1.5cqw; opacity: .8; letter-spacing: 0; }
+.purpose-theme h2 { display: flex; justify-content: space-between; align-items: center; gap: 2cqw; font-size: 2.2cqw; font-weight: 500; }
+.purpose-theme h2 > small { font-size: 1.25cqw; text-transform: uppercase; letter-spacing: .15em; opacity: .75; }
+.purpose-theme h2 > button { display: inline-flex; align-items: center; gap: 1cqw; font-size: 1.6cqw; }
+.purpose-section-heading { display: flex; align-items: center; justify-content: space-between; gap: 1.5cqw; }
+.purpose-section-heading > button { display: inline-flex; align-items: center; gap: 1cqw; text-align: left; }
+.purpose-theme .purpose-empty { width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 1.5cqw; text-align: center; padding: 2cqw; }
+.purpose-empty strong { font-weight: 500; }
+.purpose-empty small { font: 1.6cqw/1.5 "WallTouch Manrope", sans-serif; max-width: 25ch; opacity: .8; }
+.purpose-empty > svg { width: 5cqw; height: 5cqw; }
+.purpose-theme .concept-weather { flex-direction: column; }
+.purpose-theme .concept-weather-current { flex-basis: 57%; padding-bottom: 1.5cqw; }
+.purpose-theme .concept-weather-current > :is(.today-weather-artwork,.concept-weather-image) { left: 0; right: auto; top: 0; width: 15cqw; height: 15cqw; }
+.purpose-theme .concept-weather-current > :is(.concept-temperature,.concept-conditions,.concept-location) { margin: 0 0 0 43%; text-align: left; }
+.purpose-theme .concept-temperature { font-size: 7.5cqw; }
+.purpose-theme .concept-conditions { font-size: 2cqw; }
+.purpose-theme .concept-location { padding-top: 1cqw; font-size: 1.4cqw; line-height: 1.3; }
+.purpose-theme .concept-location small { display: block; }
+.purpose-theme .concept-forecast { border-top: 1px solid currentColor; padding-top: 1.5cqw; }
+.purpose-theme .concept-forecast > button { border-color: color-mix(in srgb, currentColor 22%, transparent); font-size: 1.55cqw; }
+.purpose-theme .concept-forecast > button:first-child { border-left: 0; }
+.purpose-theme .concept-forecast strong { font-size: 1.9cqw; }
+.purpose-theme .concept-forecast small { font-size: 1.2cqw; opacity: .85; }
+.purpose-theme .concept-media { position: relative; inset: auto; width: 100%; height: 100%; }
+.purpose-theme .concept-media-open { flex: 1; min-width: 0; }
+.purpose-theme .concept-media-open strong { font: 2.4cqw/1.3 "WallTouch Manrope", sans-serif; }
+.purpose-theme .concept-media-open small { font: 1.6cqw/1.3 "WallTouch Manrope", sans-serif; }
+.purpose-theme .concept-media-open :is(img,.concept-album-empty) { width: 11cqw; height: 11cqw; flex-basis: 11cqw; }
+.purpose-theme .concept-transport { gap: 1.7cqw; }
+.purpose-theme .concept-transport button { width: 5cqw; }
+.purpose-theme .concept-transport .concept-play { width: 8cqw; height: 8cqw; border: 1px solid currentColor; border-radius: 50%; }
+.purpose-theme .concept-transport svg { width: 3.8cqw; height: 3.8cqw; }
+.purpose-theme .concept-volume { width: 16%; }
+.purpose-theme .concept-volume input { max-width: 100%; }
+
+/* Three clocks share the real localized instant, not a picture of the time. */
+.purpose-clock { position: relative; width: 100%; height: 100%; container-type: size; background: transparent; }
+.purpose-clock .purpose-clock-time { display: flex; align-items: baseline; justify-content: center; font-variant-numeric: tabular-nums; white-space: nowrap; line-height: .95; }
+.purpose-clock-time small { font-size: .23em; margin-left: .2em; }
+.purpose-clock-date { margin: 0; line-height: 1.4; }
+.purpose-clock-voltage .purpose-clock-time { display: grid; grid-template-columns: auto auto; justify-content: start; font-family: "WallTouch Chakra Petch", "WallTouch Space Grotesk", sans-serif; font-weight: 600; font-size: min(54cqw, 50cqh); line-height: .9; letter-spacing: -.06em; color: #e0faff; text-shadow: 0 0 .03em #fff, 0 0 .08em #67dfff, 0 0 .22em #16bee9; }
+.purpose-clock-voltage .purpose-hour { grid-area: 1 / 1; }
+.purpose-clock-voltage .purpose-minute { grid-area: 2 / 1; }
+.purpose-clock-voltage .purpose-colon { display: none; }
+.purpose-clock-voltage time small { grid-area: 1 / 2; align-self: end; padding-bottom: .15em; font-size: .15em; letter-spacing: 0; }
+.purpose-clock-voltage .purpose-clock-date { margin-top: 4cqw; font-size: 5.2cqw; max-width: 100%; }
+.purpose-clock.purpose-clock-stillwater .purpose-clock-time { position: absolute; top: 24%; width: 100%; font: 400 30cqw/1 "WallTouch Cormorant Garamond", Georgia, serif; letter-spacing: -.045em; }
+.purpose-clock-stillwater .purpose-clock-date { position: absolute; left: -132%; top: 39%; width: 118%; font: 6.5cqw/1.3 "WallTouch Cormorant Garamond", Georgia, serif; text-align: left; }
+.purpose-clock-stillwater { padding: 0; border: 0; }
+.purpose-clock-enso { position: absolute; width: 100%; height: 100%; inset: 0; object-fit: contain; pointer-events: none; }
+.purpose-clock-face { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; pointer-events: none; }
+.purpose-clock-playhouse .purpose-clock-time { position: absolute; left: 0; right: 0; bottom: 12%; font: 500 5.8cqw/1 "WallTouch Manrope", sans-serif; color: #fff0cf; }
+.purpose-clock-playhouse .purpose-clock-date { position: absolute; width: 212%; top: 109%; left: -10%; color: #fff3d7; text-align: right; font: 500 7.1cqw/1.2 "WallTouch Manrope", sans-serif; white-space: nowrap; }
+.purpose-clock-playhouse time small { font-size: 1em; margin-left: .4em; }
+.purpose-analog { position: absolute; inset: 0; color: #ffe6bb; }
+.purpose-hour-hand, .purpose-minute-hand { position: absolute; display: block; left: 50%; top: 50%; width: auto; max-width: none; height: 36%; object-fit: contain; transform-origin: 50% 88.6%; transform: translate(-50%, -88.6%) rotate(var(--hour-angle)); pointer-events: none; }
+.purpose-minute-hand { height: 46%; transform: translate(-50%, -88.6%) rotate(var(--minute-angle)); }
+
+/* Voltage — lights and music lead; investments get a full chart below. */
+.purpose-voltage .purpose-clock-slot { left: 7.5%; top: 9%; width: 38%; height: 18%; }
+.purpose-voltage .concept-weather { left: 61%; top: 10%; width: 33%; height: 15%; }
+.purpose-voltage .purpose-lighting-slot { left: 6%; top: 30%; width: 88%; height: 22%; border-top: 1px solid #75d6ed77; }
+.purpose-voltage .purpose-lighting-slot > h2 { height: 4cqw; margin-top: 1cqw; text-transform: uppercase; letter-spacing: .2em; }
+.purpose-voltage .concept-lighting { position: relative; inset: auto; display: grid; grid-template-columns: 45% 55%; height: calc(100% - 5cqw); padding: 0; border: 0; background: #00152342; box-shadow: none; }
+.purpose-voltage .concept-atmosphere-title { position: absolute; left: 49%; top: 3%; font-size: 1.25cqw !important; opacity: .7; }
+.purpose-voltage .concept-scenes { grid-column: 2; display: flex; flex-direction: column; align-items: stretch; justify-content: center; margin: 4cqw 4cqw 0; }
+.purpose-voltage .concept-scene-action { flex-direction: row; justify-content: flex-start; gap: 3cqw; min-height: 7cqw; }
+.purpose-voltage .concept-scene-action > span { width: 6.5cqw; height: 6.5cqw; border-color: #6dd5ed; }
+.purpose-voltage .concept-scene-action small { font-size: 2.2cqw; }
+.purpose-voltage .concept-scene-action:first-child { border: 1px solid #6dd5ed; border-radius: 10cqw; box-shadow: 0 0 1.4cqw #4edfff55; padding-left: 1.5cqw; }
+.purpose-voltage .concept-scene-action:first-child > span { border: 0; box-shadow: none; }
+.purpose-voltage .concept-room-control { position: absolute; inset: 9% auto 3% 1%; width: 39%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; border: 2px solid #87eaff; border-radius: 50%; padding: 3cqw; box-shadow: 0 0 1.5cqw #62dfff60, inset 0 0 2cqw #1873b944; }
+.purpose-voltage .concept-room-control select { order: 2; text-align: center; font-size: 1.7cqw; width: 100%; }
+.purpose-voltage .concept-room-control label { display: flex; flex-direction: column; gap: 1cqw; width: 100%; }
+.purpose-voltage .concept-room-control label > svg { width: 4cqw; height: 4cqw; color: #d4f4ff; }
+.purpose-voltage .concept-room-control output { order: -1; font-size: 5cqw; text-align: center; }
+.purpose-voltage .concept-room-control input { width: 100%; accent-color: #76e4ff; }
+.purpose-voltage .concept-room-control > small { order: 3; font-size: 1.2cqw; text-align: center; }
+.purpose-voltage .purpose-music-slot { left: 6%; top: 54%; width: 88%; height: 11.5%; border-block: 1px solid #7bd4f066; background: #04121d35; }
+.purpose-voltage .purpose-music-slot > h2 { height: 3.7cqw; text-transform: uppercase; letter-spacing: .15em; }
+.purpose-voltage .concept-media { height: calc(100% - 4cqw); }
+.purpose-voltage .concept-transport .concept-play { box-shadow: 0 0 1.5cqw #49d9ff55; color: #86e5ff; }
+.purpose-voltage .purpose-portfolio-slot { left: 6%; top: 68%; width: 88%; height: 18%; }
+.purpose-voltage .today-portfolio-panel { height: 100%; overflow-y: auto; padding: 2cqw 0; border: 0; border-top: 1px solid #74ceeb77; border-radius: 0; background: #03132266; box-shadow: none; color: #e7f6ff; }
+.purpose-voltage .today-portfolio-copy > span { font-size: 1.8cqw; letter-spacing: .23em; }
+.purpose-voltage .today-portfolio-copy > strong { font: 4.2cqw/1.2 "WallTouch Space Grotesk", sans-serif; }
+.purpose-voltage .today-portfolio-copy small { font-size: 1.6cqw; color: #b6edce; }
+.purpose-voltage .today-portfolio-holdings { font-size: clamp(14px, 1.6vw, 24px); }
+.purpose-voltage .today-portfolio-holdings small { font-size: clamp(12px, 1.3vw, 20px); }
+.purpose-voltage .today-portfolio-visual { margin-top: 1cqw; }
+.purpose-voltage .today-portfolio-visual .portfolio-sparkline { width: 100%; height: 9cqw; min-height: 78px; }
+.purpose-voltage .today-portfolio-panel { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) auto; }
+.purpose-voltage .today-portfolio-holdings > div { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; font-size: clamp(14px, 1.6vw, 24px); }
+.purpose-voltage .today-portfolio-holdings > div > small { grid-column: 1 / -1; text-align: right; font-size: clamp(12px, 1.3vw, 20px); }
+.purpose-voltage .today-portfolio-visual figcaption { font-size: 1.6cqw; }
+.purpose-voltage .today-portfolio-visual figcaption small { font-size: 1.2cqw; }
+.purpose-voltage .today-portfolio-context { font-size: 1.2cqw; }
+.purpose-voltage .today-module-open { color: #9cefff; }
+
+/* Stillwater — personal moments framed by the garden, with water left open. */
+.home-widgets-host .today-composition.purpose-stillwater { color: #f6f0df; --concept-accent: #efba70; font-family: "WallTouch Cormorant Garamond", Georgia, serif; }
+.purpose-stillwater .purpose-brand { top: 4%; left: 5.5%; }
+.purpose-stillwater .purpose-brand strong { font-size: 2.7cqw; letter-spacing: .32em; }
+.purpose-stillwater .purpose-brand small { font: 1.5cqw "WallTouch Manrope", sans-serif; }
+.purpose-stillwater .purpose-clock-slot { left: 56%; top: 5%; width: 38%; height: 22%; }
+.purpose-stillwater .concept-weather { left: 58%; top: 22%; width: 35%; height: 11%; }
+.purpose-stillwater .concept-weather-current { flex-basis: 48%; }
+.purpose-stillwater .concept-weather-current > :is(.today-weather-artwork,.concept-weather-image) { width: 9cqw; height: 9cqw; left: 5%; top: -1cqw; }
+.purpose-stillwater .concept-temperature { font-size: 5.6cqw; }
+.purpose-stillwater .concept-conditions { font-size: 1.8cqw; }
+.purpose-stillwater .concept-location { display: none; }
+.purpose-stillwater .concept-forecast { padding-top: .8cqw; border-color: #e2d2b97d; }
+.purpose-stillwater .purpose-motto { position: absolute; left: 5.5%; top: 20%; font-size: 3.2cqw; line-height: 1.4; text-shadow: 0 2px 6px #000; }
+.purpose-stillwater .purpose-photo-slot { left: 5.5%; top: 36%; width: 48%; height: 21%; }
+.purpose-stillwater .purpose-section-heading { font-size: 2.7cqw; }
+.purpose-stillwater .purpose-photo-slot > header { height: 5cqw; }
+.purpose-stillwater .today-photo-moment { height: calc(100% - 5cqw); margin-top: 1cqw; padding: 0; border: 1px solid #d9c9a87a; border-radius: 1cqw; background: #0b18164f; box-shadow: none; }
+.purpose-stillwater .today-photo-action { width: 100%; height: 100%; display: flex; flex-direction: column; align-items: stretch; text-align: left; }
+.purpose-stillwater .today-photo-action img { width: 100%; height: calc(100% - 5cqw); object-fit: cover; border-radius: 1cqw 1cqw 0 0; }
+.purpose-stillwater .today-photo-action > span { padding: 1cqw 1.5cqw; font-size: 2.3cqw; }
+.purpose-stillwater .purpose-recipe-slot { left: 62%; top: 37%; width: 30%; height: 21%; }
+.purpose-stillwater .today-recipe-moment { height: 100%; overflow-y: auto; border: 0; border-radius: 0; padding: 0; background: #171a1266; box-shadow: none; color: inherit; }
+.purpose-stillwater .today-module-heading { font: 2.7cqw "WallTouch Cormorant Garamond", Georgia, serif; text-transform: none; letter-spacing: 0; }
+.purpose-stillwater .today-recipe-image { width: 100%; height: 14cqw; object-fit: cover; border-radius: 1cqw; margin-top: 1cqw; }
+.purpose-stillwater .today-recipe-action { min-height: 8cqw; padding: 1cqw 0; text-align: left; }
+.purpose-stillwater .today-recipe-action strong { font: 2.6cqw/1.15 "WallTouch Cormorant Garamond", Georgia, serif; }
+.purpose-stillwater .today-recipe-action small { font: 1.6cqw/1.4 "WallTouch Manrope", sans-serif; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; white-space: normal; }
+.purpose-stillwater .today-recipe-action .today-entry-copy { min-width: 0; width: 100%; }
+.purpose-stillwater .today-recipe-image-state { font: 1.7cqw/1.4 "WallTouch Manrope", sans-serif; }
+.purpose-stillwater .purpose-calendar { left: 6%; top: 62%; width: 87%; height: 17%; padding: 1.5cqw 2cqw; background: #0816126b; border-block: 1px solid #d4bf9260; }
+.purpose-theme .purpose-calendar .today-agenda-list { position: relative; width: 100%; height: calc(100% - 5cqw); display: flex; flex-direction: column; min-height: 0; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; color: inherit; overflow-y: auto; }
+.purpose-theme .purpose-calendar .today-module-heading { display: none; }
+.purpose-theme .purpose-calendar .today-calendar-toolbar { flex-shrink: 0; justify-content: flex-end; min-height: 44px; }
+.purpose-theme .purpose-calendar .today-calendar-mode-picker { margin: 0; font-family: "WallTouch Manrope", sans-serif; }
+.purpose-theme .purpose-calendar .today-calendar-mode-option { min-height: 44px !important; font-size: 1.4cqw; padding: .5cqw 1cqw; }
+.purpose-theme .purpose-calendar .today-dense-rows { min-height: 0; overflow-y: auto; display: flex; flex-direction: column; }
+.purpose-theme .purpose-calendar .today-dense-action { flex: 1; min-height: 5cqw !important; padding: .4cqw 0; border: 0; border-bottom: 1px solid color-mix(in srgb, currentColor 17%, transparent); background: transparent; text-align: left; }
+.purpose-theme .purpose-calendar .today-entry-copy strong { font: 2.2cqw/1.3 "WallTouch Manrope", sans-serif; }
+.purpose-theme .purpose-calendar .today-entry-copy small { font: 1.8cqw/1.4 "WallTouch Manrope", sans-serif; opacity: .9; }
+.purpose-theme .purpose-calendar .today-compact-state { font-size: 1.2cqw; }
+.purpose-theme .purpose-calendar .purpose-add-event { font: 1.6cqw "WallTouch Manrope", sans-serif; }
+.purpose-theme .purpose-calendar .home-calendar-grid { font-family: "WallTouch Manrope", sans-serif; }
+
+/* Playhouse — family planning and a genuine writable surface. */
+.home-widgets-host .today-composition.purpose-playhouse { color: #142d30; --concept-accent: #ab3821; font-family: "WallTouch Manrope", sans-serif; }
+.purpose-playhouse .purpose-brand { left: 7%; top: 1.4%; color: #fff0d2; }
+.purpose-playhouse .purpose-brand strong { font-size: 4.3cqw; letter-spacing: .07em; font-weight: 800; }
+.purpose-playhouse .purpose-brand small { font-size: 1.65cqw; }
+.purpose-playhouse .purpose-clock-slot { left: 9.4%; top: 7.2%; width: 43%; height: 24.6%; }
+.purpose-playhouse .purpose-clock-date { left: 76%; top: 98%; width: 130%; font-size: 5.7cqw; color: #143945; }
+.purpose-playhouse .purpose-clock-time { bottom: 25%; }
+.home-purpose-clock[data-clock-theme="playhouse"] .purpose-analog { border: 0; box-shadow: none; background: none; }
+.home-purpose-clock[data-clock-theme="stillwater"] .purpose-clock-time { position: relative; top: auto; font-size: clamp(30px, min(23cqw, 34cqh), 132px); }
+.home-purpose-clock[data-clock-theme="stillwater"] .purpose-clock-date { position: relative; left: auto; top: auto; width: 100%; text-align: center; }
+.home-purpose-clock[data-clock-theme="stillwater"] .purpose-clock-enso { opacity: .45; }
+.purpose-playhouse .concept-weather { left: 64%; top: 14%; width: 31%; height: 15%; }
+.purpose-playhouse .concept-weather-current > :is(.today-weather-artwork,.concept-weather-image) { width: 14cqw; height: 14cqw; left: -2cqw; }
+.purpose-playhouse .concept-temperature { font-size: 8cqw; font-weight: 600; }
+.purpose-playhouse .concept-forecast { border-color: #795b3655; }
+.purpose-playhouse .purpose-calendar { left: 3.5%; top: 35%; width: 92%; height: 14.5%; padding: 1.2cqw 3cqw; border-radius: 6cqw; border: 1px solid #fff4dba8; background: #fff0d4df; box-shadow: 0 .7cqw 1cqw #53221228, inset 0 .3cqw .3cqw #fff9df; }
+.purpose-playhouse .purpose-section-heading { font-size: 2.2cqw; }
+.purpose-playhouse .purpose-add-event { border-radius: 4cqw; padding-inline: 2cqw; background: #c34c2d; color: #fff9e4; }
+.purpose-playhouse .purpose-calendar .today-dense-rows { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(42%, 1fr); grid-template-columns: none; gap: 2cqw; overflow-x: auto; overflow-y: hidden; flex: 1; }
+.purpose-playhouse .purpose-calendar .today-entry-copy strong { font-size: 1.9cqw; }
+.purpose-playhouse .purpose-calendar .today-entry-copy small { font-size: 1.7cqw; }
+.purpose-playhouse .purpose-task-slot { left: 6%; top: 52%; width: 37%; height: 20.8%; padding: 1.4cqw; background: #d9e4b9e8; border: 1px solid #f5f4d3; border-radius: 3.5cqw; box-shadow: 0 .5cqw .8cqw #31421d22; }
+.purpose-playhouse .purpose-task-slot .today-task-list { display: flex; flex-direction: column; min-height: 0; height: 100%; border: 0; padding: 0; background: none; box-shadow: none; color: #173d28; }
+.purpose-playhouse .purpose-task-slot .home-tasks-toolbar { flex-basis: 5cqw; flex-shrink: 0; }
+.purpose-playhouse .purpose-task-slot .today-task-mode-picker { font: 700 3cqw "WallTouch Manrope", sans-serif; }
+.purpose-playhouse .purpose-task-slot .home-task-copy strong { font: 500 1.9cqw/1.3 "WallTouch Manrope", sans-serif; }
+.purpose-playhouse .purpose-task-slot .home-task-copy small { font-size: 1.4cqw; }
+.purpose-playhouse .purpose-task-slot .home-task-row { min-height: 7cqw; }
+.purpose-playhouse .purpose-task-slot .home-task-check { width: 5.5cqw; }
+.purpose-playhouse .purpose-task-slot .home-task-check svg { width: 3.4cqw; height: 3.4cqw; }
+.purpose-playhouse .purpose-task-slot .home-task-add { color: #e8f0d2; background: #1c4931; border-radius: 50%; }
+.purpose-playhouse .purpose-task-slot .home-task-check[aria-pressed="true"] { color: #eff5d9; background: none; }
+.purpose-playhouse .purpose-task-slot .home-task-check[aria-pressed="true"] svg { color: #eff5d9; background: #245439; }
+.purpose-playhouse .purpose-board-slot { left: 46%; top: 52%; width: 49%; height: 20.8%; background: #fff6dfeb; border: 1px solid #fff7e0; border-radius: 3.5cqw; padding: 1cqw; box-shadow: 0 .5cqw .8cqw #31421d22; }
+.purpose-playhouse .purpose-board-slot > h2 { position: absolute; top: 1.6cqw; left: 2cqw; z-index: 3; pointer-events: none; font-size: 2cqw; }
+.purpose-playhouse .studio-home-board { border-radius: 2.5cqw; overflow: hidden; }
+.purpose-playhouse .studio-home-board__toolbar { margin: 3px 3px 18px; padding: 2px; gap: 0; flex-wrap: nowrap; }
+.purpose-playhouse .studio-home-board__toolbar button { min-width: 40px; font-size: 13px; padding-inline: 4px; }
+.purpose-playhouse .studio-home-board__toolbar > button > span { display: none; }
+.purpose-playhouse .studio-home-board__inks button { min-width: 32px; }
+.purpose-playhouse .studio-home-board__inks span { width: 20px; height: 20px; }
+.purpose-playhouse .purpose-music-slot { left: 8%; top: 75%; width: 85%; height: 7.1%; padding-inline: 2cqw; }
+.purpose-playhouse .concept-media-open :is(img,.concept-album-empty) { border-radius: 1.5cqw; }
+.purpose-playhouse .concept-transport .concept-play { color: #fff0cf; background: #143c46; }
+.purpose-playhouse .concept-media-progress { padding-left: 0; left: 18%; bottom: 0; width: 45%; color: #15383b; }
+.purpose-playhouse .concept-media-open { padding-bottom: 2cqw; }
+
+/* Shell controls belong to the material, not floating opaque toolbars. */
+.portrait-shell:is([data-visual-theme="voltage"],[data-visual-theme="stillwater"],[data-visual-theme="playhouse"])[data-active-module="today"] { --today-player-clearance: 0px; }
+.home-widgets-host:is([data-widget-theme="voltage"],[data-widget-theme="stillwater"],[data-widget-theme="playhouse"]) > .home-edit-entry { position: absolute; top: 6.5vw; right: 5%; z-index: 8; padding: 0; background: none; }
+.home-widgets-host:is([data-widget-theme="voltage"],[data-widget-theme="stillwater"],[data-widget-theme="playhouse"]) > .home-edit-entry > button { min-height: 48px !important; padding: 0 1vw; border: 0; background: none; backdrop-filter: none; box-shadow: none; color: inherit; font-size: 1.7vw; }
+.portrait-shell:is([data-visual-theme="voltage"],[data-visual-theme="stillwater"],[data-visual-theme="playhouse"])[data-active-module="today"] .quick-settings-trigger { left: auto; right: 5%; top: 1.5vw; transform: none; }
+.portrait-shell:is([data-visual-theme="voltage"],[data-visual-theme="stillwater"],[data-visual-theme="playhouse"])[data-active-module="today"] .quick-settings-trigger__button { min-height: 48px !important; padding: 0 1vw; font-size: 1.7vw; border: 0; background: none; box-shadow: none; color: inherit; backdrop-filter: none; }
+.portrait-shell:is([data-visual-theme="voltage"],[data-visual-theme="stillwater"],[data-visual-theme="playhouse"])[data-active-module="today"] .quick-settings-trigger__chevron { display: none; }
+.portrait-shell:is([data-visual-theme="voltage"],[data-visual-theme="stillwater"],[data-visual-theme="playhouse"])[data-active-module="today"] .portrait-dock-shell { position: absolute; grid-area: 1 / 1 / -1 / -1; bottom: 3.5%; left: 5%; right: 5%; width: 90%; min-height: 0; margin: 0; padding: 1vw 0; background: none; border: 0; box-shadow: none; backdrop-filter: none;  }
+.portrait-shell:is([data-visual-theme="voltage"],[data-visual-theme="stillwater"],[data-visual-theme="playhouse"])[data-active-module="today"] .dock-bar { border: 0; background: none; padding: 0; gap: 0; box-shadow: none; }
+.portrait-shell:is([data-visual-theme="voltage"],[data-visual-theme="stillwater"],[data-visual-theme="playhouse"])[data-active-module="today"] .dock-button { background: none !important; border: 0; box-shadow: none !important; font-size: 1.8vw; font-weight: 400; color: #e9f0eb; padding: 1vw 0 1.5vw; gap: .7vw; }
+.portrait-shell:is([data-visual-theme="voltage"],[data-visual-theme="stillwater"],[data-visual-theme="playhouse"])[data-active-module="today"] .dock-icon-wrap { border: 0; background: none; width: auto; height: auto; }
+.portrait-shell:is([data-visual-theme="voltage"],[data-visual-theme="stillwater"],[data-visual-theme="playhouse"])[data-active-module="today"] .dock-icon-wrap svg { width: 4vw; height: 4vw; stroke-width: 1.6; }
+.portrait-shell[data-visual-theme="voltage"][data-active-module="today"] .dock-button.selected { color: #83edff; filter: drop-shadow(0 0 7px #4dd8ff); }
+.portrait-shell[data-visual-theme="stillwater"][data-active-module="today"] .dock-button.selected { color: #ffdb9b; filter: drop-shadow(0 0 9px #eca84d); }
+.portrait-shell[data-visual-theme="playhouse"][data-active-module="today"] .dock-button.selected { color: #ff9f7c; filter: drop-shadow(0 0 6px #f47d4d); }
+.portrait-shell[data-visual-theme="playhouse"][data-active-module="today"] .portrait-dock-shell { bottom: 9%; }
+.portrait-shell:is([data-visual-theme="voltage"],[data-visual-theme="stillwater"],[data-visual-theme="playhouse"])[data-active-module="today"]:has(.home-widgets-host[data-home-editing="true"]) .quick-settings-trigger { visibility: hidden; pointer-events: none; }
+.home-widgets-host[data-widget-theme="voltage"], .home-widgets-host[data-widget-theme="stillwater"] { color: #edf2ea; }
+.portrait-shell[data-visual-theme="voltage"][data-active-module="today"] .quick-settings-trigger, .portrait-shell[data-visual-theme="stillwater"][data-active-module="today"] .quick-settings-trigger { color: #edf2ea; }
+
+@media (max-width: 620px) {
+  .home-widgets-host .today-composition.purpose-theme { aspect-ratio: auto; min-height: 1600px; padding: 105px 22px 150px !important; display: flex; flex-direction: column; gap: 24px; container-type: normal; }
+  .purpose-theme .purpose-brand { top: 24px; left: 22px; }
+  .purpose-theme .purpose-brand strong { font-size: 25px; }
+  .purpose-theme .purpose-brand small { font-size: 13px; }
+  .purpose-theme .purpose-brand > svg { width: 24px; height: 24px; }
+  .purpose-theme :is(.purpose-clock-slot,.concept-weather,.purpose-lighting-slot,.purpose-music-slot,.purpose-portfolio-slot,.purpose-photo-slot,.purpose-recipe-slot,.purpose-task-slot,.purpose-board-slot,.purpose-calendar) { position: relative; inset: auto; width: 100%; height: auto; }
+  .purpose-theme .purpose-clock-slot { height: 260px; max-width: 360px; margin: auto; }
+  .purpose-theme .purpose-clock-playhouse .purpose-clock-date { position: absolute; left: 0; top: 101%; width: 100%; text-align: center; font-size: 4.5cqw; white-space: normal; }
+  .purpose-theme .purpose-clock-stillwater .purpose-clock-date { left: 0; top: 88%; width: 100%; text-align: center; font-size: 5cqw; }
+  .purpose-theme .concept-weather { min-height: 220px; }
+  .purpose-theme .concept-weather-current > :is(.today-weather-artwork,.concept-weather-image) { width: 110px; height: 110px; }
+  .purpose-theme .concept-temperature { font-size: 54px; }
+  .purpose-theme .concept-conditions { font-size: 17px; }
+  .purpose-theme :is(.concept-location,.concept-forecast > button,.concept-forecast strong,.purpose-empty small) { font-size: 14px; }
+  .purpose-theme .concept-forecast small { font-size: 12px; }
+  .purpose-theme .concept-forecast :is(.today-weather-artwork,.concept-weather-image) { width: 44px; height: 44px; }
+  .purpose-theme .purpose-motto { display: none; }
+  .purpose-theme .purpose-lighting-slot { height: 310px; }
+  .purpose-theme .concept-room-control { padding: 18px; }
+  .purpose-theme .concept-room-control output { font-size: 36px; }
+  .purpose-theme .concept-room-control :is(select,small) { font-size: 12px; }
+  .purpose-theme .concept-scene-action small { font-size: 15px; }
+  .purpose-theme .purpose-music-slot { min-height: 140px; }
+  .purpose-theme .purpose-music-slot h2 { height: 44px; }
+  .purpose-theme .concept-media { min-height: 94px; }
+  .purpose-theme .concept-media-open strong { font-size: 17px; }
+  .purpose-theme .concept-media-open small { font-size: 12px; }
+  .purpose-theme .concept-volume { display: none; }
+  .purpose-theme .purpose-portfolio-slot { min-height: 340px; }
+  .purpose-theme .purpose-photo-slot { height: 340px; }
+  .purpose-theme .purpose-recipe-slot { min-height: 220px; }
+  .purpose-theme .purpose-task-slot { height: 350px; }
+  .purpose-theme .purpose-board-slot { height: 430px; }
+  .purpose-theme .purpose-calendar { min-height: 290px; }
+  .purpose-theme .purpose-calendar .today-agenda-list { min-height: 220px; }
+  .purpose-theme .purpose-calendar .today-calendar-mode-option { font-size: 13px; }
+  .purpose-theme :is(.purpose-section-heading,.purpose-task-slot .today-task-mode-picker,h2) { font-size: 20px; }
+  .purpose-theme :is(.purpose-task-slot .home-task-copy strong,.purpose-calendar .today-entry-copy strong,.today-recipe-action strong) { font-size: 17px; }
+  .purpose-theme :is(.purpose-calendar .today-entry-copy small,.purpose-task-slot .home-task-copy small,.today-recipe-action small,.purpose-calendar .purpose-add-event) { font-size: 14px; }
+  .purpose-theme .purpose-task-slot .home-task-row { min-height: 64px; }
+  .purpose-theme .purpose-task-slot .home-task-check svg { width: 28px; height: 28px; }
+  .purpose-theme .purpose-board-slot > h2 { font-size: 18px; }
+  .purpose-theme .today-portfolio-copy > strong { font-size: 30px; }
+  .purpose-theme .today-portfolio-copy > span { font-size: 16px; }
+  .purpose-theme .today-portfolio-copy small { font-size: 14px; }
+  .purpose-theme .today-portfolio-visual figcaption { font-size: 13px; }
+  .purpose-theme .today-portfolio-visual figcaption small { font-size: 11px; }
+  .purpose-theme .today-portfolio-context { font-size: 11px; }
+  .purpose-playhouse .purpose-clock-date { color: #fff1d6; background: #143c46e8; border-radius: 12px; padding: 4px; }
+  .purpose-playhouse .concept-weather { color: #143c46; background: #fff1d7ed; border-radius: 18px; padding: 12px; margin-top: 12px; }
+  .purpose-playhouse .purpose-music-slot { color: #143c46; background: #fff1d7ed; border-radius: 18px; padding: 12px; }
+  .purpose-theme h2 > small, .purpose-theme .concept-atmosphere-title { font-size: 10px !important; }
+  .purpose-theme h2 > button { font-size: 13px; }
+  .portrait-shell:is([data-visual-theme="voltage"],[data-visual-theme="stillwater"],[data-visual-theme="playhouse"])[data-active-module="today"] .portrait-dock-shell { position: fixed; bottom: 12px; left: 12px; right: 12px; width: calc(100% - 24px); padding: 10px 4px; border: 1px solid #a6c1b873; border-radius: 24px; background: #102e35f5; z-index: 30; }
+  .portrait-shell:is([data-visual-theme="voltage"],[data-visual-theme="stillwater"],[data-visual-theme="playhouse"])[data-active-module="today"] .dock-button { font-size: 12px; padding: 3px 0; gap: 4px; min-height: 48px; }
+  .portrait-shell:is([data-visual-theme="voltage"],[data-visual-theme="stillwater"],[data-visual-theme="playhouse"])[data-active-module="today"] .dock-icon-wrap svg { width: 24px; height: 24px; }
+  .portrait-shell:is([data-visual-theme="voltage"],[data-visual-theme="stillwater"],[data-visual-theme="playhouse"])[data-active-module="today"] .quick-settings-trigger { right: 12px; top: 12px; }
+  .portrait-shell:is([data-visual-theme="voltage"],[data-visual-theme="stillwater"],[data-visual-theme="playhouse"])[data-active-module="today"] .quick-settings-trigger__button { font-size: 13px; padding: 0 6px; }
+  .home-widgets-host:is([data-widget-theme="voltage"],[data-widget-theme="stillwater"],[data-widget-theme="playhouse"]) > .home-edit-entry { top: 58px; right: 12px; }
+  .home-widgets-host:is([data-widget-theme="voltage"],[data-widget-theme="stillwater"],[data-widget-theme="playhouse"]) > .home-edit-entry > button { font-size: 13px; padding: 0 6px; }
+}

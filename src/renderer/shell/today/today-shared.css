@@ -1,0 +1,643 @@
+@import "../design/typography.css";
+@import "./wall-reading.css";
+
+.today-module {
+  box-sizing: border-box;
+  min-width: 0;
+  font-family: "WallTouch Inter";
+}
+
+.today-module-heading {
+  display: flex;
+  align-items: center;
+  min-height: 72px;
+  gap: 0.55rem;
+  margin: 0;
+  font: inherit;
+  font-weight: 700;
+}
+
+.today-module.today-openable-module {
+  position: relative;
+  isolation: isolate;
+}
+
+.today-module-open-surface {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  border-radius: inherit;
+}
+
+.today-openable-module > :not(.today-module-open-surface) {
+  position: relative;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.today-openable-module :is(button, a, input, select, textarea, [tabindex]) {
+  pointer-events: auto;
+}
+
+.today-module-heading-action {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  border-radius: inherit;
+}
+
+.today-module-heading svg {
+  width: 1em;
+  height: 1em;
+}
+
+.today-hero-clock time {
+  display: block;
+  font-family: "WallTouch Manrope";
+  font-size: clamp(3rem, 10vw, 8rem);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  line-height: 0.9;
+}
+
+.today-hero-clock .today-clock-day-period {
+  display: inline-block;
+  margin-inline: 0.15em;
+  font-family: "WallTouch Inter", sans-serif;
+  font-size: clamp(14px, 0.24em, 32px);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1;
+}
+
+.today-module-editorial.today-hero-clock,
+.today-module-wide-editorial.today-hero-clock {
+  font-family: "WallTouch Barlow Condensed";
+}
+
+.today-module-editorial.today-hero-clock time,
+.today-module-wide-editorial.today-hero-clock time {
+  font-family: inherit;
+}
+
+.today-module-operations,
+.today-module-instrument,
+.today-module-instrument-rail,
+.today-module-observatory,
+.today-module-porthole {
+  font-family: "WallTouch Space Grotesk";
+}
+
+.today-module-vista,
+.today-module-archive {
+  font-family: "WallTouch Cormorant Garamond";
+}
+
+.today-module-gallery,
+.today-module-sanctuary,
+.today-module-canopy {
+  font-family: "WallTouch Manrope";
+}
+
+.today-hero-period,
+.today-hero-date,
+.today-weather-range,
+.today-weather-location {
+  display: block;
+}
+
+.today-weather-freshness {
+  display: block;
+  margin-top: 4px;
+  font-size: 14px;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.today-weather-scene:has(.today-weather-forecast) { flex-wrap: wrap; }
+.today-weather-scene .today-weather-forecast {
+  grid-column: 1 / -1;
+  flex: 1 0 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(6px, 1vw, 16px);
+  width: 100%;
+  min-width: 0;
+  margin: 12px 0 0;
+  padding: 10px 0 0;
+  border-top: 1px solid color-mix(in srgb, currentColor 22%, transparent);
+  list-style: none;
+  text-align: center;
+}
+.today-weather-forecast .today-forecast-day {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 3px;
+  min-width: 0;
+  font-family: "WallTouch Inter", sans-serif;
+  font-size: clamp(13px, 1.25vw, 20px);
+  line-height: 1.35;
+}
+.today-weather-forecast .today-forecast-art { width: clamp(30px, 3vw, 46px); }
+.today-weather-forecast .today-weather-artwork { width: 100%; height: auto; }
+.today-weather-forecast strong { font-size: inherit; font-weight: 600; white-space: nowrap; }
+.today-weather-forecast small { font-size: 0.85em; white-space: nowrap; }
+.today-weather-forecast time { font-weight: 600; }
+
+/* Gallery's fixed artwork-led header must expand for real forecast content. */
+.gallery-dashboard:has(.today-weather-forecast) {
+  grid-template-rows: minmax(min-content, clamp(11rem, 17vh, 20rem)) auto auto;
+}
+.gallery-two-dashboard:has(.today-weather-forecast) {
+  grid-template-rows: minmax(min-content, clamp(15rem, 21vh, 20rem)) auto auto;
+}
+@media (min-width: 1000px) and (min-height: 1400px) {
+  .gallery-dashboard:has(.today-weather-forecast) {
+    grid-template-rows: minmax(min-content, clamp(500px, 23vh, 660px)) minmax(min-content, 1fr) auto;
+  }
+}
+
+.today-weather-scene,
+.today-weather-unavailable,
+.today-house-status-strip {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.today-weather-condition svg,
+.today-weather-unavailable svg {
+  width: 2rem;
+  height: 2rem;
+}
+
+.today-weather-temperature {
+  font-size: clamp(2rem, 6vw, 4.5rem);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Empty weather replaces the entire readout, not the icon's narrow grid cell. */
+.today-weather-unavailable {
+  grid-column: 1 / -1;
+  min-width: 0;
+  flex-wrap: wrap;
+}
+
+.today-weather-unavailable > span {
+  flex: 1;
+  min-width: 8em;
+}
+
+.today-weather-unavailable > :is(svg, button) {
+  flex-shrink: 0;
+}
+
+.today-weather-artwork {
+  display: block;
+}
+.today-weather-artwork [data-weather-part="moon"] { color: var(--weather-moon-color, #dce6ff); }
+.today-weather-artwork [data-weather-part] {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+/* Only small vector parts move; the symbol, temperature and reading stay anchored. */
+.today-composition:is([data-weather-motion="clear"], [data-weather-motion="partly-cloudy"]) [data-weather-part="sun"] {
+  animation: today-sun-turn 32s linear infinite;
+}
+.today-composition:is([data-weather-motion="clear"], [data-weather-motion="partly-cloudy"]) [data-weather-part="moon"] {
+  animation: today-weather-float 8s ease-in-out infinite alternate;
+}
+.today-composition:is([data-weather-motion="partly-cloudy"], [data-weather-motion="cloudy"], [data-weather-motion="fog"]) [data-weather-part="cloud"],
+.today-composition[data-weather-motion="fog"] [data-weather-part="fog"] {
+  animation: today-cloud-drift 7s ease-in-out infinite alternate;
+}
+.today-composition[data-weather-motion="rain"] [data-weather-part="rain"],
+.today-composition[data-weather-motion="snow"] [data-weather-part="snow"] {
+  animation: today-weather-float 4s ease-in-out infinite alternate;
+}
+.today-composition[data-weather-motion="storm"] [data-weather-part="bolt"] {
+  animation: today-storm-glow 5s ease-in-out infinite alternate;
+}
+@keyframes today-sun-turn { to { transform: rotate(360deg); } }
+@keyframes today-cloud-drift { from { transform: translateX(-4px); } to { transform: translateX(4px); } }
+@keyframes today-weather-float { from { transform: translateY(-3px); } to { transform: translateY(3px); } }
+@keyframes today-storm-glow { from { opacity: 0.65; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce), (forced-colors: active) {
+  .today-composition[data-weather-motion] .today-weather-artwork [data-weather-part] { animation: none; }
+}
+@media (forced-colors: active) {
+  .today-composition .today-weather-condition .today-weather-artwork { color: CanvasText; filter: none; }
+  .today-weather-artwork [data-weather-part="moon"] { color: CanvasText; }
+  .today-weather-artwork [fill^="url"] { fill: Canvas; stroke: CanvasText; opacity: 1; }
+}
+
+.today-compact-state {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+  font-size: 0.875rem;
+}
+
+.today-state-mark {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 999px;
+  background: currentColor;
+  flex: 0 0 auto;
+}
+
+.today-compact-state[data-state-tone="quiet"] {
+  opacity: 0.72;
+}
+
+.today-compact-state[data-state-tone="updating"] .today-state-mark {
+  opacity: 0.7;
+}
+
+.today-dense-rows {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+
+.today-module-summary-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(72px, 1fr));
+  gap: 12px;
+}
+
+.today-module-summary-strip > .today-compact-state {
+  grid-column: 1 / -1;
+}
+
+.today-dense-action,
+.today-recipe-action,
+.today-house-action,
+.today-photo-action {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  min-width: 72px;
+  min-height: 72px;
+  padding: 0.5rem 0;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  text-align: start;
+}
+
+.today-entry-copy {
+  display: grid;
+  min-width: 0;
+  gap: 0.15rem;
+}
+
+.today-entry-copy strong,
+.today-entry-copy small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.today-entry-copy small {
+  opacity: 0.72;
+}
+
+.today-recipe-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 220px;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.today-recipe-image-state {
+  margin: 0.35rem 0;
+  color: inherit;
+  opacity: 0.72;
+  font-size: 0.88rem;
+  line-height: 1.35;
+}
+
+.today-task-row {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr);
+  column-gap: 12px;
+  min-width: 0;
+}
+
+.today-task-mode-picker {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  min-width: 0;
+  min-height: 72px;
+  padding: 12px 16px;
+  margin-bottom: 12px;
+  border: 1px solid color-mix(in srgb, currentColor 25%, transparent);
+  border-radius: 12px;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  touch-action: manipulation;
+}
+.today-task-mode-picker option { color: CanvasText; background: Canvas; }
+.today-task-kind-icon { display: grid; place-items: center; min-height: 72px; opacity: .75; }
+.today-task-collection-status { margin: 12px 0 0; opacity: .75; font-size: .9em; }
+
+.today-task-toggle,
+.today-module-open,
+.today-compact-action {
+  border: 0;
+  color: inherit;
+  background: transparent;
+}
+
+.today-task-toggle svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.today-portfolio-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(7rem, 2fr) auto;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.today-portfolio-copy {
+  display: grid;
+}
+
+.today-portfolio-panel .today-module-open {
+  white-space: nowrap;
+}
+
+.today-portfolio-panel[data-portfolio-empty="true"] {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.today-portfolio-panel[data-portfolio-empty="true"] .today-portfolio-copy {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.today-portfolio-status {
+  margin: 0;
+  font-size: clamp(18px, 1.6vw, 24px);
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.today-portfolio-context {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.today-portfolio-chart {
+  width: 100%;
+  min-height: 4rem;
+  overflow: visible;
+}
+
+.today-portfolio-chart polyline {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 3;
+}
+
+/* Wide quote/editorial readouts need a second row when text is enlarged. */
+[data-portrait-layout="single-column"] .today-portfolio-panel:is(.today-module-wide-editorial, .today-module-quote-band) {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
+[data-portrait-layout="single-column"] .today-portfolio-panel:is(.today-module-wide-editorial, .today-module-quote-band) .today-portfolio-copy {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+[data-portrait-layout="single-column"] .today-portfolio-panel:is(.today-module-wide-editorial, .today-module-quote-band) .today-portfolio-chart {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  min-width: 0;
+}
+
+[data-portrait-layout="single-column"] .today-portfolio-panel:is(.today-module-wide-editorial, .today-module-quote-band) .today-module-open {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+[data-portrait-layout="single-column"] .today-house-status-strip:is(.today-module-cells, .today-module-instrument-rail) {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+}
+
+[data-portrait-layout="single-column"] .today-house-status-strip:is(.today-module-cells, .today-module-instrument-rail) .today-house-action {
+  flex: none;
+  justify-content: flex-start;
+  border-left: 0;
+}
+
+[data-portrait-layout="single-column"] .today-house-status-strip:is(.today-module-cells, .today-module-instrument-rail) .today-entry-copy :is(strong, small) {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.today-photo-action {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.today-photo-action img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.today-photo-action span {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 0.75rem;
+  background: rgb(0 0 0 / 45%);
+  color: white;
+}
+
+.today-house-status-strip {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.today-house-action {
+  gap: 0.5rem;
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.today-house-action svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex: 0 0 auto;
+}
+
+.today-spotify-mini {
+  position: fixed;
+  right: clamp(1rem, 2vw, 2rem);
+  bottom: calc(var(--wt-dock-clearance, 120px) + 16px);
+  z-index: 24;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 72px;
+  width: min(32rem, calc(100vw - 2rem));
+  min-height: 84px;
+  overflow: hidden;
+  color: var(--wt-surfaceText, var(--text));
+  background: color-mix(in srgb, var(--wt-surface, var(--surface)) 48%, transparent);
+  border: 1px solid color-mix(in srgb, var(--wt-border, var(--line)) 40%, transparent);
+  border-radius: 24px;
+  box-shadow: 0 10px 30px color-mix(in srgb, var(--wt-scrim, #081820) 16%, transparent);
+  backdrop-filter: blur(12px) saturate(1.08);
+}
+
+.today-spotify-open {
+  position: relative;
+  display: grid;
+  grid-template-columns: 68px minmax(0, 1fr);
+  align-items: center;
+  min-width: 0;
+  gap: 12px;
+  padding: 8px 14px 12px 8px;
+  color: inherit;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  border-radius: 24px 0 0 24px;
+}
+
+.today-spotify-open img,
+.today-spotify-artwork-placeholder {
+  display: block;
+  width: 68px;
+  height: 68px;
+  object-fit: contain;
+  background: color-mix(in srgb, var(--wt-primary, var(--cyan)) 18%, transparent);
+  border-radius: 15px;
+}
+
+.today-spotify-copy {
+  display: grid;
+  min-width: 0;
+}
+
+.today-spotify-copy small {
+  color: var(--wt-primary, var(--cyan));
+  font-size: .68rem;
+  font-weight: 850;
+  letter-spacing: .14em;
+}
+
+.today-spotify-copy strong,
+.today-spotify-copy span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.today-spotify-copy strong { font-size: 1rem; }
+.today-spotify-copy span { color: var(--wt-mutedText, var(--muted)); font-size: .86rem; }
+
+.today-spotify-progress {
+  position: absolute;
+  right: 12px;
+  bottom: 7px;
+  left: 88px;
+  height: 3px;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--wt-border, var(--line)) 62%, transparent);
+  border-radius: 999px;
+}
+
+.today-spotify-progress i {
+  display: block;
+  height: 100%;
+  background: var(--wt-primary, var(--cyan));
+  border-radius: inherit;
+}
+
+.today-spotify-toggle {
+  display: grid;
+  place-items: center;
+  margin: 6px;
+  color: var(--wt-onPrimary, white);
+  background: var(--wt-primary, var(--cyan));
+  border: 0;
+  border-radius: 20px;
+}
+
+@media (max-width: 820px) {
+  .today-spotify-mini { right: .75rem; left: .75rem; width: auto; }
+}
+
+[data-interface-version="2"] .today-canvas:has(.today-spotify-mini) > .today-composition {
+  padding-bottom: calc(var(--wt-dock-clearance, 120px) + var(--wt-mini-player-height, 96px) + 32px);
+}
+
+[data-interface-version="2"][data-portrait-layout="single-column"] .today-spotify-mini {
+  position: relative;
+  inset: auto;
+  width: auto;
+  margin: 16px 18px 24px;
+}
+
+[data-interface-version="2"][data-portrait-layout="single-column"] .today-canvas:has(.today-spotify-mini) {
+  block-size: auto;
+  height: auto;
+  overflow: visible;
+}
+
+[data-interface-version="2"][data-portrait-layout="single-column"] .today-canvas:has(.today-spotify-mini) > .today-composition {
+  padding-bottom: 24px;
+}
+
+@media (forced-colors: active) {
+  .today-state-mark {
+    forced-color-adjust: none;
+    background: CanvasText;
+  }
+
+  .today-portfolio-chart polyline {
+    stroke: CanvasText;
+  }
+
+  .today-spotify-mini,
+  .today-spotify-open,
+  .today-spotify-toggle {
+    color: CanvasText;
+    background: Canvas;
+    border: 1px solid CanvasText;
+    backdrop-filter: none;
+  }
+}

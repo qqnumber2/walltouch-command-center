@@ -1,0 +1,177 @@
+/* Selected Reactor Observatory composition. The dimensional scene is raster art;
+   clock, weather, service state and controls remain live semantic UI. */
+.home-widgets-host .today-composition.jarvis-home {
+  position:relative; display:block; width:100%; max-width:none; margin:0;
+  padding:0 2.6vw 11vw!important; box-sizing:border-box; isolation:isolate;
+  color:#e8f7fb; background:#07131d url('../../../../assets/themes/jarvis/scene-master.webp') center top/100% auto no-repeat;
+  font:clamp(15px,1.65vw,25px)/1.4 "WallTouch Space Grotesk",sans-serif;
+}
+.jarvis-home button { font:inherit; min-height:48px; color:inherit; touch-action:manipulation; }
+.jarvis-home :is(button,input,select,textarea):focus-visible { outline:3px solid #ffce8b; outline-offset:3px; }
+.jarvis-observatory { position:relative; height:70vw; margin:0 -2.6vw; }
+.jarvis-masthead { position:absolute; top:4vw; left:4.4vw; width:30%; }
+.jarvis-masthead>span { font-size:1.2vw; letter-spacing:.45em; color:#b9ddea; }
+.jarvis-masthead h1 { margin:.8vw 0; font-weight:500; font-size:4.65vw; letter-spacing:.17em; line-height:1.15; color:#bdf2ff; text-shadow:0 0 15px #6fd5ed50; }
+.jarvis-masthead small { display:block; font-size:.95vw; letter-spacing:.18em; color:#b1d6df; }
+.jarvis-voice-setup { position:absolute; top:16vw; right:3.7vw; width:22%; display:flex; justify-content:space-between; align-items:center; gap:8px; border:1px solid #78bfd2; border-radius:999px; background:#051824c9; padding:.5vw 1.2vw; font-size:1.35vw!important; }
+.jarvis-voice-setup svg { width:2vw; height:2vw; flex-shrink:0; }
+.jarvis-instruments { position:absolute; left:36%; top:23.4vw; width:28%; text-align:center; }
+.jarvis-clock { border-bottom:1px solid #cca75e; padding-bottom:.6vw; }
+.jarvis-time { display:block; font-size:6.3vw; line-height:1.08; font-weight:500; font-variant-numeric:tabular-nums; letter-spacing:.025em; color:#f2f2e9; text-shadow:0 0 14px #cdf5ff22; }
+.jarvis-clock>span { display:block; font-size:1.35vw; margin-top:.3vw; color:#dbedf3; }
+.jarvis-weather>button { display:flex; flex-direction:column; align-items:center; gap:.1vw; border:0; background:none; padding:.7vw 0 0; width:100%; }
+.jarvis-weather-reading { display:flex; justify-content:center; align-items:center; gap:1vw; }
+.jarvis-weather-reading :is(img,svg) { width:6vw; height:5vw; object-fit:contain; }
+.jarvis-weather-reading strong { font-size:4.5vw; font-weight:400; line-height:1.1; }
+.jarvis-conditions { font-size:1.45vw; line-height:1.25; }
+.jarvis-weather-detail { display:flex; justify-content:center; flex-wrap:wrap; gap:0 .6vw; margin-top:.4vw; font-size:1.15vw; color:#ffd089; }
+.jarvis-weather-detail>span { color:#c4d9e2; max-width:12vw; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.jarvis-grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:start; gap:1.5vw; }
+.jarvis-panel { position:relative; min-width:0; padding:1.5vw 2vw; border:1px solid #78b2c5a8; border-radius:18px 4px 18px 4px; background:#071a25c9; box-shadow:inset 0 0 22px #70c9de12,0 3px 14px #0004; }
+.jarvis-panel-heading { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; border-bottom:1px solid #427587; color:#9ddbef; padding-bottom:.9vw; margin-bottom:1.2vw; font-size:clamp(11px,1.25vw,18px); letter-spacing:.13em; }
+.jarvis-connection { font-size:.8em; text-transform:uppercase; letter-spacing:.08em; color:#a5cbd6; }
+.jarvis-panel .today-module { position:relative; inset:auto; width:100%; margin:0; padding:0; background:transparent; border:0; box-shadow:none; color:inherit; min-width:0; }
+.jarvis-panel :is(h2,h3) { font-size:clamp(20px,2.2vw,32px); color:#e5f5fa; }
+.jarvis-panel :is(.today-module-heading,.today-entry-copy,.today-dense-action) { color:inherit; }
+.jarvis-panel .today-entry-row { border-color:#345364; }
+.jarvis-panel button { border-color:#578597; }
+.jarvis-panel .today-calendar-toolbar { display:flex; align-items:flex-start; flex-direction:column; gap:8px; }
+.jarvis-panel .today-calendar-mode-picker { display:flex; width:100%; flex-wrap:wrap; gap:3px; }
+.jarvis-panel .today-calendar-mode-picker button { flex:1; font-size:clamp(12px,1.1vw,17px); }
+.jarvis-panel .today-portfolio-visual figcaption { flex-wrap:wrap; gap:8px; }
+.jarvis-panel .today-portfolio-holdings { font-size:clamp(13px,1.3vw,20px); }
+.home-widgets-host .jarvis-home .concept-lighting,.home-widgets-host .jarvis-home .concept-media { position:relative; inset:auto; display:block; width:100%; height:auto; min-height:0; min-width:0; padding:0; margin:0; overflow:visible; color:inherit; background:transparent; box-shadow:none; border:0; }
+.jarvis-home .concept-lighting { display:flex!important; flex-direction:column; }
+.jarvis-home .concept-atmosphere-title { align-self:flex-start; background:transparent; border:0; color:#a3cedc; font-size:clamp(11px,1.1vw,16px)!important; text-align:left; line-height:1.25; min-height:48px; }
+.jarvis-home .concept-atmosphere-title br { display:none; }
+.jarvis-home .concept-scenes { display:flex; justify-content:space-between; gap:.8vw; width:100%; margin:1vw 0 1.8vw; flex:none; box-sizing:border-box; }
+.jarvis-home .concept-scene-action { display:flex; flex-direction:column; justify-content:center; align-items:center; gap:.6vw; flex:1; min-width:0; padding:1vw .3vw; border:1px solid #56849a; border-radius:999px; background:#071b25a8; }
+.jarvis-home .concept-scene-action:first-child { border-color:#e8bb78; color:#ffe0a7; box-shadow:0 0 13px #f7b34e1a; }
+.jarvis-home .concept-scene-action>span { width:4vw; height:4vw; display:grid; place-items:center; color:inherit; }
+.jarvis-home .concept-scene-action svg { width:3.4vw; height:3.4vw; min-width:24px; min-height:24px; }
+.jarvis-home .concept-scene-action small { font-size:clamp(12px,1.35vw,21px); white-space:normal; overflow-wrap:anywhere; }
+.jarvis-home .concept-room-control { display:grid; gap:1.5vw; width:100%; border:0; padding:0; box-sizing:border-box; }
+.jarvis-home .concept-room-control select { width:100%; min-height:48px; padding:8px 12px; color:#edf7fc; background:#071924; border:1px solid #54758a; border-radius:5px; font:inherit; }
+.jarvis-home .concept-room-control label,.jarvis-home .concept-volume { display:flex; align-items:center; gap:1.5vw; width:100%; }
+.jarvis-home .concept-room-control output { font-size:clamp(17px,1.8vw,27px); }
+.jarvis-home .concept-room-control label>svg { color:#ffc982; width:2.5vw; min-width:24px; }
+.jarvis-home input[type=range] { flex:1; min-width:0; accent-color:#efb56d; }
+.jarvis-home .concept-room-control>small { font-size:14px; }
+.jarvis-home .concept-media-open { display:flex; align-items:center; gap:2vw; border:0; padding:0; width:100%; background:none; text-align:left; }
+.jarvis-home .concept-media-open img,.jarvis-home .concept-album-empty { flex:0 0 13vw; width:13vw; height:14vw; object-fit:cover; border-radius:10px; }
+.jarvis-home .concept-album-empty { display:grid; place-items:center; background:#10334a; }
+.jarvis-home .concept-media-open>span:not(.concept-album-empty) { display:flex; flex-direction:column; min-width:0; gap:8px; }
+.jarvis-home .concept-media-open strong { font-size:clamp(20px,2.4vw,35px); white-space:normal; overflow-wrap:anywhere; }
+.jarvis-home .concept-media-open small { color:#b1cbd6; font-size:clamp(14px,1.6vw,24px); }
+.jarvis-home .concept-transport { display:flex; justify-content:center; gap:2vw; margin:1.2vw 0; }
+.jarvis-home .concept-transport button { display:grid; place-items:center; width:6vw; height:6vw; min-width:48px; min-height:48px; border:1px solid #4b8398; border-radius:50%; background:#071b2599; }
+.jarvis-home .concept-transport .concept-play { width:7.5vw; height:7.5vw; border:2px solid #a2efff; box-shadow:0 0 16px #4ec5e638,inset 0 0 14px #4ec5e62c; color:#bbf4ff; }
+.jarvis-home .concept-media svg { width:2.8vw; height:2.8vw; min-width:24px; min-height:24px; }
+.jarvis-home .concept-volume { margin:1vw 0; }
+.jarvis-home .concept-volume input { accent-color:#84e5ef; }
+.jarvis-music-links { display:flex; justify-content:space-between; gap:.6vw; margin-top:1.4vw; flex-wrap:wrap; }
+.jarvis-music-links button { display:flex; align-items:center; justify-content:center; flex:1; gap:.6vw; padding:8px; border:1px solid #568295; border-radius:12px; background:#071b2588; font-size:clamp(13px,1.25vw,19px); white-space:nowrap; }
+.jarvis-music-links svg { width:20px; height:20px; }
+.jarvis-board .studio-home-board { height:clamp(330px,27vw,420px); color:#b4e7f4; background:#05121ca6; border:1px solid #366274; border-radius:6px; --wt-surfaceText:#b4e7f4; --wt-surface:#071a25; --wt-primary:#9edbed; }
+.jarvis-board .studio-home-board button { color:inherit; }
+.jarvis-board .studio-home-board__toolbar { background:#071d2ce6; border-color:#406477; box-shadow:none; margin-inline:6px; }
+.jarvis-board .studio-home-board__note { color:#163d85; }
+.jarvis-footer { display:flex; align-items:center; justify-content:space-between; gap:20px; padding:2vw; color:#a9c7d2; letter-spacing:.2em; font-size:clamp(11px,1vw,16px); }
+.jarvis-footer button { display:flex; align-items:center; gap:10px; border:0; background:none; }
+.jarvis-footer svg { width:20px; }
+.portrait-shell[data-visual-theme="jarvis"][data-active-module="today"] .quick-settings-trigger { left:auto; right:3.7%; top:8vw; transform:none; }
+.portrait-shell[data-visual-theme="jarvis"][data-active-module="today"] .quick-settings-trigger__button { min-height:48px!important; padding:.6vw 1.8vw; border:1px solid #78bfd2; background:#051824cf; font-size:clamp(12px,1.4vw,21px); font-weight:400; }
+.home-widgets-host[data-widget-theme="jarvis"]:not([data-home-editing])>.home-edit-entry { inset:1.4vw 3.7vw auto; }
+.home-widgets-host[data-widget-theme="jarvis"]>.home-edit-entry button { min-height:48px; font-size:clamp(12px,1.2vw,18px); color:#d6edf6; background:#081923d9; border-color:#689aaa; }
+.portrait-shell[data-visual-theme="jarvis"][data-active-module="today"] .portrait-dock-shell { border:1px solid #8eadb8; border-radius:999px; background:#071924e8; box-shadow:inset 0 0 18px #bbdced19,0 8px 24px #0005; }
+.portrait-shell[data-visual-theme="jarvis"][data-active-module="today"] .dock-bar { background:none; border:0; box-shadow:none; }
+.portrait-shell[data-visual-theme="jarvis"][data-active-module="today"] .dock-button[aria-current="page"] { color:#ffe0a0; border-color:#dbb374; background:#82612a44; box-shadow:0 0 16px #eebb6633; }
+@media(max-width:650px) {
+  .home-widgets-host .today-composition.jarvis-home { background-size:170% auto; background-position:center 110px; padding:0 14px 120px!important; }
+  .jarvis-observatory { height:calc(110px + 118vw); margin:0 -14px; }
+  .jarvis-masthead { top:16px; left:18px; width:50%; }
+  .jarvis-masthead h1 { font-size:27px; }
+  .jarvis-masthead>span { font-size:9px; }
+  .jarvis-masthead small { font-size:8px; max-width:150px; }
+  .jarvis-instruments { top:calc(110px + 39.8vw); left:26.2%; width:47.6%; }
+  .jarvis-time { font-size:10.7vw; }
+  .jarvis-clock>span { font-size:2.5vw; }
+  .jarvis-weather-reading :is(img,svg) { width:10vw; height:9vw; }
+  .jarvis-weather-reading strong { font-size:7.7vw; }
+  .jarvis-conditions { font-size:2.7vw; }
+  .jarvis-weather-detail { font-size:2.35vw; }
+  .jarvis-weather-detail>span { max-width:24vw; }
+  .jarvis-voice-setup { top:105px; right:12px; width:auto; font-size:12px!important; padding:6px 12px; }
+  .jarvis-voice-setup svg { width:18px; height:18px; }
+  .jarvis-grid { grid-template-columns:1fr; gap:16px; }
+  .jarvis-panel { padding:16px; }
+  .jarvis-panel-heading { margin-bottom:16px; padding-bottom:10px; font-size:12px; }
+  .jarvis-home .concept-scenes { margin:12px 0 20px; gap:8px; }
+  .jarvis-home .concept-scene-action { padding:14px 4px; gap:12px; }
+  .jarvis-home .concept-scene-action>span { width:40px; height:40px; }
+  .jarvis-home .concept-room-control { gap:16px; }
+  .jarvis-home .concept-media-open img,.jarvis-home .concept-album-empty { flex-basis:94px; width:94px; height:100px; }
+  .jarvis-home .concept-transport { margin:18px 0; gap:22px; }
+  .jarvis-home .concept-transport .concept-play { width:68px; height:68px; }
+  .jarvis-home .concept-volume { margin:14px 0; gap:12px; }
+  .jarvis-music-links { margin-top:18px; gap:7px; }
+  .jarvis-music-links svg { display:none; }
+  .jarvis-board .studio-home-board { height:360px; }
+  .jarvis-footer { flex-wrap:wrap; padding:22px 4px; }
+  .portrait-shell[data-visual-theme="jarvis"][data-active-module="today"] .quick-settings-trigger { top:63px; right:12px; }
+  .home-widgets-host[data-widget-theme="jarvis"]:not([data-home-editing])>.home-edit-entry { inset:10px 12px auto; }
+}
+@media(forced-colors:active) {
+  .home-widgets-host .today-composition.jarvis-home { color:CanvasText; background:Canvas; }
+  .jarvis-panel,.jarvis-home button { color:CanvasText; background:Canvas; border-color:ButtonText; }
+  .jarvis-time,.jarvis-weather-detail,.jarvis-masthead h1 { color:CanvasText; }
+}
+
+/* Keep the selected image's compact instrument proportions with real controls. */
+.jarvis-masthead { width:35%; }
+.jarvis-masthead h1 { white-space:nowrap; font-size:4.5vw; }
+.jarvis-home button { min-height:48px!important; }
+.jarvis-home .concept-atmosphere-title br { display:initial; }
+.jarvis-grid { align-items:stretch; }
+.jarvis-panel { background:#061925e3; }
+.jarvis-home .concept-scenes { margin:.6vw 0 1.3vw; }
+.jarvis-calendar,.jarvis-tasks { height:clamp(320px,24vw,365px); box-sizing:border-box; }
+.jarvis-calendar>.today-module,.jarvis-tasks>.today-module { height:calc(100% - 45px); overflow:auto; scrollbar-width:none; }
+.jarvis-panel .today-dense-rows { gap:0; }
+.jarvis-panel .today-dense-action { min-height:48px; padding:6px 0; }
+.jarvis-panel .today-entry-copy { gap:3px; }
+.jarvis-panel .today-entry-copy strong { font-size:clamp(16px,1.6vw,24px); }
+.jarvis-panel .today-entry-copy small { font-size:clamp(12px,1.2vw,18px); }
+.jarvis-panel .today-module-heading { margin:0; }
+.jarvis-panel .today-calendar-toolbar { gap:4px; }
+.jarvis-panel .today-calendar-mode-picker button { padding:4px 6px; }
+.jarvis-calendar .today-calendar-toolbar .today-module-heading { display:none; }
+.jarvis-home .jarvis-calendar .today-entry-copy strong { font-size:clamp(16px,1.5vw,23px); line-height:1.25; }
+.jarvis-home .jarvis-calendar .today-entry-copy small { font-size:clamp(12px,1.15vw,18px); line-height:1.3; }
+.jarvis-home .jarvis-calendar .today-entry-copy { gap:2px; }
+.jarvis-home .jarvis-calendar .today-compact-state { font-size:clamp(12px,1.15vw,18px); }
+.jarvis-tasks>.today-module { height:calc(100% - 32px); }
+.jarvis-home .jarvis-tasks .home-tasks-toolbar { min-height:48px; }
+.jarvis-home .jarvis-tasks .home-task-copy { min-height:48px!important; padding:3px 0; }
+.jarvis-home .jarvis-tasks .home-task-copy strong { font-size:clamp(16px,1.45vw,22px); }
+.jarvis-home .jarvis-tasks .home-task-copy small { font-size:clamp(12px,1.1vw,16px); }
+.jarvis-home .concept-scene-action>span { border:0; background:none; box-shadow:none; }
+.jarvis-home .home-task-copy { min-height:48px!important; padding:4px 0; }
+.jarvis-home .home-tasks-rows { flex:none; max-height:160px; }
+.jarvis-home .home-tasks-toolbar { margin-bottom:2px; }
+.jarvis-home .home-tasks-footer { margin-top:4px; }
+.jarvis-board .studio-home-board { height:clamp(270px,20vw,320px); }
+.jarvis-portfolio .today-portfolio-panel { display:flex; flex-direction:column; gap:12px; }
+.jarvis-portfolio .today-portfolio-holdings { display:none; }
+.jarvis-portfolio .today-portfolio-copy strong { font-size:clamp(28px,3vw,44px); }
+.jarvis-portfolio .today-portfolio-visual { width:100%; margin:0; }
+.jarvis-portfolio .today-portfolio-visual svg { max-height:12vw; }
+.home-widgets-host[data-widget-theme="jarvis"]>.home-edit-entry button { min-height:48px!important; height:48px; padding:0 14px; }
+@media(max-width:650px) {
+  .jarvis-masthead { width:53%; }
+  .jarvis-masthead h1 { font-size:25px; letter-spacing:.12em; }
+  .jarvis-calendar,.jarvis-tasks { height:auto; min-height:270px; }
+  .jarvis-calendar>.today-module,.jarvis-tasks>.today-module { height:auto; max-height:420px; }
+  .jarvis-board .studio-home-board { height:360px; }
+  .jarvis-portfolio .today-portfolio-visual svg { max-height:150px; }
+}

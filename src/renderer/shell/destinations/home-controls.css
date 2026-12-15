@@ -1,0 +1,80 @@
+.home-control-toolbar { display: grid; gap: 16px; padding: 22px; border-radius: 20px; border: 1px solid var(--home-line); background: var(--home-reading-surface); }
+.home-control-toolbar label, .home-light-search { display: grid; gap: 8px; min-width: 0; font-weight: 600; }
+.home-control-toolbar select, .home-light-search input { width: 100%; min-width: 0; min-height: 72px; padding: 12px 18px; border: 1px solid var(--home-line); border-radius: 14px; color: var(--home-text); background: var(--home-reading-surface, var(--home-surface)); font: inherit; }
+.home-control-toolbar select option { color: CanvasText; background: Canvas; }
+.home-control-toolbar nav { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.home-control-toolbar nav button { color: var(--home-text); background: transparent; border: 1px solid var(--home-line); border-radius: 14px; font: inherit; }
+.home-control-toolbar p { margin: 0; line-height: 1.5; }
+.home-control-view :is(#home-rooms, #hue-mood-heading, #home-lights-heading, #home-scenes-heading) { scroll-margin-top: 120px; }
+.home-light-search { margin: 0 0 16px; }
+.home-control-empty { padding: 18px; background: var(--home-reading-surface); border-radius: 14px; }
+.hue-mood-heading > div { flex: 1; min-width: 0; }
+.hue-mood-heading > button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px; flex: none; }
+.hue-mood-save-actions button { flex: 1 1 180px; }
+@media (max-width: 650px) {
+  .home-control-toolbar nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hue-mood-heading { flex-wrap: wrap; }
+  .hue-mood-heading > button { flex-basis: 100%; }
+}
+
+/* Compact inventory: settings live in the individual-light dialog. */
+.home-control-compact .home-scene-list { grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); }
+.home-control-compact .home-scene-action { grid-template-columns: 60px minmax(0, 1fr); }
+.home-scene-action > .home-scene-preview { display: block; width: 60px; height: 48px; border-radius: 10px; box-shadow: inset 0 0 0 1px #ffffff26; }
+.home-scene-action > .home-scene-preview-empty { display: grid; place-items: center; color: var(--home-muted); background: color-mix(in srgb, var(--home-line) 25%, transparent); box-shadow: none; }
+.home-scene-preview-empty svg { width: 24px; height: 24px; }
+[data-interface-version="2"] .theme-route-surface[data-route-surface="home-control"] > .stage-destination.home-control-view.home-control-compact { gap: 14px; }
+.home-compact-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.home-compact-heading h1 { font-size: clamp(28px, 4vw, 42px); margin: 0 0 5px; line-height: 1.15; }
+.home-compact-heading p { margin: 0; font-size: 15px; }
+.home-compact-actions { display: flex; gap: 8px; }
+.home-compact-actions button, .home-control-tabs button { background: var(--home-reading-surface, transparent); color: var(--home-text); border: 1px solid var(--home-line); border-radius: 12px; font: inherit; padding: 10px 16px; }
+.home-compact-actions .home-all-off { display: flex; align-items: center; gap: 8px; }
+.home-control-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.home-control-tabs [aria-pressed="true"] { border-color: var(--home-accent); box-shadow: inset 0 -3px var(--home-accent); font-weight: 750; }
+.home-compact-filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.home-compact-filters label { display: grid; gap: 6px; min-width: 0; font-size: 15px; font-weight: 650; }
+.home-compact-filters :is(select, input) { box-sizing: border-box; width: 100%; min-width: 0; min-height: 72px; font: inherit; color: var(--home-text); border: 1px solid var(--home-line); border-radius: 12px; padding: 12px; background: var(--home-reading-surface, transparent); }
+.home-compact-filters option { background: Canvas; color: CanvasText; }
+[data-interface-version="2"] .home-control-view.home-control-compact .home-grid-hint { margin: 0 0 12px; font-size: 14px; }
+.home-lights-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(170px, 100%), 1fr)); gap: 10px; }
+.home-light-tile { display: grid; align-content: start; grid-template-columns: 28px minmax(0, 1fr); gap: 5px 10px; padding: 15px 12px; min-height: 120px; color: var(--home-text); text-align: left; background: color-mix(in srgb, var(--home-surface) 25%, transparent); border: 1px solid var(--home-line); border-radius: 14px; font: inherit; }
+.home-light-tile strong { overflow-wrap: anywhere; font-size: 18px; line-height: 1.25; }
+.home-light-tile small, .home-light-tile-state { grid-column: 2; font-size: 13px; line-height: 1.3; }
+.home-light-tile-icon { grid-row: 1 / 4; align-self: start; color: var(--home-muted); }
+.home-light-tile-icon svg { width: 26px; height: 26px; }
+.home-light-tile[data-on="true"] { border-color: color-mix(in srgb, var(--home-accent) 60%, var(--home-line)); }
+.home-light-tile[data-on="true"] .home-light-tile-icon svg { fill: currentColor; stroke: var(--home-text); stroke-width: 1.5; }
+.home-light-tile[data-reachable="false"] .home-light-tile-state { font-weight: 750; }
+.light-settings-dialog { box-sizing: border-box; width: min(640px, calc(100vw - 32px)); max-width: none; max-height: calc(100dvh - 40px); margin: auto; padding: 0; color: var(--home-text, var(--text)); background: var(--home-surface, var(--surface)); border: 1px solid var(--home-line, var(--line)); border-radius: 24px; box-shadow: 0 24px 80px #0008; }
+.light-settings-dialog[open] { display: flex; flex-direction: column; }
+.light-settings-dialog::backdrop { background: #07101799; backdrop-filter: blur(8px); }
+.light-settings-dialog > header { display: flex; flex: none; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 22px; border-bottom: 1px solid var(--home-line); }
+.light-settings-dialog h2 { margin: 4px 0 0; font-size: 28px; overflow-wrap: anywhere; }
+.light-settings-dialog button { color: inherit; background: transparent; border: 1px solid var(--home-line); border-radius: 12px; font: inherit; padding: 12px; }
+.light-settings-dialog button[aria-pressed="true"] { border-color: var(--home-accent); box-shadow: inset 0 -3px var(--home-accent); }
+.light-settings-body { overflow: auto; min-height: 0; padding: 18px 22px; display: grid; gap: 20px; }
+.light-settings-basics { display: grid; gap: 12px; }
+.light-power { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.light-power > span, .light-power > div { display: flex; align-items: center; gap: 10px; }
+.light-power svg { width: 22px; }
+.light-setting-range { display: grid; gap: 4px; }
+.light-setting-range > span { display: flex; justify-content: space-between; gap: 12px; }
+.light-setting-range input { width: 100%; min-height: 72px; accent-color: var(--home-accent); margin: 0; }
+.light-mode-tabs { display: flex; justify-content: center; gap: 10px; margin-bottom: 14px; }
+.light-mode-tabs button { min-width: 110px !important; }
+.light-white-preview { height: 60px; border-radius: 20px; margin-bottom: 14px; }
+.light-settings-dialog > footer { flex: none; padding: 16px 22px; border-top: 1px solid var(--home-line); display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+[data-interface-version="2"] .home-control-view .light-settings-dialog > footer p { flex: 1; font-size: 15px; margin: 0; }
+.light-settings-dialog > footer .primary-button { flex: none; color: var(--wt-onPrimary, var(--text)); background: var(--home-accent); }
+@media (max-width: 480px) {
+ .home-compact-actions { width: 100%; }
+ .home-compact-actions button { flex: 1; }
+ .home-control-tabs button { padding-inline: 4px; }
+ .home-lights-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+ .home-light-tile { grid-template-columns: 1fr; }
+ .home-light-tile-icon { grid-row: auto; }
+ .home-light-tile small, .home-light-tile-state { grid-column: auto; }
+ .light-settings-dialog > footer { flex-wrap: wrap; }
+ .light-settings-dialog > footer .primary-button { width: 100%; }
+}

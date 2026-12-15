@@ -1,0 +1,64 @@
+.theme-ambient-scenery { position: absolute; inset: 0; overflow: hidden; pointer-events: none; contain: layout paint; }
+.theme-ambient-scenery > span { position: absolute; pointer-events: none; will-change: auto; }
+.theme-ambient-scenery .scenery-atmosphere { inset: -5%; }
+.scenery-gallery-room { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+:is(.scenery-open-house, .scenery-gallery-two) .scenery-atmosphere {
+  inset: auto; top: -2%; right: 12%; width: 44%; height: 38%;
+  background: radial-gradient(ellipse at 60% 24%, rgb(255 220 153 / 38%), transparent 68%);
+  opacity: .65;
+}
+:is(.scenery-open-house, .scenery-gallery-two) .scenery-accent { width: 4px; height: 4px; top: 27%; left: 47%; border-radius: 50%; background: rgb(255 235 189 / 75%); box-shadow: 0 0 9px 2px rgb(255 225 169 / 22%); }
+:is(.scenery-open-house, .scenery-gallery-two) .scenery-accent-b { top: 36%; left: 58%; }
+:is(.scenery-open-house, .scenery-gallery-two) .scenery-accent-c { top: 19%; left: 69%; }
+:is(.scenery-open-house, .scenery-gallery-two)[data-scenery-motion="animated"] .scenery-atmosphere { animation-name: scenery-gallery-light; animation-duration: 18s; }
+:is(.scenery-open-house, .scenery-gallery-two)[data-scenery-motion="animated"] .scenery-accent { animation-name: scenery-gallery-dust; animation-duration: 12s; }
+@keyframes scenery-gallery-light { from { transform: translate3d(-2%, 0, 0); opacity: .4; } to { transform: translate3d(2%, 2%, 0); opacity: .9; } }
+@keyframes scenery-gallery-dust { from { transform: translate3d(0, 10px, 0); opacity: .35; } to { transform: translate3d(8px, -16px, 0); opacity: .8; } }
+.scenery-deep-space .scenery-atmosphere { background: var(--scenery-orbit) center / cover no-repeat; opacity: .3; }
+.scenery-nature .scenery-atmosphere {
+  background: radial-gradient(ellipse at 20% 38%, rgb(219 246 218 / 28%), transparent 42%), radial-gradient(ellipse at 90% 72%, rgb(216 247 227 / 24%), transparent 38%);
+  opacity: .65;
+}
+.scenery-fantasy .scenery-atmosphere {
+  background: radial-gradient(ellipse at 8% 23%, rgb(219 235 255 / 48%), transparent 36%), radial-gradient(ellipse at 95% 58%, rgb(222 229 255 / 38%), transparent 36%);
+  opacity: .6;
+}
+.scenery-deep-sea .scenery-atmosphere {
+  background: repeating-conic-gradient(from -25deg at 48% -20%, transparent 0deg 9deg, rgb(110 225 236 / 12%) 10deg 13deg, transparent 15deg 30deg);
+  mask-image: linear-gradient(black, transparent 78%);
+  opacity: .65;
+}
+.scenery-nature .scenery-accent, .scenery-deep-sea .scenery-accent {
+  width: 7px; height: 7px; left: 4%; top: 37%; border-radius: 50%;
+  background: rgb(216 245 161 / 85%); box-shadow: 0 0 16px 4px rgb(184 239 145 / 32%);
+}
+.scenery-nature .scenery-accent-b, .scenery-deep-sea .scenery-accent-b { left: auto; right: 5%; top: 62%; }
+.scenery-nature .scenery-accent-c, .scenery-deep-sea .scenery-accent-c { left: 8%; top: 83%; width: 4px; height: 4px; }
+.scenery-deep-sea .scenery-accent { width: 10px; height: 10px; background: rgb(132 225 241 / 16%); border: 1px solid rgb(174 247 255 / 70%); box-shadow: 0 0 12px rgb(116 220 248 / 32%); }
+.scenery-fantasy .scenery-accent { width: 14%; height: 52%; left: -5%; top: 24%; border-radius: 50%; background: linear-gradient(90deg, transparent, rgb(214 240 255 / 25%), transparent); mask-image: linear-gradient(transparent, black 28% 68%, transparent); }
+.scenery-fantasy .scenery-accent-b { left: auto; right: -5%; top: 43%; }
+.scenery-fantasy .scenery-accent-c { left: 56%; top: 2%; width: 24%; height: 24%; border: 1px solid rgb(224 222 255 / 18%); background: radial-gradient(circle, transparent 55%, rgb(211 220 255 / 10%) 69%, transparent 72%); }
+
+.theme-ambient-scenery[data-scenery-motion="animated"] > span { animation-delay: var(--scenery-phase); animation-iteration-count: infinite; animation-direction: alternate; animation-timing-function: ease-in-out; will-change: transform; }
+.scenery-deep-space[data-scenery-motion] .scenery-atmosphere { animation: none; will-change: auto; }
+.scenery-nature[data-scenery-motion="animated"] .scenery-atmosphere { animation-name: scenery-mist; animation-duration: 24s; }
+.scenery-fantasy[data-scenery-motion="animated"] .scenery-atmosphere { animation-name: scenery-cloud; animation-duration: 34s; }
+.scenery-deep-sea[data-scenery-motion="animated"] .scenery-atmosphere { animation-name: scenery-current; animation-duration: 14s; }
+.scenery-nature[data-scenery-motion="animated"] .scenery-accent { animation-name: scenery-firefly; animation-duration: 9s; }
+.scenery-deep-sea[data-scenery-motion="animated"] .scenery-accent { animation-name: scenery-bubble; animation-duration: 12s; }
+.scenery-fantasy[data-scenery-motion="animated"] .scenery-accent { animation-name: scenery-fall; animation-duration: 16s; }
+.theme-ambient-scenery[data-scenery-motion="animated"] .scenery-accent-b { animation-delay: calc(var(--scenery-phase) - 4s); }
+.theme-ambient-scenery[data-scenery-motion="animated"] .scenery-accent-c { animation-delay: calc(var(--scenery-phase) - 7s); }
+.theme-ambient-scenery[data-scenery-fixed="true"] > span { animation-play-state: paused; will-change: auto; }
+
+@keyframes scenery-mist { from { transform: translate3d(-5%, 0, 0); opacity: .45; } to { transform: translate3d(5%, 3%, 0); opacity: .75; } }
+@keyframes scenery-cloud { from { transform: translate3d(-5%, -1%, 0); } to { transform: translate3d(5%, 2%, 0); } }
+@keyframes scenery-current { from { transform: translate3d(-3%, 0, 0) rotate(-2deg); } to { transform: translate3d(3%, 1%, 0) rotate(2deg); } }
+@keyframes scenery-firefly { from { transform: translate3d(0, 8px, 0); opacity: .35; } to { transform: translate3d(12px, -14px, 0); opacity: .9; } }
+@keyframes scenery-bubble { from { transform: translate3d(0, 24px, 0); opacity: .35; } to { transform: translate3d(8px, -48px, 0); opacity: .8; } }
+@keyframes scenery-fall { from { transform: translate3d(0, -2%, 0); opacity: .4; } to { transform: translate3d(0, 3%, 0); opacity: .75; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .theme-ambient-scenery[data-scenery-motion] > span { animation: none; transform: none; will-change: auto; }
+}
+@media (forced-colors: active) { .theme-ambient-scenery { display: none; } }

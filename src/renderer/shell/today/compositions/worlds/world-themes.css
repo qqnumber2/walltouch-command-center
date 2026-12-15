@@ -1,0 +1,385 @@
+/* Six authored worlds. Artwork carries the material; all information is live DOM. */
+.home-widgets-host .today-composition.world-home { position:relative; isolation:isolate; container-type:inline-size; display:block; width:100%; max-width:none; margin:0; padding:0!important; color:var(--world-ink); background:var(--world-ground); font:clamp(16px,2.1vw,31px)/1.35 "WallTouch Manrope",sans-serif; }
+.world-home { --world-ink:#082849; --world-ground:#f8fafc; --world-accent:#b83b13; --world-panel:#ffffffdc; }
+.world-rainwild { --world-ink:#f2fff4; --world-ground:#0a271e; --world-accent:#aceb85; --world-panel:#183d2de6; }
+.world-edition { --world-ink:#101010; --world-ground:#fffefa; --world-accent:#ae2218; --world-panel:#fffefa; }
+.world-spellbound { --world-ink:#fff6ff; --world-ground:#27204f; --world-accent:#c4e7ff; --world-panel:#322665e8; }
+.world-mixtape { --world-ink:#fff; --world-ground:#063099; --world-accent:#ffc180; --world-panel:#0c3599ee; }
+.world-patchwork { --world-ink:#102e33; --world-ground:#ede3cf; --world-accent:#194e45; --world-panel:#e2eddb; }
+.world-stage { position:relative; width:100%; aspect-ratio:9/16; isolation:isolate; }
+.world-scene { position:absolute; inset:0; z-index:-1; width:100%; height:100%; object-fit:fill; pointer-events:none; }
+.world-brand { position:absolute; top:2%; left:3.4%; width:63%; }
+.world-brand h1 { margin:0; font:700 4cqw/1 "WallTouch Manrope",sans-serif; letter-spacing:.1em; }
+.world-brand p { margin:1cqw 0; font-size:1.8cqw; }
+.world-widget { min-width:0; min-height:0; color:inherit; }
+.world-stage > .world-widget { position:absolute; }
+.world-widget > :is(.today-module,.concept-media,.concept-weather,.concept-lighting) { position:relative; inset:auto; width:100%; height:100%; min-width:0; min-height:0; margin:0; padding:0; background:transparent; border:0; box-shadow:none; border-radius:0; color:inherit; }
+.world-home :is(h2,h3,p) { margin:0 0 1.5cqw; }
+.world-home h2 { font:600 3.7cqw/1.15 "WallTouch Manrope",sans-serif; }
+.world-home button { color:inherit; font:inherit; background:transparent; box-shadow:none; border:0; padding:.5cqw; }
+.world-home button:disabled { opacity:.48; }
+.world-home :is(button,a,input,select):focus-visible { outline:3px solid var(--world-accent); outline-offset:3px; }
+.world-home :is(button,a) { touch-action:manipulation; }
+.world-home svg { width:3.5cqw; height:3.5cqw; flex-shrink:0; }
+.world-home input { accent-color:var(--world-accent); }
+.world-home :is(.today-module-heading,.today-entry-copy,.today-dense-action) { color:inherit; }
+.world-home .today-module-heading { font-size:2.8cqw; }
+.world-home .today-entry-copy strong { font-size:2.5cqw; line-height:1.25; }
+.world-home .today-entry-copy small { font-size:1.7cqw; }
+.world-home .today-dense-action { padding:1.2cqw 0; border-bottom:1px solid color-mix(in srgb,currentColor 25%,transparent); }
+.world-home .today-hero-period { display:none; }
+.world-home .today-hero-clock { display:block; text-align:center; }
+.world-home .today-hero-clock time { font:400 12.5cqw/1 "WallTouch Manrope",sans-serif; letter-spacing:-.045em; white-space:nowrap; }
+.world-home .today-clock-day-period { font-size:.52em; padding-left:.2em; }
+.world-home .today-hero-date { margin-top:1cqw; font-size:2.4cqw; }
+.world-home .concept-weather { display:flex; flex-direction:column; gap:1.5cqw; height:auto; }
+.world-home .concept-weather-current { display:flex; flex-direction:column; align-items:center; text-align:center; }
+.world-home .concept-weather-image,.world-home .concept-weather-current > .weather-artwork { width:10cqw; height:8cqw; object-fit:contain; }
+.world-home .concept-temperature { font-size:8cqw; line-height:1.1; }
+.world-home .concept-conditions { font-size:2.5cqw; }
+.world-home .concept-location { font-size:1.5cqw; }
+.world-home .concept-location small { display:block; }
+.world-home .concept-forecast { display:flex; flex-direction:column; border-top:1px solid currentColor; gap:1cqw; }
+.world-home .concept-forecast button { display:grid; grid-template-columns:1fr 1fr; gap:.3cqw; font-size:1.9cqw; border-bottom:1px solid color-mix(in srgb,currentColor 25%,transparent); }
+.world-home .concept-forecast img,.world-home .concept-forecast .weather-artwork { width:5cqw; height:5cqw; }
+.world-home .concept-forecast strong { font-size:2cqw; }
+.world-home .world-uv { display:block; width:100%; font-size:1.7cqw; text-align:center; }
+.world-home .concept-lighting { display:flex; flex-direction:column; gap:1cqw; }
+.world-home .concept-atmosphere-title { font-size:1.5cqw; text-align:left; }
+.world-home .concept-atmosphere-title br { display:none; }
+.world-home .concept-scenes { display:flex; justify-content:space-between; gap:1cqw; }
+.world-home .concept-scene-action { display:flex; flex-direction:column; align-items:center; gap:1cqw; }
+.world-home .concept-scene-action > span { display:grid; place-items:center; width:8cqw; height:8cqw; border:1px solid currentColor; border-radius:50%; background:color-mix(in srgb,currentColor 8%,transparent); }
+.world-home .concept-scene-action small { font-size:1.8cqw; }
+.world-home .concept-room-control { display:grid; gap:1cqw; }
+.world-home .concept-room-control select { background:var(--world-panel); color:inherit; padding:.8cqw; font:inherit; max-width:100%; border:1px solid currentColor; border-radius:8px; }
+.world-home .concept-room-control label { display:flex; align-items:center; gap:1cqw; }
+.world-home .concept-room-control input { min-width:0; flex:1; }
+.world-home .concept-room-control small { font-size:1.5cqw; }
+.world-home .world-spotify { display:flex; flex-direction:column; }
+.world-home .world-search { display:flex; align-items:center; gap:1.5cqw; border:1px solid currentColor; border-radius:4cqw; font-size:1.7cqw; text-align:left; padding:.8cqw 1.5cqw; }
+.world-home .concept-media { display:grid; grid-template-columns:1fr; gap:1cqw; height:auto; flex:1; }
+.world-home .concept-media-open { display:flex; align-items:center; gap:2cqw; text-align:left; }
+.world-home .concept-media-open > img,.world-home .concept-album-empty { width:10cqw; height:10cqw; object-fit:cover; border-radius:1cqw; display:grid; place-items:center; flex-shrink:0; }
+.world-home .concept-media-open > span:last-child { display:grid; min-width:0; }
+.world-home .concept-media-open strong { font-size:2.8cqw; line-height:1.2; }
+.world-home .concept-media-open small { font-size:1.8cqw; }
+.world-home .concept-transport { display:flex; align-items:center; justify-content:space-around; }
+.world-home .concept-play { border-radius:50%; background:var(--world-accent); color:var(--world-ground); }
+.world-home .concept-volume { display:flex; align-items:center; gap:1.5cqw; }
+.world-home .concept-volume input { flex:1; min-width:0; }
+.world-home .concept-media-progress { display:flex; gap:1cqw; align-items:center; font-size:1.5cqw; }
+.world-home .concept-media-progress progress { flex:1; min-width:0; height:.6cqw; accent-color:var(--world-accent); }
+.world-home .world-music-links { display:flex; justify-content:space-between; font-size:1.6cqw; }
+.world-home .world-music-links button { display:flex; align-items:center; }
+.world-home .world-music-links svg { width:2.5cqw; height:2.5cqw; }
+.world-home .home-task-list { height:100%; min-height:0; font-size:2.1cqw; }
+.world-home .home-tasks-toolbar { border-bottom:1px solid color-mix(in srgb,currentColor 30%,transparent); }
+.world-home .home-task-row { min-height:8cqw; gap:1cqw; border-bottom:1px solid color-mix(in srgb,currentColor 23%,transparent); }
+.world-home .home-task-copy strong { font-size:2.3cqw; line-height:1.3; }
+.world-home .home-task-copy small { font-size:1.5cqw; }
+.world-home .today-task-mode-picker { color:inherit; font:inherit; }
+.world-home .home-calendar-grid-view { font-size:1.8cqw; gap:1cqw; }
+.world-home .home-calendar-navigation { grid-template-columns:auto 1fr auto auto; }
+.world-home .home-calendar-day { border-radius:0; min-height:6cqw; background:transparent; }
+.world-home .home-calendar-day-number { font-size:2.7cqw; }
+.world-home .home-calendar-event-copy { font-size:1.35cqw; }
+.world-home .home-calendar-weekday { font-size:1.7cqw; }
+.world-home .home-calendar-day-details { font-size:1.7cqw; }
+.world-home .world-add-event { display:flex; align-items:center; color:var(--world-accent); gap:1cqw; }
+.world-home .world-board-canvas { height:calc(100% - 7cqw); min-height:280px; }
+.world-home .world-empty-photo { display:flex; flex-direction:column; justify-content:end; align-items:start; width:100%; height:100%; padding:2cqw; text-align:left; }
+.world-home .world-empty-photo > svg { width:8cqw; height:8cqw; margin-bottom:1cqw; }
+.world-home .world-empty-photo span { display:flex; align-items:center; gap:1cqw; }
+.world-home .today-photo-moment,.world-home .today-photo-action { width:100%; height:100%; }
+.world-home .today-photo-action { display:block; position:relative; overflow:hidden; }
+.world-home .today-photo-action img { width:100%; height:100%; object-fit:cover; }
+.world-home .today-photo-action span { position:absolute; bottom:0; left:0; right:0; padding:2cqw; background:#10231cc9; color:white; }
+.world-more-link { position:absolute; bottom:9.5%; left:34%; right:34%; display:flex; justify-content:center; align-items:center; gap:1cqw; min-height:72px; font-size:1.7cqw; color:inherit; text-decoration:none; background:var(--world-panel); border-radius:3cqw; }
+.world-more { display:grid; grid-template-columns:1fr 1fr; gap:3cqw; padding:4cqw 4cqw 18cqw; background:var(--world-ground); }
+.world-more > h2 { grid-column:1/-1; font-size:4cqw; }
+.world-more > .world-widget { position:relative; min-height:320px; padding:3cqw; border:1px solid color-mix(in srgb,currentColor 25%,transparent); border-radius:2cqw; background:var(--world-panel); }
+.world-more > .world-board { grid-column:1/-1; height:650px; }
+.world-more .world-board-canvas { background:#f3f2df; border-radius:1cqw; }
+.world-more .world-portfolio { grid-column:1/-1; }
+.world-more .portfolio-sparkline { max-height:160px; }
+.world-more .world-spotify { min-height:400px; }
+/* Regatta: calendar ink on the sail, horizon time, boat-console list and music. */
+.world-regatta .world-brand { left:3%; top:7%; width:auto; writing-mode:vertical-rl; }
+.world-regatta .world-brand h1 { font-size:2.5cqw; letter-spacing:.25em; }
+.world-regatta .world-calendar { left:12%; top:9%; width:54%; height:33%; }
+.world-regatta .world-weather { left:78%; top:11%; width:19%; height:34%; color:#fff; }
+.world-regatta .world-clock { left:29%; top:51%; width:65%; color:white; }
+.world-regatta .world-tasks { left:7%; top:73%; width:41%; height:16%; }
+.world-regatta .world-spotify { left:54%; top:72%; width:40%; height:17%; }
+.world-regatta .world-stage .world-search,.world-regatta .world-stage .concept-volume { display:none; }
+.world-regatta .world-stage .concept-media-open strong { font-size:2.3cqw; }
+.world-regatta .world-more-link { bottom:5.3%; }
+/* Rainwild: an open waterfall, peripheral information and foliage. */
+.world-rainwild .world-brand h1 { font-size:2.5cqw; font-weight:400; letter-spacing:.3em; }
+.world-rainwild .world-weather { left:3%; top:8%; width:17%; }
+.world-rainwild .world-house { left:65%; top:7%; width:32%; }
+.world-rainwild .world-house h2 { font-weight:300; font-size:4.5cqw; }
+.world-rainwild .world-clock { left:27%; top:39%; width:60%; }
+.world-rainwild .world-clock time { font-weight:200; }
+.world-rainwild .world-photos { left:3%; top:61%; width:43%; height:27%; }
+.world-rainwild .world-tasks { left:65%; top:72%; width:31%; height:16%; }
+.world-rainwild .world-more-link { bottom:4%; }
+/* Edition: typography and columns, without physical card frames. */
+.world-edition { font-family:Georgia,serif; }
+.world-edition .world-brand { top:0; left:3%; width:94%; border-bottom:2px solid; }
+.world-edition .world-brand h1 { font:700 16cqw/.95 "WallTouch Cormorant Garamond",Georgia,serif; letter-spacing:-.06em; width:75%; }
+.world-edition .world-brand p { border-top:1px solid; padding-top:1cqw; text-align:right; }
+.world-edition .world-news { left:3%; top:16%; width:64%; height:48%; border-right:1px solid; padding-right:2cqw; }
+.world-edition .world-news-title { font:600 6.5cqw/1.03 "WallTouch Cormorant Garamond",Georgia,serif; }
+.world-edition .world-news .today-dense-action { min-height:13cqw; }
+.world-edition .world-news .today-entry-copy strong { font:600 4.1cqw/1.12 "WallTouch Cormorant Garamond",Georgia,serif; }
+.world-edition .world-portfolio { left:73%; top:16%; width:23%; height:30%; }
+.world-edition .world-portfolio .today-portfolio-value { font:600 5cqw/1 Georgia,serif; }
+.world-edition .world-portfolio .portfolio-sparkline { height:12cqw; min-height:0; }
+.world-edition .world-calendar { left:73%; top:47%; width:23%; height:17%; border-top:1px solid; padding-top:2cqw; }
+.world-edition .world-clock { left:3%; top:68%; width:26%; }
+.world-edition .world-clock time { font:700 8cqw/1 "WallTouch Cormorant Garamond",serif; }
+.world-edition .world-clock .today-hero-date { display:none; }
+.world-edition .world-weather { left:3%; top:77%; width:26%; }
+.world-edition .world-weather .concept-forecast,.world-edition .world-weather .concept-location { display:none; }
+.world-edition .world-weather .concept-weather-current { flex-direction:row; flex-wrap:wrap; }
+.world-edition .world-photos { left:35%; top:68%; width:61%; height:21%; }
+.world-edition .world-more-link { bottom:5%; }
+/* Spellbound: vertical time obelisk and a large crystal calendar. */
+.world-spellbound h2,.world-spellbound .world-brand h1 { font-family:"WallTouch Cormorant Garamond",Georgia,serif; font-weight:400; }
+.world-spellbound .world-brand h1 { font-size:3cqw; letter-spacing:.2em; }
+.world-spellbound .world-weather { top:5%; left:38%; width:30%; }
+.world-spellbound .world-weather .concept-forecast,.world-spellbound .world-weather .concept-location { display:none; }
+.world-spellbound .world-weather .concept-weather-current { flex-direction:row; flex-wrap:wrap; justify-content:center; }
+.world-spellbound .world-clock { top:24%; left:4%; width:20%; }
+.world-spellbound .world-clock time { font:400 9cqw/1 "WallTouch Cormorant Garamond",serif; white-space:normal; }
+.world-spellbound .world-clock .today-clock-day-period { display:block; }
+.world-spellbound .world-clock .today-hero-date { font:2.5cqw/1.5 Georgia,serif; }
+.world-spellbound .world-calendar { top:24%; left:31%; width:61%; height:38%; }
+.world-spellbound .home-calendar-grid-view { font-family:Georgia,serif; }
+.world-spellbound .home-calendar-day { min-height:9cqw; }
+.world-spellbound .home-calendar-event-copy { font-size:1.2cqw; }
+.world-spellbound .world-tasks { top:68%; left:8%; width:29%; height:15%; }
+.world-spellbound .world-ai { top:70%; left:53%; width:40%; height:14%; }
+.world-spellbound .world-ai button { display:flex; gap:1cqw; align-items:center; }
+.world-spellbound .world-more-link { bottom:6%; }
+/* Mixtape: album-led playback and queue, graphic blue/orange poster. */
+.world-mixtape .world-brand h1 { font-size:4.4cqw; letter-spacing:0; }
+.world-mixtape .world-spotify { left:4%; top:6%; width:57%; height:60%; }
+.world-mixtape .world-search { width:162%; min-height:7cqw; margin-bottom:3cqw; }
+.world-mixtape .concept-media-open { flex-direction:column; align-items:stretch; }
+.world-mixtape .concept-media-open > img,.world-mixtape .concept-album-empty { width:100%; height:48cqw; background:#133d9bc9; }
+.world-mixtape .concept-album-empty svg { width:20cqw; height:20cqw; }
+.world-mixtape .concept-media-open strong { font-size:5.8cqw; }
+.world-mixtape .concept-media-open small { font-size:3cqw; }
+.world-mixtape .concept-transport svg { width:6cqw; height:6cqw; }
+.world-mixtape .concept-play { width:12cqw; height:12cqw; }
+.world-mixtape .world-queue { left:68%; top:16%; width:28%; height:30%; }
+.world-mixtape .world-queue h2 { font-size:4.7cqw; }
+.world-mixtape .world-queue ol { padding-left:3cqw; }
+.world-mixtape .world-queue li { padding:2cqw 0; }
+.world-mixtape .world-queue small { display:block; opacity:.8; }
+.world-mixtape .world-clock { left:4%; top:69%; width:47%; }
+.world-mixtape .world-clock time { font-size:4cqw; }
+.world-mixtape .world-clock .today-hero-date { font-size:2cqw; }
+.world-mixtape .world-weather { left:59%; top:68%; width:37%; }
+.world-mixtape .world-weather .concept-weather-current { display:grid; grid-template-columns:8cqw 9cqw 1fr; gap:1cqw; }
+.world-mixtape .world-weather .concept-temperature { font-size:4cqw; }
+.world-mixtape .world-weather .concept-forecast,.world-mixtape .world-weather .concept-location { display:none; }
+.world-mixtape .world-house { left:4%; top:79%; width:49%; }
+.world-mixtape .world-house h2,.world-mixtape .concept-atmosphere-title { display:none; }
+.world-mixtape .concept-lighting { display:grid; grid-template-columns:1fr; }
+.world-mixtape .concept-room-control { display:none; }
+.world-mixtape .world-tasks { left:61%; top:80%; width:35%; height:11%; }
+.world-mixtape .world-more-link { bottom:4.5%; }
+/* Patchwork: real writable canvas within the large mint sewn panel. */
+.world-patchwork .world-brand h1 { font-size:4cqw; letter-spacing:0; font-weight:800; }
+.world-patchwork .world-clock { left:37%; top:9%; width:61%; color:#fff6df; }
+.world-patchwork .world-clock time { font-size:9cqw; font-weight:800; text-shadow:0 2px #7a1e20; }
+.world-patchwork .world-clock .today-hero-date { font-size:3cqw; }
+.world-patchwork .world-tasks { left:3%; top:21%; width:31%; height:34%; }
+.world-patchwork .world-board { left:40%; top:22%; width:56%; height:40%; }
+.world-patchwork .world-board h2 { font-size:4.2cqw; font-weight:800; }
+.world-patchwork .world-weather { left:3%; top:66%; width:26%; color:white; }
+.world-patchwork .world-weather .concept-forecast,.world-patchwork .world-weather .concept-location { display:none; }
+.world-patchwork .world-recipes { left:38%; top:69%; width:58%; height:15%; }
+.world-patchwork .world-empty-recipe { display:flex; flex-direction:column; gap:2cqw; text-align:left; }
+.world-patchwork .world-empty-recipe strong { font-size:5cqw; line-height:1; }
+.world-patchwork .world-more-link { bottom:4%; }
+/* Shared access stays visible across authored scenes and customized layouts. */
+.portrait-shell:has(.world-home)[data-active-module="today"] .portrait-dock-shell { position:absolute; grid-area:1/1/-1/-1; left:3%; right:3%; bottom:1%; width:94%; margin:0; padding:1cqw; background:color-mix(in srgb,var(--wt-surface) 93%,transparent); border:1px solid var(--wt-border); border-radius:2.5cqw; }
+.portrait-shell:has(.world-home)[data-active-module="today"] .dock-bar { background:none; border:0; box-shadow:none; }
+.portrait-shell:has(.world-home)[data-active-module="today"] .dock-button { font-size:clamp(16px,2vw,30px); background:none; }
+.portrait-shell:has(.world-home)[data-active-module="today"] .dock-button svg { width:4cqw; height:4cqw; }
+.portrait-shell:has(.world-home)[data-active-module="today"] .portrait-dock-settings svg { width:32px; height:32px; }
+.home-widgets-host:has(.world-home) > .home-edit-entry { position:absolute; right:3%; top:1.5vw; padding:0; background:transparent; z-index:8; }
+.home-widgets-host:has(.world-home) > .home-edit-entry button { background:transparent; border:0; box-shadow:none; }
+@media(max-width:900px) {
+  .world-stage { aspect-ratio:auto; display:flex; flex-direction:column; gap:22px; padding:130px 18px 40px; }
+  .world-stage > .world-widget { position:relative!important; inset:auto!important; width:100%!important; height:auto!important; min-height:160px; padding:18px; background:var(--world-panel); color:var(--world-ink); border-radius:16px; }
+  .world-stage .world-brand { top:80px; left:18px; width:auto; writing-mode:horizontal-tb; }
+  .world-home .world-brand h1 { font-size:28px; }
+  .world-home .world-brand p { display:none; }
+  .world-home h2,.world-home .today-module-heading { font-size:25px; }
+  .world-home .today-entry-copy strong,.world-home .home-task-copy strong { font-size:20px; }
+  .world-home .today-entry-copy small,.world-home .home-task-copy small { font-size:16px; }
+  .world-home .today-hero-clock time { font-size:62px; }
+  .world-home .today-hero-date,.world-home .concept-conditions,.world-home .concept-media-open small { font-size:18px; }
+  .world-home .concept-temperature { font-size:60px; }
+  .world-home .concept-weather-image { width:80px; height:70px; }
+  .world-home .concept-location,.world-home .world-uv,.world-home .concept-forecast button,.world-home .concept-forecast strong { font-size:16px; }
+  .world-home .concept-forecast { flex-direction:row; }
+  .world-home .concept-media-open strong { font-size:24px; }
+  .world-home .world-search,.world-home .world-music-links,.world-home .concept-media-progress { font-size:16px; width:100%; }
+  .world-home .concept-scene-action small,.world-home .concept-room-control small { font-size:16px; }
+  .world-home .concept-atmosphere-title { font-size:18px; }
+  .world-home .concept-scene-action > span { width:64px; height:64px; }
+  .world-home svg { width:28px; height:28px; }
+  .world-more { grid-template-columns:1fr; padding:20px 18px 200px; }
+  .world-more > .world-widget { padding:18px; }
+  .world-more > h2 { font-size:26px; }
+  .world-stage .world-more-link { position:relative; inset:auto; font-size:18px; }
+  .world-home .world-board { min-height:520px; }
+  .world-home .world-board-canvas { height:440px; }
+  .world-home .home-calendar-grid-view { font-size:16px; }
+  .world-home .home-calendar-day-number { font-size:20px; }
+  .world-home .home-calendar-event-copy { font-size:14px; }
+  .world-home .home-calendar-day { min-height:72px; }
+}
+/* Reset inherited concept geometry before applying each world's composition. */
+.world-home .concept-weather-current { flex:auto; }
+.world-home .concept-weather-current > :is(.today-weather-artwork,.concept-weather-image) { position:static; width:10cqw; height:9cqw; }
+.world-home .concept-weather-current > :is(.concept-temperature,.concept-conditions,.concept-location) { margin:0; }
+.world-home .concept-media-progress { position:static; width:100%; }
+.world-home .concept-volume { width:100%; }
+.world-home .concept-media-open > :is(img,.concept-album-empty) { flex:0 0 auto; }
+.world-home .concept-forecast button { border-radius:0; }
+.world-home .world-more-link { bottom:7.5%; }
+.world-home .home-calendar-navigation h3 { font-size:2.8cqw; }
+.world-home .home-calendar-date { font-size:3.2cqw; }
+.world-home .home-calendar-date-weekday { font-size:1.8cqw; }
+.world-home .home-calendar-count { font-size:14px; }
+.world-home .home-calendar-day-heading h4 { font-size:2cqw; }
+.world-home .home-calendar-day-heading .wt-pressable { font-size:1.7cqw; }
+.world-home .home-calendar-day-details .home-calendar-event-copy strong { font-size:2.6cqw; }
+.world-home .home-calendar-day-details .home-calendar-event-copy small { font-size:2.1cqw; }
+.world-home .home-calendar-day-details .home-calendar-event { padding:2cqw 0; background:none; border-radius:0; border-bottom:1px solid color-mix(in srgb,currentColor 25%,transparent); }
+.world-home .home-calendar-date[aria-pressed="true"] { color:var(--world-ground); background:var(--world-accent); border-radius:50%; }
+.world-home .home-calendar-date { min-height:72px!important; }
+.world-home .world-portfolio .today-portfolio-panel { display:flex; flex-direction:column; align-items:stretch; gap:1.5cqw; }
+.world-home .world-portfolio .today-portfolio-copy { display:grid; gap:1cqw; }
+.world-home .world-portfolio .today-portfolio-copy strong { font:600 4cqw/1.1 "WallTouch Cormorant Garamond",Georgia,serif; overflow-wrap:normal; white-space:nowrap; }
+.world-home .world-portfolio .today-portfolio-holdings { display:grid; gap:1cqw; }
+.world-home .world-portfolio .today-portfolio-holdings > div { display:flex; flex-wrap:wrap; gap:1cqw; justify-content:space-between; font-size:1.8cqw; }
+.world-home .world-portfolio .today-portfolio-holdings > div > span { display:none; }
+.world-home .world-portfolio .today-portfolio-visual { margin:0; width:100%; }
+.world-home .world-portfolio .today-portfolio-graph-picker { max-width:100%; }
+.world-home .world-portfolio .today-portfolio-visual figcaption { flex-direction:column; font-size:1.5cqw; }
+.world-home .world-portfolio .today-portfolio-history { width:100%; }
+.world-home .world-portfolio .today-portfolio-context { font-size:1.5cqw; }
+.world-edition .world-editorial-image { width:100%; height:26cqw; object-fit:cover; margin-bottom:1cqw; }
+.world-edition .world-news-title { font-size:6cqw; }
+.world-edition .world-news .today-module-heading { display:none; }
+.world-edition .world-news .today-dense-action { min-height:9cqw; }
+.world-edition .world-news .today-entry-copy strong { font-size:3.4cqw; }
+.world-edition .world-calendar .today-calendar-mode-picker { display:none; }
+.world-edition .world-calendar .today-entry-copy strong { font:2.5cqw/1.1 Georgia,serif; }
+.world-edition .world-clock .today-hero-clock time { font:600 10cqw/.9 "WallTouch Cormorant Garamond",Georgia,serif; white-space:normal; }
+.world-edition .world-clock .today-clock-day-period { display:block; font-size:.4em; }
+.world-edition .world-weather .concept-weather-current { gap:.5cqw; justify-content:center; }
+.world-spellbound .world-clock .today-hero-clock time { font:400 10cqw/1 "WallTouch Cormorant Garamond",serif; }
+.world-spellbound .world-calendar .home-calendar-date { font:3cqw/1 Georgia,serif; }
+.world-spellbound .world-calendar .home-calendar-navigation h3 { font:3.1cqw/1.1 Georgia,serif; }
+.world-spellbound .world-calendar .home-calendar-day { min-height:10cqw; }
+.world-mixtape .world-spotify .concept-media { display:flex; flex-direction:column; gap:1.7cqw; }
+.world-mixtape .world-spotify .concept-media-open > img { width:100%; height:53cqw; object-fit:cover; }
+.world-mixtape .world-spotify .concept-transport { margin:1.5cqw 0; }
+.world-mixtape .world-spotify .concept-media-progress { order:1; }
+.world-mixtape .world-spotify .concept-volume { order:2; }
+.world-mixtape .world-stage .world-spotify { height:61%; }
+.world-rainwild .world-house { padding:1cqw; background:#05271b45; border-radius:3cqw; }
+.world-rainwild .world-weather { text-shadow:0 2px 5px #041b11; }
+.world-rainwild .world-photos { border-radius:4cqw; overflow:hidden; }
+.world-home .world-stage .home-task-copy { padding-block:.6cqw; }
+.world-home .world-stage .home-task-row { min-height:7.5cqw; }
+.portrait-shell:has(.world-home)[data-active-module="today"] .quick-settings-trigger { right:15%; left:auto; top:1.5vw; transform:none; border:0; background:transparent; box-shadow:none; font-size:1.7vw; }
+.portrait-shell:has(.world-home)[data-active-module="today"] .quick-settings-trigger svg { width:3vw; height:3vw; }
+.portrait-shell:has(.world-home)[data-active-module="today"] .dock-button.selected { background:none; box-shadow:none; color:var(--wt-primary); }
+@media(max-width:900px) {
+ .world-home .concept-media-progress,.world-home .concept-volume { width:100%; }
+ .world-home .world-more-link { bottom:auto; }
+ .world-home .home-calendar-navigation h3,.world-home .home-calendar-day-heading h4 { font-size:18px; }
+ .world-home .home-calendar-date,.world-spellbound .world-calendar .home-calendar-date { font-size:20px; }
+ .world-home .home-calendar-date-weekday { font-size:14px; }
+ .world-home .home-calendar-day-details .home-calendar-event-copy strong { font-size:20px; }
+ .world-home .home-calendar-day-details .home-calendar-event-copy small { font-size:16px; }
+ .world-home .world-portfolio .today-portfolio-copy strong { font-size:34px; }
+ .world-home .world-portfolio :is(.today-portfolio-context,.today-portfolio-holdings > div) { font-size:16px; }
+ .world-home .world-clock .today-hero-clock time { font-size:64px; }
+ .world-home .world-editorial-image { height:240px; }
+ .world-home .world-news-title { font-size:40px; }
+ .world-home .world-news .today-entry-copy strong { font-size:26px; }
+ .world-home .world-spotify .concept-media-open > img { height:260px; }
+ .portrait-shell:has(.world-home)[data-active-module="today"] .quick-settings-trigger { font-size:16px; right:auto; left:15px; top:10px; }
+}
+.world-home .today-portfolio-panel,.world-home .today-portfolio-holdings { container-type:normal; }
+.world-home .world-portfolio .portfolio-sparkline { width:100%; height:10cqw; }
+.world-home .world-portfolio .today-portfolio-visual figcaption small { font-size:1.3cqw; }
+.world-home .world-portfolio .today-portfolio-copy strong { font-size:3.4cqw; }
+.world-home .world-portfolio .today-module-open { min-height:72px; align-self:start; }
+.world-home .world-portfolio .today-portfolio-context { font-size:1.3cqw; }
+.world-mixtape .world-spotify .concept-media-open { align-items:stretch; }
+.world-mixtape .world-spotify .concept-media-open > img { width:100%; height:47cqw; object-fit:cover; }
+.world-mixtape .world-stage .world-spotify { width:57%; }
+.world-mixtape .world-stage .world-tasks { top:76%; height:13.7%; }
+.world-home .world-stage .home-task-list { overflow:auto; scrollbar-width:thin; }
+.world-home .world-stage .home-tasks-footer { background:var(--world-panel); }
+.world-regatta .world-stage .world-search { display:flex; font-size:1.5cqw; }
+.world-home .world-stage .home-task-footer { font-size:1.4cqw; }
+@media(max-width:900px) {
+ .world-home .world-portfolio .today-portfolio-copy strong { font-size:34px; }
+ .world-home .world-portfolio :is(.today-portfolio-context,.today-portfolio-visual figcaption small) { font-size:16px; }
+ .world-home .world-portfolio .portfolio-sparkline { height:100px; }
+ .world-home .world-stage .world-search { font-size:16px; }
+}
+.world-mixtape .world-spotify .concept-media-open { width:100%; max-width:none; align-self:stretch; padding:0; margin:0; flex:none; }
+.world-mixtape .world-spotify .concept-media-open > img { width:100%; height:47cqw; }
+@media(max-width:900px) {
+ .world-mixtape .world-spotify .concept-media-open > img { height:300px; }
+ .canopy-reference .canopy-house .today-entry-copy strong { font-size:18px; }
+ .canopy-reference .canopy-house .today-entry-copy small { font-size:16px; }
+ .canopy-reference .canopy-agenda .today-entry-copy strong { font-size:20px; }
+ .canopy-reference .canopy-agenda .today-entry-copy small,.canopy-reference .canopy-agenda .today-compact-state { font-size:16px; }
+ .canopy-reference .canopy-hero { min-width:0; }
+ .canopy-reference .concept-weather-current { max-width:100%; }
+ .canopy-more .canopy-paper { min-width:0; }
+ .canopy-more .concept-media-open { width:100%; min-width:0; }
+ .canopy-more .concept-media-open > span { min-width:0; overflow-wrap:anywhere; }
+ .canopy-more .concept-media-progress progress { min-width:0; width:50%; }
+ .canopy-more .concept-volume input { min-width:0; width:65%; }
+ .canopy-more .concept-scenes { display:flex; flex-wrap:wrap; }
+}
+.world-more .world-widget > .concept-lighting { height:auto; }
+.world-home .concept-room-control { padding:1vw 0 0; border:0; }
+.world-more > .world-house:only-of-type { grid-column:1/-1; }
+.world-home .concept-scene-action:disabled { opacity:.5; }
+.world-home .concept-scene-action:not(:disabled) { color:inherit; }
+.world-rainwild .today-clock-day-period { font-weight:200; }
+.canopy-more :is(.concept-lighting,.concept-media) { position:relative; inset:auto; width:100%; height:auto; }
+.canopy-more .concept-media-open { flex:none; }
+@media(forced-colors:active) {
+ .world-home .world-scene { display:none; }
+ .home-widgets-host .today-composition.world-home,.world-more { background:Canvas; color:CanvasText; }
+ .world-stage { aspect-ratio:auto; display:flex; flex-direction:column; gap:24px; padding:100px 24px 150px; }
+ .world-stage > .world-widget { position:relative!important; inset:auto!important; width:100%!important; height:auto!important; min-height:160px; background:Canvas; color:CanvasText; padding:20px; border:1px solid CanvasText; }
+ .world-home .world-board { height:550px!important; }
+ .world-home .world-more-link { position:relative; inset:auto; }
+ .world-stage .world-brand { position:static; width:auto; writing-mode:horizontal-tb; }
+}
+/* Keep task toolbars and footers content-sized in the extracted production CSS. */
+.world-home .world-tasks .today-task-list[data-home-task-controls],.canopy-reference .today-task-list[data-home-task-controls] { display:flex; flex-direction:column; height:100%; min-height:0; box-sizing:border-box; }
+.world-home .world-tasks .home-tasks-toolbar,.canopy-reference .canopy-tasks .home-tasks-toolbar { flex:0 0 auto; }
+.world-home .world-tasks .home-tasks-rows,.canopy-reference .canopy-tasks .home-tasks-rows { flex:1 1 auto; min-height:0; max-height:none; }
+.world-home .world-tasks .home-tasks-footer { flex:0 0 72px; max-height:72px; background:transparent; }
+.world-home .world-tasks .home-tasks-empty { font-size:clamp(16px,1.7vw,26px); }

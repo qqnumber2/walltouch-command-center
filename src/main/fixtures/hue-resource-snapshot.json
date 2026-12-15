@@ -1,0 +1,129 @@
+{
+  "errors": [],
+  "data": [
+    {
+      "id": "bridge-resource-1",
+      "id_v1": "/bridges/001788fffe111111",
+      "type": "bridge",
+      "owner": { "rid": "device-bridge", "rtype": "device" },
+      "bridge_id": "001788fffe111111",
+      "time_zone": { "time_zone": "America/Los_Angeles" }
+    },
+    {
+      "id": "device-bridge",
+      "type": "device",
+      "metadata": { "name": "Kitchen Bridge", "archetype": "bridge_v2" },
+      "services": [{ "rid": "bridge-resource-1", "rtype": "bridge" }]
+    },
+    {
+      "id": "device-pendant",
+      "type": "device",
+      "metadata": { "name": "Pendant", "archetype": "pendant_round" },
+      "services": [
+        { "rid": "light-pendant", "rtype": "light" },
+        { "rid": "zigbee-pendant", "rtype": "zigbee_connectivity" }
+      ]
+    },
+    {
+      "id": "device-counter",
+      "type": "device",
+      "metadata": { "name": "Counter", "archetype": "spot_bulb" },
+      "services": [
+        { "rid": "light-counter", "rtype": "light" },
+        { "rid": "zigbee-counter", "rtype": "zigbee_connectivity" }
+      ]
+    },
+    {
+      "id": "zigbee-pendant",
+      "type": "zigbee_connectivity",
+      "owner": { "rid": "device-pendant", "rtype": "device" },
+      "status": "connected"
+    },
+    {
+      "id": "zigbee-counter",
+      "type": "zigbee_connectivity",
+      "owner": { "rid": "device-counter", "rtype": "device" },
+      "status": "connectivity_issue"
+    },
+    {
+      "id": "light-pendant",
+      "id_v1": "/lights/1",
+      "type": "light",
+      "owner": { "rid": "device-pendant", "rtype": "device" },
+      "on": { "on": true },
+      "dimming": { "brightness": 72.6 },
+      "color_temperature": {
+        "mirek": 250,
+        "mirek_valid": true,
+        "mirek_schema": { "mirek_minimum": 153, "mirek_maximum": 500 }
+      },
+      "color": { "xy": { "x": 0.31, "y": 0.33 } }
+    },
+    {
+      "id": "light-counter",
+      "type": "light",
+      "owner": { "rid": "device-counter", "rtype": "device" },
+      "on": { "on": false },
+      "dimming": { "brightness": 0 }
+    },
+    {
+      "id": "room-kitchen",
+      "type": "room",
+      "metadata": { "name": "Kitchen", "archetype": "kitchen" },
+      "children": [
+        { "rid": "device-pendant", "rtype": "device" },
+        { "rid": "device-counter", "rtype": "device" }
+      ],
+      "services": [{ "rid": "grouped-kitchen", "rtype": "grouped_light" }]
+    },
+    {
+      "id": "room-breakfast",
+      "type": "room",
+      "metadata": { "name": "Breakfast Nook", "archetype": "dining" },
+      "children": [{ "rid": "device-counter", "rtype": "device" }],
+      "services": [{ "rid": "grouped-kitchen", "rtype": "grouped_light" }]
+    },
+    {
+      "id": "zone-downstairs",
+      "type": "zone",
+      "metadata": { "name": "Downstairs", "archetype": "other" },
+      "children": [{ "rid": "light-pendant", "rtype": "light" }],
+      "services": [{ "rid": "grouped-downstairs", "rtype": "grouped_light" }]
+    },
+    {
+      "id": "grouped-kitchen",
+      "type": "grouped_light",
+      "owner": { "rid": "room-kitchen", "rtype": "room" },
+      "on": { "on": true },
+      "dimming": { "brightness": 54.2 }
+    },
+    {
+      "id": "grouped-downstairs",
+      "type": "grouped_light",
+      "owner": { "rid": "zone-downstairs", "rtype": "zone" },
+      "on": { "on": true },
+      "dimming": { "brightness": 71.8 }
+    },
+    {
+      "id": "scene-focus",
+      "type": "scene",
+      "metadata": { "name": "Focus" },
+      "group": { "rid": "room-kitchen", "rtype": "room" },
+      "actions": []
+    },
+    {
+      "id": "scene-party",
+      "type": "scene",
+      "metadata": { "name": "Party" },
+      "group": { "rid": "zone-downstairs", "rtype": "zone" },
+      "actions": []
+    },
+    {
+      "id": "malformed-light",
+      "type": "light",
+      "owner": { "rid": "device-pendant", "rtype": "device" },
+      "on": { "on": "yes" },
+      "dimming": { "brightness": 20 }
+    }
+  ]
+}

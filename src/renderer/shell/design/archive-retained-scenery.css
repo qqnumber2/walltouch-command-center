@@ -1,0 +1,39 @@
+.archive-stage-ornaments { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+[data-interface-version="2"] .archive-stage-ornaments [data-decoded-theme-surface="archive-astrolabe-v2"] {
+  inset: auto 6% 13% auto;
+  width: clamp(180px, 26vw, 320px);
+  height: auto;
+  aspect-ratio: 1;
+  opacity: 0.72;
+  transform-origin: center;
+  will-change: auto;
+}
+[data-interface-version="2"] .archive-stage-ornaments [data-decoded-theme-surface="archive-page-v2"] {
+  inset: auto auto 24% 4%;
+  width: clamp(96px, 12vw, 140px);
+  height: auto;
+  aspect-ratio: 1;
+  opacity: 0.66;
+  transform: rotate(-9deg);
+  will-change: auto;
+}
+[data-interface-version="2"] .archive-stage-ornaments[data-archive-motion="animated"] [data-decoded-theme-surface="archive-astrolabe-v2"] {
+  animation: archive-instrument-turn 96s linear infinite;
+  animation-delay: var(--archive-phase, 0ms);
+  will-change: transform;
+}
+[data-interface-version="2"] .archive-stage-ornaments[data-archive-motion="animated"] [data-decoded-theme-surface="archive-page-v2"] {
+  animation: archive-leaf-float 24s ease-in-out infinite alternate;
+  animation-delay: var(--archive-phase, 0ms);
+  will-change: transform;
+}
+[data-interface-version="2"] .archive-stage-ornaments[data-archive-fixed="true"] .theme-retained-surface { animation-play-state: paused; }
+@keyframes archive-instrument-turn { to { transform: rotate(360deg); } }
+@keyframes archive-leaf-float {
+  from { transform: translate(-12px, -18px) rotate(-9deg); }
+  to { transform: translate(12px, 18px) rotate(6deg); }
+}
+@media (prefers-reduced-motion: reduce), (forced-colors: active) {
+  [data-interface-version="2"] .archive-stage-ornaments .theme-retained-surface { animation: none !important; transform: none; will-change: auto; }
+}
+@media (forced-colors: active) { .archive-stage-ornaments { display: none; } }

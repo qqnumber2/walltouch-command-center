@@ -1,0 +1,102 @@
+.bathysphere-console {
+  --bathysphere-brass: #e0c58b;
+  --bathysphere-line: rgb(222 191 128 / 32%);
+  --bathysphere-muted: #accdc9;
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  display: grid;
+  align-content: start;
+  gap: clamp(16px, 2.5vw, 36px);
+  width: 100%;
+  min-height: 100%;
+  padding: clamp(20px, 3vw, 44px);
+  padding-bottom: clamp(140px, 10vh, 200px);
+  color: #edf3df;
+  font-family: "WallTouch Space Grotesk", sans-serif;
+  background: linear-gradient(180deg, rgb(3 27 30 / 8%), rgb(3 27 30 / 20%));
+}
+.bathysphere-porthole-gauges { display: grid; gap: 20px; min-width: 0; }
+.bathysphere-instruments { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(20px, 4vw, 58px); }
+.bathysphere-clock-porthole {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: min(100%, 370px);
+  aspect-ratio: 1;
+  box-sizing: border-box;
+  justify-self: center;
+  padding: 28px;
+  border: 5px solid rgb(204 173 111 / 65%);
+  border-radius: 50%;
+  background: radial-gradient(ellipse at 35% 25%, rgb(51 120 123 / 30%), rgb(1 25 29 / 34%));
+  box-shadow: 0 0 0 5px rgb(7 40 43 / 30%), 0 0 0 6px var(--bathysphere-line), inset 0 0 0 8px rgb(6 37 41 / 28%), inset 0 0 0 9px var(--bathysphere-line), 0 12px 30px rgb(0 20 25 / 22%);
+  backdrop-filter: blur(10px);
+  text-align: center;
+}
+.bathysphere-clock-porthole::before, .bathysphere-clock-porthole::after { position: absolute; content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--bathysphere-brass); top: 50%; left: -6px; box-shadow: inset 1px 1px 1px rgb(0 0 0 / 40%); }
+.bathysphere-clock-porthole::after { left: auto; right: -6px; }
+.bathysphere-nameplate { color: var(--bathysphere-brass); margin: 0 0 16px; letter-spacing: .24em; text-transform: uppercase; font-size: clamp(10px, 1.25vw, 18px); }
+.bathysphere-clock-porthole .today-hero-clock time { font-family: "WallTouch Barlow Condensed", sans-serif; font-size: clamp(64px, 8vw, 116px); letter-spacing: -.025em; line-height: 1; font-weight: 400; white-space: nowrap; }
+.bathysphere-clock-porthole .today-hero-period { color: var(--bathysphere-muted); font-size: 13px; margin-bottom: 6px; }
+.today-composition.bathysphere-console .bathysphere-clock-porthole .today-hero-date { margin: 10px 0 0; font-size: clamp(16px, 1.6vw, 23.04px); line-height: 1.4; color: var(--bathysphere-muted); text-wrap: balance; }
+.bathysphere-readouts { display: grid; gap: 16px; min-width: 0; }
+.bathysphere-readouts .today-weather-scene { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 2px 14px; padding: 14px 18px; border: 1px solid var(--bathysphere-line); border-radius: 40px; background: rgb(3 41 44 / 26%); backdrop-filter: blur(10px); }
+.bathysphere-readouts .today-weather-condition { grid-row: 1 / 4; display: grid; place-items: center; width: clamp(48px, 6vw, 86px); aspect-ratio: 1; border-radius: 50%; border: 1px solid var(--bathysphere-line); color: var(--bathysphere-brass); }
+.bathysphere-readouts .today-weather-condition svg { width: clamp(40px, calc(6vw - 8px), 78px); height: auto; }
+.bathysphere-readouts .today-weather-temperature { font-family: "WallTouch Barlow Condensed", sans-serif; font-weight: 400; font-size: clamp(36px, 4.5vw, 65px); line-height: 1; }
+.bathysphere-readouts .today-weather-label { color: var(--bathysphere-brass); font-size: clamp(16px, 1.3vw, 18px); }
+.bathysphere-readouts .today-weather-range, .bathysphere-readouts .today-weather-location { font-size: clamp(14px, 1.1vw, 16px); color: var(--bathysphere-muted); }
+.bathysphere-readouts .today-weather-location { grid-column: 1 / -1; text-align: center; margin-top: 6px; }
+.bathysphere-readouts .today-weather-unavailable { grid-column: 1 / -1; flex-wrap: wrap; font-size: 13px; }
+.bathysphere-readouts .today-portfolio-panel { grid-template-columns: minmax(0, 1fr) max-content; padding: 8px 16px; border-radius: 24px; border: 1px solid var(--bathysphere-line); background: rgb(3 41 44 / 28%); backdrop-filter: blur(10px); gap: 0 12px; }
+.bathysphere-readouts .today-portfolio-copy > span { font-size: 10px; letter-spacing: .2em; color: var(--bathysphere-brass); text-transform: uppercase; }
+.bathysphere-readouts .today-portfolio-copy strong { font-size: clamp(22px, 2.5vw, 36px); font-weight: 400; letter-spacing: -.04em; }
+.bathysphere-readouts .today-portfolio-copy small { color: var(--bathysphere-muted); font-size: clamp(10px, 1vw, 14px); }
+.bathysphere-readouts .today-portfolio-chart { grid-column: 1 / -1; grid-row: 2; min-height: 24px; height: 24px; color: #95d7bd; }
+.bathysphere-readouts .today-module-open { grid-column: 2; grid-row: 1; min-width: 72px; white-space: nowrap; color: var(--bathysphere-brass); }
+.bathysphere-switchboard { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; overflow: visible; padding: 8px 16px; border: 1px solid var(--bathysphere-line); border-radius: 22px; background: rgb(2 29 33 / 30%); backdrop-filter: blur(12px); }
+.bathysphere-switchboard .today-house-action { min-width: 72px; }
+.bathysphere-switchboard .today-house-action svg { color: var(--bathysphere-brass); }
+.bathysphere-logbook { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(16px, 2vw, 28px); align-items: start; }
+.bathysphere-dispatch, .bathysphere-cabin { min-width: 0; display: grid; gap: 16px; }
+.bathysphere-logbook .today-module { padding: clamp(12px, 1.7vw, 24px); background: rgb(2 29 33 / 29%); border: 1px solid var(--bathysphere-line); border-radius: 22px; backdrop-filter: blur(12px); box-shadow: inset 0 1px 0 rgb(239 223 173 / 7%); }
+.bathysphere-console .today-module-heading { color: var(--bathysphere-brass); margin: 0 0 8px; font-family: "WallTouch Barlow Condensed", sans-serif; font-size: clamp(18px, 2vw, 28px); font-weight: 400; letter-spacing: .12em; text-transform: uppercase; }
+.bathysphere-console .today-module-heading > span { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; border: 1px solid var(--bathysphere-line); }
+.bathysphere-console .today-module-heading svg { width: 15px; height: 15px; }
+.bathysphere-console .today-dense-rows { gap: 4px; }
+.bathysphere-console .today-dense-action { border-bottom: 1px solid rgb(222 191 128 / 12%); }
+.bathysphere-console .today-entry-copy strong { font-size: clamp(16px, 1.4vw, 20px); font-weight: 500; white-space: normal; overflow-wrap: anywhere; line-height: 1.3; }
+.bathysphere-console .today-entry-copy small { font-size: clamp(14px, 1.15vw, 16px); color: var(--bathysphere-muted); opacity: 1; white-space: normal; line-height: 1.35; }
+.bathysphere-console .today-task-row { column-gap: 12px; }
+.bathysphere-console .today-task-toggle, .bathysphere-console .today-compact-action { color: var(--bathysphere-brass); }
+.bathysphere-console .today-compact-state { color: var(--bathysphere-muted); font-size: clamp(12px, 1vw, 14px); margin-top: 8px; flex-wrap: wrap; }
+.bathysphere-living { display: grid; gap: 16px; min-width: 0; }
+.bathysphere-console .today-recipe-image { height: clamp(90px, 10vw, 144px); border-radius: 14px; }
+.bathysphere-console .today-recipe-image-state { font-size: 11px; }
+.bathysphere-console .today-photo-action { height: clamp(100px, 13vw, 188px); border-radius: 16px; padding: 0; }
+.bathysphere-console .today-photo-action span { font-size: 13px; }
+
+@media (max-width: 820px) {
+  .bathysphere-console { gap: 12px; padding-top: 16px; }
+  .bathysphere-porthole-gauges { gap: 8px; }
+  .bathysphere-instruments { grid-template-columns: 210px minmax(0, 1fr); gap: 20px; }
+  .bathysphere-clock-porthole { width: 210px; padding: 20px; }
+  .bathysphere-nameplate { margin-bottom: 8px; }
+  .bathysphere-clock-porthole .today-hero-clock time { font-size: 52px; }
+  .bathysphere-clock-porthole .today-hero-date { margin-top: 6px; }
+  .bathysphere-readouts { gap: 8px; }
+  .bathysphere-readouts .today-weather-scene { padding: 8px 14px; }
+  .bathysphere-readouts .today-weather-location { grid-column: 2; margin-top: 0; text-align: left; }
+  .bathysphere-readouts .today-portfolio-panel { padding: 4px 12px; }
+  .bathysphere-switchboard { padding-block: 4px; }
+}
+@media (max-width: 540px) {
+  .bathysphere-instruments, .bathysphere-logbook, .bathysphere-switchboard { grid-template-columns: minmax(0, 1fr); }
+  .bathysphere-clock-porthole { max-width: 300px; }
+}
+@media (forced-colors: active) {
+  .bathysphere-console, .bathysphere-clock-porthole, .bathysphere-switchboard, .bathysphere-readouts .today-module, .bathysphere-logbook .today-module { color: CanvasText; background: Canvas; border-color: CanvasText; backdrop-filter: none; }
+}

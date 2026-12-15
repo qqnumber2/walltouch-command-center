@@ -1,0 +1,7 @@
+# Koi sprite atlas
+
+Generated with the built-in ImageGen tool on September 21, 2026. This is an original photographic sprite atlas for offline compositing. The existing Stillwater background is retained byte-for-byte. The PNG retains generated alpha; no manual image edits were made.
+
+## Prompt
+
+Create a production animation sprite atlas PNG with a genuinely transparent alpha background, no water, no shadows, no text, no borders. Exactly THREE separate photorealistic Japanese koi fish viewed directly from above, all facing RIGHT with heads on the right and tails on the left, their bodies nearly straight and gently relaxed. Arrange them in THREE evenly spaced horizontal rows, one fish per row, with generous fully transparent padding around every fin and tail and no overlap. Canvas 1536 wide by 1024 high. Each fish approximately 1100 pixels long and under 220 pixels tall, centered in its row. Top fish: ivory-white Kohaku with naturally uneven vermilion red patches. Middle fish: elegant subdued golden yellow Yamabuki Ogon, detailed scales. Bottom fish: ivory white Showa with irregular black and orange-red markings. Anatomically realistic carp, broad heads, small pectoral fins, slender tapering bodies, translucent delicate forked tails. High quality photographic texture with soft diffused rainy-garden lighting, muted natural colors, no hard studio shine. These will be composited beneath the dark surface of a quiet pond. All three entire silhouettes must be visible; absolutely no water, puddles, splashes, reflections, cast shadows, or extra fish.

@@ -1,0 +1,129 @@
+/* Live ink only. The authored scene supplies the arch, orbital ring and
+   flipclock material. Explicit width/height come from its composition slot. */
+.concept-clock {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  container-type: size;
+  text-align: center;
+  color: #29190f;
+}
+.concept-clock .concept-clock-time {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  flex: 0 1 auto;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  margin: 0;
+  color: inherit;
+  font-family: "WallTouch Cormorant Garamond", Georgia, serif;
+  font-size: min(34cqw, 72cqh, 220px);
+  font-weight: 500;
+  font-variant-numeric: lining-nums tabular-nums;
+  letter-spacing: -.055em;
+  line-height: .95;
+  white-space: nowrap;
+}
+.concept-clock .concept-clock-day-period {
+  margin-left: .16em;
+  font-size: .25em;
+  font-weight: 500;
+  letter-spacing: -.025em;
+}
+.concept-clock .concept-clock-date {
+  flex: 0 0 auto;
+  max-width: 100%;
+  margin: min(1.5cqh, 6px) 0 0;
+  padding: 0;
+  color: #766554;
+  font-family: Georgia, serif;
+  font-size: min(5.6cqw, 13cqh, 27px);
+  font-weight: 400;
+  letter-spacing: -.025em;
+  line-height: 1.25;
+  text-transform: none;
+  white-space: nowrap;
+}
+.concept-clock[data-concept-clock="solstice"] .concept-clock-time {
+  transform: scale(1.08);
+  transform-origin: 50% 100%;
+}
+.concept-clock[data-concept-clock="orbital"] { color: #f6f5eb; text-shadow: 0 1px 12px #06131c66; }
+.concept-clock[data-concept-clock="orbital"] .concept-clock-time {
+  font-family: "WallTouch Chakra Petch", "WallTouch Space Grotesk", sans-serif;
+  font-size: min(38cqw, 87cqh, 232px);
+  font-weight: 600;
+  letter-spacing: .04em;
+  line-height: .88;
+}
+.concept-clock[data-concept-clock="orbital"] .concept-clock-digits {
+  display: inline-block;
+  transform: scaleX(1.2);
+}
+.concept-clock[data-concept-clock="orbital"] .concept-clock-date {
+  margin-top: min(3cqh, 8px);
+  color: #d2dde3;
+  font-family: "WallTouch Manrope", sans-serif;
+  font-size: min(6.3cqw, 15.5cqh, 29px);
+  letter-spacing: .2em;
+  word-spacing: .25em;
+}
+.concept-clock-date abbr { text-decoration: none; }
+.concept-clock[data-concept-clock="studio"] { justify-content: flex-start; color: #fff0c6; }
+.concept-clock[data-concept-clock="studio"] .concept-clock-flaps {
+  position: relative;
+  display: grid;
+  grid-template-columns: 32% 25% 24% 19%;
+  align-items: center;
+  height: 80%;
+  flex: 0 0 80%;
+  font-family: "WallTouch Barlow Condensed", sans-serif;
+  font-size: min(39.5cqw, 89cqh, 214px);
+  font-weight: 600;
+  -webkit-text-stroke: .012em currentColor;
+  letter-spacing: -.025em;
+  line-height: 1;
+}
+.concept-clock-flaps > span { min-width: 0; text-align: center; }
+.concept-clock-flaps .concept-clock-hour[data-double-digit="true"] { font-size: .72em; letter-spacing: -.04em; }
+.concept-clock-flaps .concept-clock-colon {
+  position: absolute;
+  left: 32%;
+  top: 50%;
+  transform: translate(-50%, -54%);
+  font-size: .57em;
+}
+.concept-clock-flaps .concept-clock-day-period {
+  align-self: end;
+  margin: 0 0 33%;
+  font-family: "WallTouch Manrope", sans-serif;
+  font-size: .26em;
+  font-weight: 600;
+  letter-spacing: -.035em;
+  -webkit-text-stroke: 0;
+}
+.concept-clock[data-concept-clock="studio"] .concept-clock-date {
+  align-self: flex-start;
+  margin-top: min(4cqh, 12px);
+  color: #342920;
+  font-family: "WallTouch Manrope", sans-serif;
+  font-size: min(6.3cqw, 13cqh, 32px);
+  font-weight: 500;
+  letter-spacing: -.025em;
+}
+@media (forced-colors: active) {
+  .concept-clock[data-concept-clock] { color: CanvasText; text-shadow: none; }
+  .concept-clock[data-concept-clock] .concept-clock-date { color: CanvasText; }
+}

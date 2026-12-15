@@ -1,0 +1,21 @@
+.starfall-light-effects { position: absolute; inset: 0; overflow: hidden; pointer-events: none; contain: layout paint; }
+.starfall-light { position: absolute; pointer-events: none; will-change: auto; }
+.starfall-trail { width: clamp(96px, 16vw, 230px); height: 3px; opacity: .55; background: linear-gradient(90deg, transparent, #78d5ff 78%, #ecfaff); box-shadow: 0 0 12px 2px rgb(119 190 255 / 28%); transform: rotate(-18deg); }
+.starfall-trail-a { right: 7%; top: 29%; }
+.starfall-trail-b { left: 4%; top: 74%; width: clamp(72px, 10vw, 144px); }
+.starfall-glint { width: 24px; height: 24px; opacity: .5; background: radial-gradient(ellipse, #effaff 0 6%, rgb(130 206 255 / 65%) 12%, transparent 65%); }
+.starfall-glint-a { left: 8%; top: 18%; }
+.starfall-glint-b { right: 8%; top: 52%; }
+.starfall-glint-c { left: 18%; top: 87%; width: 18px; height: 18px; }
+.starfall-light-effects[data-light-motion="animated"] .starfall-trail { animation: starfall-light-travel 12s ease-in-out infinite alternate; animation-delay: var(--light-phase); will-change: transform, opacity; }
+.starfall-light-effects[data-light-motion="animated"] .starfall-glint { animation: starfall-light-glint 7s ease-in-out infinite alternate; animation-delay: var(--light-phase); will-change: transform, opacity; }
+.starfall-light-effects[data-light-motion="animated"] .starfall-trail-b,
+.starfall-light-effects[data-light-motion="animated"] .starfall-glint-b { animation-delay: calc(var(--light-phase) - 4s); }
+.starfall-light-effects[data-light-motion="animated"] .starfall-glint-c { animation-delay: calc(var(--light-phase) - 7s); }
+.starfall-light-effects[data-light-fixed="true"] .starfall-light { animation-play-state: paused; will-change: auto; }
+@keyframes starfall-light-travel { from { transform: translate3d(-24px, 8px, 0) rotate(-18deg); opacity: .2; } to { transform: translate3d(24px, -8px, 0) rotate(-18deg); opacity: .8; } }
+@keyframes starfall-light-glint { from { transform: scale(.7); opacity: .25; } to { transform: scale(1.15); opacity: .9; } }
+@media (prefers-reduced-motion: reduce) {
+  .starfall-light-effects[data-light-motion] .starfall-light { animation: none; transform: none; will-change: auto; }
+}
+@media (forced-colors: active) { .starfall-light-effects { display: none; } }

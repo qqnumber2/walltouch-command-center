@@ -1,0 +1,554 @@
+.prism-daybook {
+  --prism-ink: #3a225f;
+  --prism-muted: #665e70;
+  --prism-violet: #6941c6;
+  --prism-teal: #00766f;
+  --prism-coral: #b83261;
+  --prism-warm: #d87842;
+  --prism-paper: rgb(255 254 252 / 36%);
+  --prism-paper-strong: rgb(255 254 252 / 42%);
+  --prism-rule: rgb(58 34 95 / 13%);
+  --prism-target: 72px;
+  --prism-gap: 12px;
+  --prism-dock-safe: clamp(8.5rem, 9.5vh, 11rem);
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  display: grid;
+  align-content: start;
+  grid-template-rows: auto;
+  grid-auto-rows: auto;
+  gap: var(--prism-gap);
+  width: 100%;
+  min-height: 100%;
+  padding: clamp(1.25rem, 2.2vw, 2.5rem);
+  padding-bottom: var(--prism-dock-safe);
+  overflow: hidden;
+  color: var(--prism-ink);
+  background: #f7e9ed var(--prism-environment) center / cover no-repeat;
+  font-family: "WallTouch Inter";
+  font-size: clamp(1rem, 1.5vw, 1.35rem);
+}
+
+.prism-daybook::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(180deg, rgb(255 247 248 / 8%), rgb(255 249 244 / 28%) 35%, rgb(255 248 241 / 56%));
+  content: "";
+  pointer-events: none;
+}
+
+.prism-color-layer {
+  position: absolute;
+  z-index: -1;
+  inset: -6%;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 78% 16%, rgb(255 220 125 / 46%), transparent 29%),
+    radial-gradient(ellipse at 18% 52%, rgb(206 172 249 / 36%), transparent 36%),
+    radial-gradient(ellipse at 83% 85%, rgb(247 162 193 / 36%), transparent 32%);
+}
+
+.prism-daybook > .prism-light-effects { z-index: -1; }
+
+.prism-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(15rem, 0.8fr);
+  align-items: center;
+  min-width: 0;
+  min-height: clamp(11rem, 16vh, 22rem);
+  padding: clamp(0.35rem, 0.9vw, 1rem) clamp(0.65rem, 1.2vw, 1.25rem);
+}
+
+.prism-hero .today-hero-clock {
+  font-family: "WallTouch Barlow Condensed";
+}
+
+.prism-hero .today-hero-period {
+  color: var(--prism-violet);
+  font-size: clamp(0.8rem, 1.1vw, 1.05rem);
+  font-weight: 700;
+  letter-spacing: 0.19em;
+  text-transform: uppercase;
+}
+
+.prism-hero .today-hero-clock time {
+  font-family: "WallTouch Inter", sans-serif;
+  font-size: clamp(4.75rem, 11vw, 10.5rem);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+}
+
+.prism-hero .today-hero-date {
+  margin: 0.45rem 0 0;
+  color: var(--prism-ink);
+  font-family: "WallTouch Inter";
+  font-size: clamp(1.05rem, 1.6vw, 1.6rem);
+  font-weight: 610;
+}
+
+.prism-hero .today-weather-scene {
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: end;
+  column-gap: 0.75rem;
+  text-shadow: 0 1px 18px rgb(255 253 247 / 72%);
+}
+
+.prism-hero .today-weather-condition {
+  grid-row: 1 / 3;
+  align-self: center;
+}
+
+.prism-hero .today-weather-condition svg {
+  width: clamp(3.5rem, 6.5vw, 6rem);
+  height: clamp(3.5rem, 6.5vw, 6rem);
+  color: #c88331;
+}
+
+.prism-hero .today-weather-temperature {
+  font-family: "WallTouch Barlow Condensed";
+  font-size: clamp(3.25rem, 7vw, 6.75rem);
+  font-weight: 400;
+  line-height: 0.86;
+}
+
+.prism-hero :is(.today-weather-range, .today-weather-location) {
+  grid-column: 2;
+  color: var(--prism-muted);
+}
+
+.prism-horizon,
+.prism-daybook-body,
+.prism-investments,
+.prism-photo-filmstrip,
+.prism-house-cells {
+  border: 1px solid rgb(255 255 255 / 54%);
+  border-radius: clamp(0.9rem, 1.45vw, 1.35rem);
+  background: var(--prism-paper);
+  box-shadow: 0 12px 36px rgb(84 51 93 / 8%), inset 0 1px 0 rgb(255 255 255 / 76%);
+  /* The soft cloud plate and translucent paper already diffuse the scene.
+     Live filtering through full-width cards can trigger the wall motion guard. */
+  backdrop-filter: none;
+}
+
+.prism-horizon {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(var(--prism-target), 1fr));
+  min-height: calc(var(--prism-target) + 2.25rem);
+  padding: 0.6rem clamp(0.7rem, 1.3vw, 1.2rem);
+}
+
+.prism-horizon-cell {
+  position: relative;
+  display: grid;
+  align-content: center;
+  min-width: 0;
+  min-height: var(--prism-target);
+  padding: 0.45rem clamp(0.75rem, 1.4vw, 1.35rem);
+  border-left: 3px solid var(--prism-violet);
+}
+
+.prism-horizon-cell + .prism-horizon-cell {
+  border-left-width: 1px;
+  border-left-color: var(--prism-rule);
+}
+
+.prism-horizon-cell-next::before,
+.prism-horizon-cell-later::before {
+  position: absolute;
+  top: 0.55rem;
+  bottom: 0.55rem;
+  left: 0;
+  width: 3px;
+  background: var(--prism-teal);
+  content: "";
+}
+
+.prism-horizon-cell-later::before {
+  background: var(--prism-coral);
+}
+
+.prism-horizon-label {
+  color: var(--prism-violet);
+  font-size: 0.76rem;
+  font-weight: 780;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.prism-horizon-cell-next .prism-horizon-label {
+  color: var(--prism-teal);
+}
+
+.prism-horizon-cell-later .prism-horizon-label {
+  color: var(--prism-coral);
+}
+
+.prism-horizon-action,
+.prism-horizon-empty {
+  display: flex;
+  align-items: center;
+  min-width: var(--prism-target);
+  min-height: var(--prism-target);
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  text-align: start;
+}
+
+.prism-horizon-action .today-entry-copy {
+  font-family: "WallTouch Inter";
+}
+
+.prism-horizon-cell .today-compact-state {
+  position: static;
+  margin-top: 0.3rem;
+  max-width: 100%;
+  color: var(--prism-muted);
+  font-size: 0.68rem;
+}
+
+.prism-daybook-body {
+  display: grid;
+  grid-auto-rows: minmax(var(--prism-target), auto);
+  min-height: 0;
+  padding: 0 clamp(0.8rem, 1.35vw, 1.3rem);
+  overflow: hidden;
+  background: var(--prism-paper-strong);
+}
+
+.prism-daybook-section {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(6rem, 0.24fr) minmax(0, 1.76fr);
+  align-items: center;
+  min-height: var(--prism-target);
+  padding: clamp(0.45rem, 0.8vw, 0.8rem) clamp(0.35rem, 0.8vw, 0.8rem) clamp(0.45rem, 0.8vw, 0.8rem) clamp(0.95rem, 1.55vw, 1.45rem);
+  border-left: 3px solid var(--prism-violet);
+}
+
+.prism-daybook-section + .prism-daybook-section {
+  border-top: 1px solid var(--prism-rule);
+}
+
+.prism-tasks {
+  border-left-color: var(--prism-teal);
+}
+
+.prism-news {
+  border-left-color: var(--prism-coral);
+}
+
+.prism-recipe {
+  border-left-color: var(--prism-warm);
+}
+
+.prism-daybook-section .today-module-heading {
+  align-self: start;
+  margin-top: 0.8rem;
+  color: currentColor;
+  font-family: "WallTouch Barlow Condensed";
+  font-size: clamp(1rem, 1.35vw, 1.3rem);
+  font-weight: 400;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+.prism-calendar .today-module-heading { color: var(--prism-violet); }
+.prism-tasks .today-module-heading { color: var(--prism-teal); }
+.prism-news .today-module-heading { color: var(--prism-coral); }
+.prism-recipe .today-module-heading { color: var(--prism-warm); }
+
+.prism-daybook-section .today-dense-rows,
+.prism-daybook-section .today-recipe-action {
+  grid-column: 2;
+  gap: 0;
+}
+
+.prism-daybook-section .today-dense-action,
+.prism-daybook-section .today-task-row,
+.prism-daybook-section .today-recipe-action {
+  min-height: var(--prism-target);
+  border-bottom: 1px solid var(--prism-rule);
+}
+
+.prism-daybook-section .today-dense-action:last-child,
+.prism-daybook-section .today-task-row:last-child {
+  border-bottom: 0;
+}
+
+.prism-daybook-section > .today-compact-state {
+  grid-column: 2;
+  min-height: 1.4rem;
+  color: var(--prism-muted);
+}
+
+.prism-daybook-section .today-task-toggle,
+.prism-daybook-section .today-module-open,
+.prism-daybook-section .today-compact-action {
+  color: var(--prism-violet);
+}
+
+.prism-daybook-section .today-entry-copy strong {
+  font-size: clamp(16px, 1.4vw, 21px);
+  font-weight: 580;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
+}
+.prism-daybook .today-entry-copy small { font-size: clamp(14px, 1.2vw, 18px); white-space: normal; line-height: 1.35; opacity: 1; }
+.prism-daybook-section.prism-calendar {
+  grid-template-columns: clamp(10rem, 25vw, 17rem) minmax(0, 1fr);
+  column-gap: clamp(0.8rem, 1.8vw, 1.75rem);
+}
+
+.prism-mini-month {
+  display: grid;
+  align-content: start;
+  gap: 0.65rem;
+  width: 100%;
+  padding: 0.65rem 0.45rem;
+  border: 1px solid var(--prism-rule);
+  border-radius: 0.6rem;
+  color: var(--prism-ink);
+  background: var(--prism-paper);
+  text-align: center;
+}
+
+.prism-month-label {
+  color: var(--prism-violet);
+  font-size: clamp(0.85rem, 1.25vw, 1.1rem);
+  font-weight: 650;
+}
+
+.prism-month-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.15rem 0;
+  font-size: clamp(0.75rem, 1.2vw, 1rem);
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.prism-month-weekday,
+.prism-month-day {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 1;
+}
+
+.prism-month-weekday { color: var(--prism-muted); }
+.prism-month-day[data-outside-month] { color: var(--prism-muted); opacity: 0.6; }
+.prism-month-day[aria-current="date"] {
+  border-radius: 50%;
+  color: #fff;
+  background: var(--prism-violet);
+  font-weight: 750;
+}
+
+.prism-calendar-agenda { min-width: 0; }
+.prism-calendar-agenda .today-module-heading { margin: 0 0 0.35rem; }
+.prism-calendar-agenda .today-dense-rows { grid-column: auto; }
+.prism-calendar-agenda .today-compact-state { color: var(--prism-muted); font-size: 0.82em; }
+
+.prism-tasks .today-dense-rows { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 12px; }
+.prism-tasks .today-task-row { column-gap: 8px; }
+
+/* A recipe is a glanceable daybook entry; the full image belongs in Recipes. */
+.prism-daybook-section.prism-recipe {
+  grid-template-columns: minmax(6.75rem, 0.34fr) minmax(0, 1.4fr) clamp(5rem, 12vw, 10rem);
+  column-gap: 0.75rem;
+}
+
+.prism-recipe .today-module-heading,
+.prism-recipe .today-recipe-action,
+.prism-recipe .today-recipe-image { grid-row: 1; }
+
+.prism-recipe .today-recipe-action { grid-column: 2 / -1; }
+.prism-recipe:has(.today-recipe-image) .today-recipe-action { grid-column: 2; }
+
+.prism-recipe .today-recipe-image {
+  grid-column: 3;
+  height: clamp(4.5rem, 7vw, 7rem);
+  aspect-ratio: auto;
+  object-fit: cover;
+}
+
+.prism-recipe .today-recipe-image-state {
+  grid-column: 2 / -1;
+  grid-row: 2;
+  margin: 0 0 0.35rem;
+}
+
+.prism-daybook-section > .today-compact-state,
+.prism-recipe .today-recipe-image-state { font-size: 0.82em; }
+
+.prism-investments {
+  grid-template-columns: minmax(10rem, 0.45fr) minmax(18rem, 1.55fr) auto;
+  min-height: calc(var(--prism-target) * 1.6);
+  padding: clamp(0.85rem, 1.5vw, 1.4rem);
+  color: var(--prism-violet);
+  background: rgb(255 254 252 / 52%);
+}
+
+.prism-investments .today-portfolio-copy {
+  color: var(--prism-muted);
+  font-size: 0.8rem;
+}
+
+.prism-investments .today-portfolio-copy strong {
+  color: var(--prism-ink);
+  font-family: "WallTouch Barlow Condensed";
+  font-size: clamp(2rem, 3.7vw, 3.75rem);
+  font-weight: 400;
+}
+
+.prism-investments .today-portfolio-copy small {
+  color: var(--prism-teal);
+  font-weight: 680;
+}
+
+.prism-investments .today-portfolio-chart {
+  height: clamp(5.5rem, 7.5vh, 10rem);
+  min-height: 0;
+}
+
+.prism-investments .today-portfolio-chart polyline {
+  stroke-width: 1.5;
+}
+
+.prism-investments .today-module-open {
+  min-width: var(--prism-target);
+  min-height: var(--prism-target);
+  color: var(--prism-muted);
+}
+
+.prism-photo-filmstrip {
+  min-height: calc(var(--prism-target) * 1.25);
+  padding: 0.55rem;
+  overflow: hidden;
+}
+
+.prism-filmstrip-action {
+  display: grid;
+  grid-template-columns: minmax(8rem, 0.34fr) minmax(0, 1.66fr);
+  gap: var(--prism-gap);
+  align-items: stretch;
+  width: 100%;
+  min-height: var(--prism-target);
+  padding: 0;
+  border: 0;
+  border-radius: 0.7rem;
+  color: inherit;
+  background: transparent;
+  text-align: start;
+}
+
+.prism-filmstrip-caption {
+  display: flex;
+  align-items: center;
+  padding-inline: clamp(0.7rem, 1.1vw, 1.1rem);
+  color: var(--prism-ink);
+  font-weight: 680;
+}
+
+.prism-filmstrip-frames {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(var(--prism-target), 1fr));
+  gap: 0.45rem;
+  min-width: 0;
+  height: clamp(4.5rem, 7.5vh, 8rem);
+}
+
+.prism-filmstrip-frame {
+  display: block;
+  min-width: 0;
+  min-height: var(--prism-target);
+  overflow: hidden;
+  border: 3px solid rgb(255 254 252 / 88%);
+  border-radius: 0.45rem;
+  box-shadow: 0 4px 10px rgb(58 34 95 / 13%);
+}
+
+.prism-filmstrip-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.prism-filmstrip-frame:nth-child(1) img { object-position: 12% 52%; }
+.prism-filmstrip-frame:nth-child(2) img { object-position: 38% 52%; }
+.prism-filmstrip-frame:nth-child(3) img { object-position: 64% 52%; }
+.prism-filmstrip-frame:nth-child(4) img { object-position: 88% 52%; }
+
+.prism-house-cells {
+  position: static;
+  z-index: 2;
+  min-height: var(--prism-target);
+  padding: 0.35rem 0.6rem;
+  background: rgb(255 254 252 / 54%);
+}
+
+.prism-house-cells .today-house-action {
+  justify-content: center;
+  min-height: var(--prism-target);
+  padding-inline: 0.75rem;
+}
+
+.prism-house-cells .today-house-action + .today-house-action {
+  border-left: 1px solid var(--prism-rule);
+}
+
+.prism-house-cells .today-house-action svg {
+  color: var(--prism-violet);
+}
+
+@media (max-width: 820px) {
+  .prism-daybook {
+    padding-inline: 0.85rem;
+  }
+
+  .prism-hero {
+    grid-template-columns: minmax(0, 1.08fr) minmax(11rem, 0.92fr);
+  }
+
+  .prism-horizon-cell {
+    padding-inline: 0.65rem;
+  }
+
+  .prism-daybook-section {
+    grid-template-columns: 6rem minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 620px) {
+  .prism-daybook-section.prism-calendar { grid-template-columns: minmax(0, 1fr); }
+  .prism-mini-month { width: min(100%, 17rem); justify-self: center; }
+  .prism-tasks .today-dense-rows { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .prism-daybook,
+  .prism-daybook * {
+    scroll-behavior: auto;
+  }
+}
+
+@media (forced-colors: active) {
+  .prism-month-day[aria-current="date"] { outline: 2px solid Highlight; }
+  .prism-horizon,
+  .prism-daybook-body,
+  .prism-investments,
+  .prism-photo-filmstrip,
+  .prism-house-cells {
+    border: 2px solid CanvasText;
+    background: Canvas;
+    color: CanvasText;
+    backdrop-filter: none;
+  }
+}

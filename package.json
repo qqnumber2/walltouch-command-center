@@ -1,0 +1,154 @@
+{
+  "name": "walltouch-command-center",
+  "version": "0.4.185",
+  "packageManager": "pnpm@11.19.0",
+  "description": "Touch-first Windows command center for a wall-mounted computer.",
+  "author": "WallTouch Project",
+  "private": true,
+  "type": "module",
+  "main": "dist-release/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "dev:web": "vite --config vite.web.config.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "qa:quick": "node scripts/check-electron-ui.mjs",
+    "build:display-watch": "node scripts/build-display-watch-package.mjs",
+    "validate:display-watch": "node scripts/validate-display-watch-package.mjs",
+    "generate:audio": "node scripts/generate-audio-assets.mjs",
+    "validate:audio": "node scripts/validate-audio-assets.mjs",
+    "validate:themes": "node scripts/validate-theme-assets.mjs",
+    "import:traffic-lab": "node scripts/import-traffic-lab.mjs",
+    "resources:manifest": "node scripts/write-resource-manifest.mjs",
+    "build": "npm run build:legacy",
+    "build:legacy": "npm run typecheck && node scripts/build-package.mjs legacy",
+    "build:qualification": "npm run typecheck && node scripts/build-package.mjs qualification",
+    "build:release": "npm run typecheck && node scripts/build-package.mjs release",
+    "build:unsigned-dev": "npm run typecheck && node scripts/build-package.mjs release --proof-review-policy defer",
+    "start:qualification": "electron dist-qualification/main/index.js",
+    "start:release": "electron dist-release/main/index.js",
+    "check": "npm run lint && npm run test && npm run validate:display-watch && npm run validate:audio && npm run validate:themes -- --proof-review-policy defer && npm run build:unsigned-dev && npm run smoke:release",
+    "smoke:release": "node scripts/smoke-release-startup.mjs",
+    "qa:ui:gallery": "node scripts/capture-ui.mjs --theme open-house --reference docs/theme-art/references/approved-gallery-home-dashboard.jpg --output docs/theme-art/reviews/open-house/comparison.png",
+    "qa:ui:prism": "node scripts/capture-ui.mjs --theme colorful --reference docs/theme-art/references/approved-prism-editorial-daybook.jpg --output docs/theme-art/reviews/colorful/comparison.png",
+    "qa:ui:starfall": "node scripts/capture-ui.mjs --theme deep-space --reference docs/theme-art/references/approved-starfall-command-center.jpg --output docs/theme-art/reviews/deep-space/comparison.png",
+    "qa:ui:forge": "node scripts/capture-ui.mjs --theme techno --reference docs/theme-art/references/cinematic-techno.png --output docs/theme-art/reviews/techno/comparison.png",
+    "qa:ui": "npm run qa:ui:gallery && npm run qa:ui:prism && npm run qa:ui:starfall",
+    "qa:ui:foundation-today": "node scripts/capture-proof-matrix.mjs --themes open-house,colorful,deep-space",
+    "qa:ui:proof": "node scripts/capture-proof-matrix.mjs",
+    "test:qualification": "vitest run src/shared/performanceReport.test.ts src/main/performanceTelemetry.test.ts src/shared/inputWorkloadContracts.test.ts src/shared/touchTrialContracts.test.ts src/main/inputWorkloadBridge.test.ts src/main/qualificationBridge.test.ts src/main/qualificationControlBridge.test.ts src/main/qualificationRuntime.test.ts src/main/qualificationRuntimeFacade.test.ts src/main/qualificationRuntimeHost.test.ts src/main/touchTrialEvidenceStore.test.ts src/preload/qualification.test.ts src/renderer/audio/qualificationAudioMetrics.test.ts src/renderer/shell/diagnostics scripts/perf scripts/inspect-release-bundle.test.mjs",
+    "qa:touch:start": "electron dist-qualification/main/index.js --walltouch-qualification-route=qualification-touch",
+    "qa:touch:export": "node scripts/perf/export-touch-trials.mjs --pipe \\\\.\\pipe\\walltouch-qualification",
+    "qa:touch:validate": "node scripts/perf/validate-touch-trials.mjs docs/hardware/proof-touch-qualification.json",
+    "perf:prerequisites": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/perf/check-prerequisites.ps1",
+    "perf:benchmark": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/perf/run-n100-benchmark.ps1",
+    "perf:soak": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/perf/run-soak.ps1",
+    "package:win": "npm run resources:manifest && npm run check && electron-builder --win nsis --x64 && node scripts/verify-package.mjs && node scripts/write-sha256.mjs",
+    "preview": "electron-vite preview"
+  },
+  "dependencies": {
+    "@excalidraw/excalidraw": "0.18.1",
+    "@modelcontextprotocol/sdk": "1.30.0",
+    "fast-xml-parser": "^5.11.1",
+    "lucide-react": "^1.34.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "write-file-atomic": "^8.0.0",
+    "ws": "^8.22.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/node": "^24.12.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@types/write-file-atomic": "^4.0.3",
+    "@types/ws": "^8.18.2",
+    "@vitejs/plugin-react": "^5.2.0",
+    "axe-core": "^4.13.0",
+    "electron": "^44.0.0",
+    "electron-builder": "^26.15.3",
+    "electron-vite": "^5.0.0",
+    "esbuild": "^0.25.12",
+    "eslint": "^10.0.3",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "jsdom": "^29.0.1",
+    "playwright-core": "^1.62.1",
+    "sharp": "^0.34.5",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.68.0",
+    "vite": "^7.3.6",
+    "vitest": "^4.1.0"
+  },
+  "build": {
+    "appId": "com.walltouch.commandcenter",
+    "productName": "WallTouch Command Center",
+    "artifactName": "WallTouch-Setup-${version}-UNSIGNED-DEV.${ext}",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist-release/**/*",
+      "package.json",
+      "!**/node_modules/**"
+    ],
+    "extraFiles": [
+      { "from": "scripts/Start-JARVIS.cmd", "to": "Start-JARVIS.cmd" },
+      { "from": "scripts/Test-Hey-Jarvis.cmd", "to": "Test-Hey-Jarvis.cmd" }
+    ],
+    "extraResources": [
+      { "from": "scripts/install-jarvis-runtime.ps1", "to": "scripts/install-jarvis-runtime.ps1" },
+      {
+        "from": "resources",
+        "to": "resources",
+        "filter": [
+          "**/*",
+          "!**/__pycache__/**",
+          "!voice/test_assistant.py",
+          "!display-watch/**/*"
+        ]
+      },
+      {
+        "from": "resources/display-watch",
+        "to": "display-watch",
+        "filter": [
+          "**/*"
+        ]
+      },
+      {
+        "from": "node_modules/playwright-core",
+        "to": "browser-automation/playwright-core",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ],
+    "asar": true,
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "runAfterFinish": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "WallTouch Command Center",
+      "deleteAppDataOnUninstall": false
+    },
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "build/icon.png"
+    }
+  },
+  "allowScripts": {
+    "electron-winstaller@5.4.0": true,
+    "esbuild@0.25.12": true,
+    "esbuild@0.28.2": true,
+    "sharp@0.34.5": true
+  }
+}

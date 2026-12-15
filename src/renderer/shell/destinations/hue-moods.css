@@ -1,0 +1,31 @@
+.hue-mood-panel { display: grid; min-width: 0; gap: 20px; padding: clamp(20px, 2.4vw, 34px); color: var(--home-text); background: var(--home-reading-surface, color-mix(in srgb, var(--home-surface) 62%, transparent)); border: 1px solid color-mix(in srgb, var(--home-line) 65%, transparent); border-radius: 24px; }
+.hue-mood-heading { display: flex; align-items: start; gap: 15px; }
+.hue-mood-heading > svg { width: 32px; height: 32px; margin-top: 8px; color: var(--home-accent); }
+.hue-mood-heading h2 { margin: 5px 0 8px; font-size: clamp(27px, 3vw, 42px); }
+.hue-mood-panel p { margin: 0; line-height: 1.5; }
+.hue-mood-presets { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px; }
+.hue-mood-panel button { min-width: 72px; min-height: 72px; color: inherit; font: inherit; cursor: pointer; border: 1px solid var(--home-line); border-radius: 16px; background: color-mix(in srgb, var(--home-surface) 40%, transparent); }
+.hue-mood-panel button:disabled { cursor: default; opacity: .5; }
+.hue-mood-panel button[aria-pressed="true"] { outline: 2px solid var(--home-accent); outline-offset: 2px; background: color-mix(in srgb, var(--home-accent) 16%, transparent); }
+.hue-mood-presets > button { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 10px; min-width: 0; padding: 12px; text-align: left; }
+.hue-mood-presets strong { overflow-wrap: anywhere; }
+.hue-mood-presets small { opacity: .8; }
+.hue-mood-glow { grid-column: 1 / -1; height: 35px; width: 100%; background: var(--mood-colors); border-radius: 12px; box-shadow: 0 4px 18px color-mix(in srgb, var(--home-accent) 10%, transparent); }
+.hue-mood-controls { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: end; gap: 16px; }
+.hue-mood-panel label { display: grid; min-width: 0; gap: 8px; font-size: clamp(17px, 1.65vw, 24px); }
+.hue-mood-panel input, .hue-mood-panel select { min-width: 0; width: 100%; min-height: 72px; padding: 12px; color: var(--home-text); font: inherit; background: color-mix(in srgb, var(--home-surface) 72%, transparent); border: 1px solid var(--home-line); border-radius: 12px; }
+.hue-mood-panel input[type="range"] { padding: 0; accent-color: var(--home-accent); background: transparent; border: 0; }
+.hue-mood-panel select option { color: var(--home-text); background: var(--home-surface); }
+.hue-mood-panel output { font-variant-numeric: tabular-nums; }
+.hue-mood-panel .primary-button { background: color-mix(in srgb, var(--home-accent) 22%, var(--home-surface)); font-weight: 700; }
+.hue-mood-customize, .hue-mood-save-actions button { display: flex; align-items: center; justify-content: center; gap: 12px; padding: 12px 18px; }
+.hue-mood-editor { display: grid; gap: 20px; padding-top: 22px; border-top: 1px solid var(--home-line); }
+.hue-mood-palette { display: grid; gap: 12px; }
+.hue-mood-palette > div, .hue-mood-save-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.hue-mood-palette button { display: flex; align-items: center; justify-content: center; gap: 10px; padding: 12px; text-transform: capitalize; }
+.hue-mood-palette button > span { width: 26px; height: 26px; border-radius: 50%; border: 1px solid #fff9; }
+.hue-mood-preview { height: 42px; border-radius: 14px; }
+.hue-mood-result { padding: 14px; border-left: 3px solid var(--home-accent); background: color-mix(in srgb, var(--home-accent) 10%, transparent); border-radius: 10px; }
+.home-recovery-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.home-refresh { min-height: 72px; padding: 12px 20px; color: var(--home-text); background: var(--home-reading-surface, transparent); border: 1px solid var(--home-line); border-radius: 999px; font: inherit; }
+@media (max-width: 750px) { .hue-mood-presets { grid-template-columns: repeat(3, minmax(0, 1fr)); } .hue-mood-controls { grid-template-columns: minmax(0, 1fr); } }

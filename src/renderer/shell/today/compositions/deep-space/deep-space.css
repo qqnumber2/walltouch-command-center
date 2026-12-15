@@ -1,0 +1,415 @@
+.starfall-command {
+  --starfall-ice: #79dfff;
+  --starfall-violet: #b78aff;
+  --starfall-text: #edf8ff;
+  --starfall-muted: rgb(210 232 247 / 68%);
+  --starfall-line: rgb(121 223 255 / 22%);
+  --starfall-surface: rgb(5 16 29 / 32%);
+  --starfall-surface-strong: rgb(6 19 34 / 46%);
+  --starfall-dock-safe: clamp(8.75rem, 9.5vh, 11rem);
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  display: grid;
+  align-content: start;
+  grid-template-rows: auto;
+  grid-auto-rows: auto;
+  gap: 12px;
+  width: 100%;
+  min-height: 100%;
+  padding: clamp(1.2rem, 2.2vw, 2.5rem);
+  padding-bottom: var(--starfall-dock-safe);
+  overflow: hidden;
+  color: var(--starfall-text);
+  font-size: clamp(1rem, 1.5vw, 1.35rem);
+  background: #020711 var(--starfall-environment) center / cover no-repeat;
+}
+
+.starfall-command::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(180deg, rgb(1 7 15 / 18%) 0 22%, rgb(1 7 15 / 38%) 40%, rgb(1 7 15 / 28%) 100%);
+  content: "";
+  pointer-events: none;
+}
+
+.starfall-orbit-layer {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: var(--starfall-orbit) center / cover no-repeat;
+  opacity: 0.26;
+  pointer-events: none;
+  will-change: auto;
+}
+
+.starfall-command > .starfall-light-effects { z-index: -1; }
+
+.starfall-hero {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(15rem, 0.64fr);
+  align-items: start;
+  min-width: 0;
+  min-height: clamp(11rem, 16vh, 22rem);
+  padding: clamp(0.35rem, 0.8vw, 0.8rem) clamp(0.55rem, 1.2vw, 1.25rem);
+  text-shadow: 0 2px 18px rgb(0 8 20 / 72%);
+}
+
+.starfall-hero .today-hero-clock time {
+  color: #f5fbff;
+  font-size: clamp(4.5rem, 10vw, 9rem);
+  font-weight: 320;
+  letter-spacing: -0.055em;
+  line-height: 0.94;
+}
+
+.starfall-hero .today-hero-period,
+.starfall-hero .today-hero-date,
+.starfall-hero .today-weather-label,
+.starfall-hero .today-weather-range,
+.starfall-hero .today-weather-location {
+  color: var(--starfall-muted);
+}
+
+.starfall-hero .today-weather-scene {
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: end;
+  column-gap: 0.85rem;
+  text-align: right;
+}
+
+.starfall-hero .today-weather-condition {
+  grid-row: 1 / 4;
+  align-self: center;
+}
+
+.starfall-hero .today-weather-condition svg {
+  width: clamp(3.25rem, 6vw, 5.8rem);
+  height: clamp(3.25rem, 6vw, 5.8rem);
+  color: #c9ecff;
+  filter: drop-shadow(0 0 12px rgb(105 217 255 / 35%));
+}
+
+.starfall-hero .today-weather-temperature {
+  font-size: clamp(3rem, 6vw, 5.8rem);
+  font-weight: 340;
+  line-height: 0.96;
+}
+
+.starfall-status-rail,
+.starfall-agenda-band,
+.starfall-portfolio,
+.starfall-briefing-band {
+  border: 1px solid var(--starfall-line);
+  background: var(--starfall-surface);
+  box-shadow: inset 0 1px 0 rgb(207 241 255 / 7%);
+  backdrop-filter: blur(14px) saturate(108%);
+}
+
+.starfall-status-rail {
+  position: relative;
+  z-index: 1;
+  min-height: 72px;
+  gap: 12px;
+  padding: 0.35rem 0.7rem;
+  border-inline: 0;
+  border-radius: 0;
+}
+
+.starfall-status-rail .today-house-action {
+  min-height: 72px;
+  color: var(--starfall-text);
+}
+
+.starfall-status-rail .today-house-action svg {
+  color: var(--starfall-ice);
+}
+
+.starfall-agenda-band {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  align-items: start;
+  min-height: 0;
+  overflow: hidden;
+  border-inline: 0;
+  background: linear-gradient(90deg, rgb(5 16 29 / 38%), rgb(5 16 29 / 22%));
+}
+
+.starfall-luminous-timeline,
+.starfall-up-next {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+  min-width: 0;
+  min-height: 0;
+  padding: clamp(1rem, 1.65vw, 1.65rem);
+  overflow: hidden;
+}
+
+.starfall-luminous-timeline {
+  border-right: 1px solid var(--starfall-line);
+}
+
+.starfall-command .today-module-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 0.55rem;
+  color: #e7f7ff;
+  font-size: clamp(0.95rem, 1.35vw, 1.25rem);
+  font-weight: 560;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.starfall-command .today-module-heading > span {
+  display: grid;
+  width: 3.1rem;
+  height: 3.1rem;
+  place-items: center;
+  border: 1px solid rgb(121 223 255 / 58%);
+  border-radius: 50%;
+  box-shadow: 0 0 16px rgb(105 217 255 / 20%), inset 0 0 12px rgb(105 217 255 / 10%);
+  color: var(--starfall-ice);
+}
+
+.starfall-command .today-module-heading svg {
+  width: 1.45rem;
+  height: 1.45rem;
+}
+
+.starfall-command .today-dense-rows {
+  gap: 12px;
+}
+
+.starfall-command .today-dense-action,
+.starfall-command .today-task-row,
+.starfall-command .today-task-toggle,
+.starfall-command .today-recipe-action,
+.starfall-command .today-photo-action,
+.starfall-command .today-module-open {
+  min-height: 72px;
+  font: inherit;
+}
+
+.starfall-command .today-dense-action,
+.starfall-command .today-task-row {
+  border-bottom: 1px solid rgb(121 223 255 / 13%);
+}
+
+.starfall-command .today-task-row {
+  column-gap: 12px;
+}
+
+.starfall-luminous-timeline .today-dense-action {
+  position: relative;
+  padding-left: 2.5rem;
+}
+
+.starfall-luminous-timeline .today-dense-action::before {
+  position: absolute;
+  left: 0.6rem;
+  width: 0.62rem;
+  height: 0.62rem;
+  border: 1px solid #b9eeff;
+  border-radius: 50%;
+  background: var(--starfall-ice);
+  box-shadow: 0 0 12px rgb(105 217 255 / 72%);
+  content: "";
+}
+
+.starfall-command .today-entry-copy strong {
+  font-weight: 510;
+}
+
+.starfall-up-next .today-entry-copy strong {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.starfall-command .today-entry-copy small,
+.starfall-command .today-compact-state {
+  color: var(--starfall-muted);
+}
+
+.starfall-command .today-task-toggle,
+.starfall-command .today-module-open,
+.starfall-command .today-compact-action {
+  color: var(--starfall-ice);
+}
+
+.starfall-portfolio {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(11rem, 0.62fr) minmax(14rem, 1.42fr) auto;
+  align-items: center;
+  min-height: 9rem;
+  padding: clamp(0.8rem, 1.5vw, 1.4rem) clamp(1rem, 2vw, 2rem);
+  border-inline: 0;
+  background: var(--starfall-surface-strong);
+}
+
+.starfall-portfolio .today-portfolio-copy > span {
+  color: var(--starfall-muted);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.starfall-portfolio .today-portfolio-copy strong {
+  color: #f0fbff;
+  font-size: clamp(1.5rem, 2.5vw, 2.5rem);
+  font-weight: 510;
+}
+
+.starfall-portfolio .today-portfolio-chart {
+  max-height: 5rem;
+  color: var(--starfall-ice);
+  filter: drop-shadow(0 0 6px rgb(105 217 255 / 32%));
+}
+
+.starfall-briefing-band {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-auto-rows: auto;
+  align-content: start;
+  gap: 0;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  border-inline: 0;
+  border-top-width: 1px;
+  border-bottom-width: 1px;
+}
+
+.starfall-command-row {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+  min-height: 0;
+  padding: clamp(0.85rem, 1.4vw, 1.35rem);
+  overflow: hidden;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.starfall-command-row + .starfall-command-row {
+  border-top: 1px solid var(--starfall-line);
+}
+
+.starfall-recipe {
+  grid-template-columns: minmax(9rem, .5fr) minmax(0, 1fr) clamp(5rem, 12vw, 10rem);
+  align-items: center;
+}
+
+.starfall-recipe .today-module-heading { grid-column: 1; grid-row: 1; margin-bottom: 0; }
+.starfall-recipe .today-recipe-action { grid-column: 2 / -1; grid-row: 1; }
+.starfall-recipe:has(.today-recipe-image) .today-recipe-action { grid-column: 2; }
+.starfall-recipe .today-recipe-image {
+  grid-column: 3;
+  grid-row: 1;
+  height: clamp(4.5rem, 7vw, 7rem);
+  aspect-ratio: auto;
+}
+.starfall-recipe .today-recipe-image-state { grid-column: 2 / -1; grid-row: 2; margin: 0; font-size: .82em; }
+
+.starfall-photo {
+  padding: 0;
+}
+
+.starfall-photo .today-photo-action {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(11rem, 32%);
+  height: clamp(7.5rem, 10vw, 10rem);
+  padding: 0;
+  overflow: hidden;
+}
+
+.starfall-photo .today-photo-action img {
+  grid-row: 1;
+  grid-column: 2;
+  width: 100%;
+  height: 100%;
+  min-height: 7.5rem;
+  object-fit: contain;
+  opacity: 0.72;
+}
+
+.starfall-photo .today-photo-action span {
+  position: static;
+  grid-row: 1;
+  grid-column: 1;
+  align-self: center;
+  padding: 1rem clamp(1rem, 2vw, 2rem);
+  background: transparent;
+}
+
+.starfall-command [data-state-tone="danger"],
+.starfall-command [data-state-tone="warning"] {
+  min-height: 2.5rem;
+  color: #f1c875;
+}
+
+
+@media (max-width: 820px) {
+  .starfall-command {
+    padding-inline: 1rem;
+  }
+
+  .starfall-hero {
+    grid-template-columns: minmax(0, 1fr) minmax(13rem, 0.72fr);
+  }
+
+  .starfall-agenda-band {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .starfall-orbit-layer {
+    animation: none !important;
+    transform: none;
+  }
+
+  .starfall-command[data-ambient-motion="drift"] .starfall-orbit-layer {
+    animation: none !important;
+    transform: none;
+    will-change: auto;
+  }
+}
+
+@media (forced-colors: active) {
+  .starfall-orbit-layer {
+    animation: none !important;
+    transform: none;
+    will-change: auto;
+  }
+
+  .starfall-command[data-ambient-motion="drift"] .starfall-orbit-layer {
+    animation: none !important;
+    transform: none;
+    will-change: auto;
+  }
+
+  .starfall-status-rail,
+  .starfall-agenda-band,
+  .starfall-portfolio,
+  .starfall-briefing-band {
+    border: 2px solid CanvasText;
+    background: Canvas;
+    color: CanvasText;
+    backdrop-filter: none;
+  }
+}

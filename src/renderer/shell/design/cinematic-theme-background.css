@@ -1,0 +1,44 @@
+.cinematic-theme-background {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+
+.cinematic-theme-background > :is(.cinematic-theme-poster, .cinematic-theme-video) {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.cinematic-theme-video { opacity: 0; }
+.cinematic-theme-background:is([data-cinematic-state="playing"], [data-cinematic-state="fixed"]) > .cinematic-theme-video { opacity: 1; }
+
+/* The video owns only the complete environment plate. Keep separate authored
+   light, orbit, foreground, and instrument details layered above it. */
+.theme-stage[data-cinematic-backdrop-active="true"] > [data-theme-layer="midground"] .scenery-gallery-room,
+.theme-preview[data-cinematic-backdrop-active="true"] > .theme-ambient-scenery .scenery-gallery-room {
+  display: none;
+}
+
+.theme-stage[data-cinematic-backdrop-active="true"] :is(.forge-atmosphere, .lattice-atmosphere) {
+  background-image: none;
+}
+
+.theme-stage[data-cinematic-backdrop-active="true"] :is(.gallery-dashboard, .prism-daybook, .starfall-command) {
+  background-color: transparent;
+  background-image: none;
+}
+
+.theme-stage[data-cinematic-backdrop-active="true"] :is(.starfall-orbit-layer, .abyssal-current, .skykeep-cloud-layer, .skykeep-fall) {
+  display: none;
+}
+
+@media (forced-colors: active) {
+  .cinematic-theme-background { display: none; }
+}

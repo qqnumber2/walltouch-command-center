@@ -1,0 +1,343 @@
+/* The approved scene is a material/architecture plate. All ink and controls
+   below are live DOM; its 948 x 1659 design coordinates scale as one canvas. */
+.home-widgets-host .today-composition.concept-theme {
+  position: relative; isolation: isolate; container-type: inline-size;
+  width: 100%; max-width: none; aspect-ratio: 948 / 1659;
+  min-height: 0; margin: 0 auto; padding: 0 !important; overflow: hidden;
+  color: #302016; font-family: Georgia, serif; font-size: 2.1cqw;
+  border: 0; border-radius: 0; background: #e9d8bd;
+}
+.concept-theme .concept-scene { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; object-fit: fill; pointer-events: none; user-select: none; }
+.concept-cinematic-scene .cinematic-theme-background > :is(img,video) { object-fit: fill; }
+.widget-home:has(> .concept-custom-cinematic-scene) { position: relative; isolation: isolate; }
+.concept-custom-cinematic-scene { position: absolute; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
+.concept-theme button { min-height: 44px; min-width: 44px; padding: 0; color: inherit; border: 0; background: none; box-shadow: none; font: inherit; touch-action: manipulation; }
+.concept-theme button:focus-visible, .concept-theme select:focus-visible, .concept-theme input:focus-visible { outline: 3px solid var(--concept-accent); outline-offset: 3px; }
+.concept-theme button:disabled { opacity: .48; cursor: default; }
+/* Pressable has a 72px inline default. These authored controls keep a 48px
+   touch target without enlarging every material-led shelf and date strip. */
+.portrait-shell .home-widgets-host .today-composition.concept-theme button.wt-pressable { min-width: 48px !important; min-height: 48px !important; }
+.concept-theme h2, .concept-theme p, .concept-theme strong { margin: 0; }
+.concept-theme :is(select,input) { color: inherit; accent-color: var(--concept-accent); }
+.concept-theme svg { flex-shrink: 0; width: 2.8cqw; height: 2.8cqw; stroke-width: 1.5; }
+.concept-brand { position: absolute; z-index: 1; left: 12.5%; top: 1.8%; display: grid; gap: .5cqw; }
+.concept-brand strong { display: flex; align-items: center; gap: 2cqw; font-size: 2.7cqw; font-weight: 400; letter-spacing: .43em; }
+.concept-brand small { font-size: 1.6cqw; opacity: .7; letter-spacing: 0; }
+.concept-brand strong span { font-size: 3cqw; color: #a7764e; letter-spacing: 0; }
+.concept-clock-slot, .concept-weather, .concept-calendar, .concept-task-slot, .concept-board-slot, .concept-media, .concept-lighting, .concept-portfolio { position: absolute; min-width: 0; }
+.concept-motto { position: absolute; left: 12.5%; top: 10.4%; font-size: 2cqw; line-height: 1.35; }
+.concept-motto::before { content: ""; display: block; width: 3cqw; height: 1px; margin-bottom: 1.5cqw; background: currentColor; opacity: .5; }
+.concept-solstice { --concept-accent: #b45530; }
+.concept-solstice .concept-clock-slot { left: 32%; top: 13.3%; width: 38%; height: 9.8%; }
+.concept-solstice .concept-clock-time { font-size: min(37cqw, 80cqh); font-weight: 500; }
+.concept-solstice .concept-clock-date { font-size: min(6.8cqw, 14cqh); }
+.concept-solar-glyph { position: absolute; top: 9.6%; left: 47.5%; color: #ed9b38; }
+.concept-solar-glyph svg { width: 5.4cqw; height: 5.4cqw; stroke-width: 1.5; }
+
+/* Weather is integrated into the shelf/window, never another card on top. */
+.concept-theme .concept-weather { display: flex; align-items: stretch; gap: 0; border: 0; border-radius: 0; background: none; padding: 0; box-shadow: none; }
+.concept-weather-current { position: relative; display: grid; align-content: center; text-align: center; flex: 0 0 40%; line-height: 1.1; }
+.concept-weather-current > .today-weather-artwork, .concept-weather-current > .concept-weather-image { position: absolute; width: 13cqw; height: 13cqw; object-fit: contain; right: 2%; top: 5%; }
+.concept-temperature { font-size: 6.8cqw; font-weight: 400; letter-spacing: -.06em; white-space: nowrap; }
+.concept-conditions { margin-top: .25cqw; font-size: 2.1cqw; }
+.concept-location { margin-top: .7cqw; font-size: 1.6cqw; opacity: .68; }
+.concept-weather-current > :is(.concept-temperature,.concept-conditions,.concept-location) { margin-right: 44%; }
+.concept-forecast { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); min-width: 0; align-content: center; }
+.concept-forecast > button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .7cqw; border-left: 1px solid #75614b33; font-size: 1.7cqw; line-height: 1.2; }
+.concept-forecast > button > span { text-transform: uppercase; opacity: .75; }
+.concept-forecast :is(.today-weather-artwork,.concept-weather-image) { width: 5.6cqw; height: 5.6cqw; object-fit: contain; color: #f5ae3d; }
+.concept-forecast strong { font-size: 2.1cqw; font-weight: 400; white-space: nowrap; }
+.concept-forecast small { font-family: "WallTouch Manrope", sans-serif; font-size: 1.2cqw; opacity: .65; }
+.concept-forecast .concept-forecast-empty { grid-column: 1/-1; padding: 1cqw; border: 0; flex-direction: row; white-space: normal; }
+.concept-solstice .concept-weather { left: 16%; top: 25.2%; width: 71%; height: 7%; }
+
+/* Open daybook, orbit labels, and the Studio next-up strip share real events. */
+.home-widgets-host .concept-theme .concept-calendar { display: flex; flex-direction: column; gap: 0; padding: 0; background: none; box-shadow: none; border: 0; }
+.concept-solstice .concept-calendar { left: 16%; top: 36.6%; width: 72%; height: 26%; }
+.concept-calendar header { display: flex; align-items: center; justify-content: space-between; gap: 1cqw; }
+.concept-calendar header h2 { font-size: 4.1cqw; font-weight: 400; letter-spacing: -.025em; }
+.concept-calendar .concept-add-today { display: flex; align-items: center; justify-content: center; gap: 1cqw; min-height: 5.7cqw; padding: 0 2.5cqw; border-radius: 3cqw; color: #fff4e8; background: #b45530; font-family: "WallTouch Manrope", sans-serif; font-size: 2cqw; white-space: nowrap; }
+.concept-add-today svg { width: 2.5cqw; }
+.concept-calendar-week { display: grid; grid-template-columns: repeat(7, 1fr); border-bottom: 1px solid #78664e44; margin: 1.8cqw 0 1cqw; padding-bottom: 1.2cqw; }
+.concept-calendar-week > button { position: relative; min-width: 0; min-height: 4.5cqw; font-family: "WallTouch Manrope", sans-serif; font-size: 1.5cqw; text-transform: uppercase; word-spacing: .25em; }
+.concept-calendar-week > [aria-current="date"] { border-radius: 4cqw; background: #dc987944; }
+.concept-calendar-week > [aria-current="date"]::after { content: ""; position: absolute; width: .8cqw; height: .8cqw; border-radius: 50%; background: #b45530; bottom: -.7cqw; left: calc(50% - .4cqw); }
+.concept-calendar-events { flex: 1; min-height: 0; display: grid; grid-auto-rows: minmax(72px, 1fr); overflow-y: auto; scrollbar-width: none; }
+.concept-calendar-events::-webkit-scrollbar { display: none; }
+.concept-event { display: grid; grid-template-columns: 14% 21% 1fr; text-align: left; align-items: center; gap: 2cqw; width: 100%; }
+.concept-event-day { align-self: stretch; display: flex; flex-direction: column; justify-content: center; border-right: 1px solid #78664e44; }
+.concept-event-day small { font-family: "WallTouch Manrope", sans-serif; font-size: 1.6cqw; text-transform: uppercase; opacity: .6; }
+.concept-event-day strong { font-size: 4.8cqw; line-height: 1.05; font-weight: 400; }
+.concept-event-time { font-size: 2.1cqw; align-self: stretch; display: flex; align-items: center; border-bottom: 1px solid #78664e33; }
+.concept-event-copy { min-width: 0; align-self: stretch; display: flex; flex-direction: column; justify-content: center; border-bottom: 1px solid #78664e33; }
+.concept-event-copy strong { font-size: 2.5cqw; line-height: 1.22; font-weight: 400; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.concept-event-copy small { margin-top: .35cqw; opacity: .65; font: 1.7cqw "WallTouch Manrope", sans-serif; }
+.concept-calendar-empty { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; font-size: 2.7cqw !important; }
+.concept-calendar-empty small { font-size: 1.8cqw; opacity: .7; }
+
+/* Keep the existing task editor/mutations, remove its generic card chrome. */
+.concept-theme .concept-task-slot .today-task-list { width: 100%; height: 100%; min-height: 0; padding: 0; border: 0; background: none; box-shadow: none; border-radius: 0; display: flex; flex-direction: column; gap: 0; font-family: inherit; }
+.concept-theme .home-tasks-toolbar { flex: 0 0 6cqw; width: 100%; min-height: 0; gap: .8cqw; margin: 0; padding: 0; color: inherit; }
+.concept-theme .home-tasks-heading-icon { display: none; }
+.concept-theme .today-task-mode-picker { width: auto; max-width: calc(100% - 6cqw); min-width: 0; min-height: 44px; padding: 0 2.8cqw 0 0; border: 0; border-radius: 0; background-color: transparent; font: 3.8cqw Georgia, serif; color: inherit; }
+.concept-theme .home-tasks-toolbar .today-task-mode-picker { max-height: none; }
+.concept-theme .home-task-add { margin-left: auto; width: 4.7cqw; height: 4.7cqw; min-width: 44px; min-height: 44px; background: none; border: 0; border-radius: 50%; }
+.concept-theme .home-task-add svg { width: 3cqw; height: 3cqw; }
+.concept-theme .home-tasks-rows { flex: 1; min-height: 0; max-height: none; overflow: auto; overscroll-behavior: auto; scrollbar-width: none; padding: 0; }
+.concept-theme .home-task-row { display: flex; align-items: center; gap: 2.4cqw; padding: 0; min-height: 6.8cqw; margin: 0; border: 0; border-bottom: 1px solid #78664e44; border-radius: 0; background: none; }
+.concept-theme .home-task-check { width: 6cqw; min-width: 44px; min-height: 6cqw; border: 0; background: none; padding: 1cqw; }
+.concept-theme .home-task-check svg { width: 3.8cqw; height: 3.8cqw; stroke-width: 1.3; }
+.concept-theme .home-task-check[aria-pressed="true"] svg { border-radius: 50%; background: var(--concept-accent); color: #fff2d9; padding: .6cqw; }
+.concept-theme .home-task-copy { min-width: 0; flex: 1; display: flex; flex-direction: column; text-align: left; padding: .7cqw 0; min-height: 6cqw; gap: .4cqw; }
+.concept-theme .home-task-copy.wt-pressable { min-height: 52px !important; }
+.concept-theme .home-task-copy strong { font: 2.2cqw/1.28 Georgia, serif; overflow: hidden; text-overflow: ellipsis; }
+.concept-theme .home-task-copy small { color: inherit; opacity: .65; font: 1.6cqw/1.2 "WallTouch Manrope", sans-serif; }
+.concept-theme [data-task-completed] .home-task-copy strong { text-decoration: line-through; opacity: .65; }
+.concept-theme .home-tasks-footer { flex: 0 0 2.8cqw; padding: .3cqw 0 0; margin: 0; border: 0; min-height: 0; font-size: 1.3cqw; }
+.concept-theme .home-tasks-footer button { min-height: 24px; color: inherit; font-size: 1.4cqw; opacity: .65; }
+.portrait-shell .home-widgets-host .today-composition.concept-theme .home-tasks-footer button { min-height: 28px; }
+.concept-theme .home-tasks-footer svg { width: 1.6cqw; height: 1.6cqw; }
+.concept-solstice .concept-task-slot { left: 16%; top: 62.7%; width: 72%; height: 17%; border-top: 1px solid #78664e55; }
+.concept-solstice .home-tasks-rows { padding-left: 3.5cqw; }
+.concept-solstice .concept-event { grid-template-columns: 14% 16% 1fr; }
+.concept-solstice .home-task-add { background: #b45530; color: #fff4e8; }
+
+/* Real Spotify media/transport sits directly in the designed console ledge. */
+.concept-media { display: flex; align-items: center; gap: 2cqw; }
+.concept-media-open { display: flex; align-items: center; text-align: left; gap: 2.2cqw; min-width: 0; flex: 1; overflow: hidden; }
+.concept-media-open img, .concept-album-empty { flex: 0 0 12cqw; width: 12cqw; height: 9cqw; object-fit: cover; border-radius: 1.2cqw; }
+.concept-album-empty { display: grid; place-items: center; border: 1px solid currentColor; opacity: .5; }
+.concept-media-open > span:not(.concept-album-empty) { min-width: 0; display: flex; flex-direction: column; gap: .5cqw; }
+.concept-media-open strong { font-size: 2.1cqw; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.concept-media-open small { font-size: 1.6cqw; opacity: .7; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.concept-transport { display: flex; align-items: center; gap: 1.5cqw; }
+.concept-transport > button { width: 5.8cqw; height: 6cqw; }
+.concept-transport .concept-play { width: 6.8cqw; height: 6.8cqw; border: 1px solid currentColor; border-radius: 50%; }
+.concept-transport svg { width: 2.7cqw; height: 2.7cqw; }
+.concept-volume { display: flex; align-items: center; gap: 1.8cqw; width: 22%; }
+.concept-theme input[type="range"] { min-width: 0; min-height: 44px; width: 100%; touch-action: pan-y; padding: 0; background: none; border: 0; }
+.concept-media-progress { position: absolute; bottom: 3%; left: 17%; width: 46%; display: flex; align-items: center; gap: 1.7cqw; }
+.concept-media-progress progress { flex: 1; min-width: 0; height: .6cqw; border: 0; accent-color: #123dce; }
+.concept-media-progress progress::-webkit-progress-bar { background: #58432933; border-radius: 1cqw; }
+.concept-media-progress progress::-webkit-progress-value { background: #123dce; border-radius: 1cqw; }
+.concept-media-progress small { font-size: 1.5cqw; white-space: nowrap; }
+.concept-solstice .concept-media { left: 56%; top: 84.8%; width: 18%; height: 4%; gap: .5cqw; }
+.concept-solstice .concept-media-open :is(img,.concept-album-empty) { display: none; }
+.concept-solstice .concept-media-open strong { font: 1.8cqw Georgia, serif; }
+.concept-solstice .concept-media-open small { font: 1.3cqw "WallTouch Manrope", sans-serif; }
+.concept-solstice .concept-transport .concept-play { width: 4.8cqw; height: 4.8cqw; color: #645445; }
+.concept-solstice .concept-transport svg { width: 2.3cqw; height: 2.3cqw; }
+.concept-solstice .concept-portfolio { left: 78%; top: 84.8%; width: 18%; height: 4%; font-size: 1.6cqw; border-left: 1px solid #79665144; }
+.concept-theme .concept-portfolio { container-type: normal; display: flex; align-items: center; justify-content: center; padding: 0; gap: 2cqw; background: none; border-radius: 0; box-shadow: none; }
+.concept-portfolio > span { display: flex; flex-direction: column; text-align: left; }
+.concept-portfolio strong { font-size: 1.7cqw; font-weight: 400; }
+.concept-portfolio small { font-size: 1.35cqw; opacity: .65; }
+.concept-portfolio > svg[role="img"] { flex: 1; min-width: 0; height: 5.8cqw; }
+
+/* Orbital instruments use the same radii/console material already in the art. */
+.home-widgets-host .today-composition.concept-orbital { --concept-accent: #91d4fa; color: #d4eaff; font-family: "WallTouch Manrope", sans-serif; background: #061723; }
+.concept-orbital .concept-brand { left: 11.5%; top: 2.6%; }
+.concept-orbital .concept-brand strong { color: #f2f7ff; font: 2.6cqw "WallTouch Manrope", sans-serif; letter-spacing: .45em; }
+.concept-orbital .concept-brand small { font-size: 1.4cqw; }
+.concept-orbit-art { position: absolute; inset: 0; pointer-events: none; }
+.concept-orbit-art > span { position: absolute; overflow: hidden; }
+.concept-orbit-art img { position: absolute; max-width: none; }
+/* Native image layout crops the two sprites from the unchanged generated alpha
+   atlas; no manufactured gradients or vector stand-ins for the artwork. */
+.concept-orbit-sun { left: 66.67%; top: 7.47%; width: 16.88%; height: 9.88%; }
+.concept-orbit-sun img { width: 419.47%; height: 718.18%; left: -256.19%; top: -55.84%; }
+.concept-orbit-moon { left: 65.35%; top: 28.72%; width: 4.33%; height: 2.47%; }
+.concept-orbit-moon img { width: 1580%; height: 2765%; left: -1025%; top: -836.67%; }
+.concept-orbital .concept-motto { left: 38%; top: 9.4%; width: 24%; font: 1.35cqw/1.65 "WallTouch Manrope", sans-serif; text-align: center; letter-spacing: .18em; color: #b2d8f5; }
+.concept-orbital .concept-motto::before { display: none; }
+.concept-orbital .concept-clock-slot { left: 33.5%; top: 13.7%; width: 34%; height: 8%; }
+.concept-orbital .concept-clock-time { font-size: min(34cqw, 78cqh); color: #fff8d6; text-shadow: 0 0 1.5cqw #eab54b44; }
+.concept-orbital .concept-clock-date { font-size: min(5.2cqw, 13cqh); color: #dce9f4; text-transform: uppercase; letter-spacing: .12em; }
+.concept-orbital .concept-weather { left: 30%; top: 28.4%; width: 39%; height: 12%; display: flex; flex-direction: column; color: #e4f2ff; }
+.concept-orbital .concept-weather-current { flex: 0 0 48%; width: 100%; }
+.concept-orbital .concept-weather-current > :is(.today-weather-artwork,.concept-weather-image) { width: 6.4cqw; height: 6.4cqw; right: auto; left: 27%; top: 2%; }
+.concept-orbital .concept-weather-current > :is(.concept-temperature,.concept-conditions,.concept-location) { margin-right: 0; margin-left: 29%; }
+.concept-orbital .concept-temperature { font: 4.3cqw/1 "WallTouch Manrope", sans-serif; }
+.concept-orbital .concept-conditions { font-size: 1.6cqw; }
+.concept-orbital .concept-location { font-size: 1.2cqw; margin-top: .3cqw; }
+.concept-orbital .concept-forecast { flex: 1; }
+.concept-orbital .concept-forecast > button { border-color: #6eaddb44; font-size: 1.4cqw; gap: .3cqw; }
+.concept-orbital .concept-forecast > button:first-child { border: 0; }
+.concept-orbital .concept-forecast :is(.today-weather-artwork,.concept-weather-image) { width: 4.4cqw; height: 4.4cqw; }
+.concept-orbital .concept-forecast strong { font-size: 1.8cqw; }
+.concept-orbital .concept-forecast small { font-size: 1.1cqw; }
+.concept-orbital .concept-calendar { left: 4%; top: 8.6%; width: 22%; height: 17.3%; }
+.concept-orbital .concept-calendar-events { display: flex; flex-direction: column; justify-content: space-between; height: 100%; overflow: visible; }
+.concept-orbital .concept-event { display: flex; flex-direction: column; align-items: flex-end; justify-content: center; gap: 0; min-height: 6cqw; padding-right: 3.5cqw; position: relative; text-align: right; }
+.concept-orbital .concept-event::after { content: ""; width: 1.5cqw; height: 1.5cqw; position: absolute; right: .4cqw; top: 35%; border-radius: 50%; background: #edb875; box-shadow: 0 0 1.1cqw #feb957bb, inset 0 1px 2px #fff4c0; }
+.concept-orbital .concept-event:nth-child(2) { transform: translateX(-3cqw); }
+.concept-orbital .concept-event:nth-child(3) { transform: translateX(-1.8cqw); }
+.concept-orbital .concept-event-day { flex-direction: row; align-self: auto; gap: .5cqw; border: 0; color: #f8b771; font: 1.45cqw "WallTouch Manrope", sans-serif; }
+.concept-orbital .concept-event-day :is(strong,small) { font: inherit; opacity: 1; }
+.concept-orbital .concept-event-time { align-self: auto; border: 0; font-size: 1.6cqw; color: #fff; }
+.concept-orbital .concept-event-copy { align-self: auto; border: 0; }
+.concept-orbital .concept-event-copy strong { font-size: 1.5cqw; color: #fff; -webkit-line-clamp: 2; }
+.concept-orbital .concept-event-copy small { display: none; }
+.concept-orbital .concept-lighting { left: 3.4%; top: 47.4%; width: 93%; height: 7.8%; border: 0; border-radius: 0; padding: 0; background: none; box-shadow: none; display: flex; align-items: center; gap: 1.5cqw; }
+.concept-atmosphere-title { flex: 0 0 12%; text-align: left; font-size: 1.3cqw !important; letter-spacing: .06em; }
+.concept-scenes { display: flex; flex: 0 0 40%; justify-content: space-around; align-items: center; gap: 1cqw; position: relative; }
+.concept-scene-action { display: flex; flex-direction: column; align-items: center; gap: .7cqw; flex: 1; min-width: 0 !important; }
+.concept-scene-action > span { display: grid; place-items: center; width: 9.3cqw; height: 9.3cqw; border: 1px solid #83c6f388; border-radius: 50%; }
+.concept-scene-action:first-child > span { color: #ffe2a7; border-color: #efbe79; box-shadow: 0 0 1.1cqw #db9f4433; }
+.concept-scene-action svg { width: 4cqw; height: 4cqw; }
+.concept-scene-action small { max-width: 100%; font-size: 1.65cqw; line-height: 1.2; text-align: center; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.concept-connect-hue { position: absolute; top: 100%; font-size: 1.4cqw !important; }
+.concept-room-control { align-self: stretch; flex: 1; border-left: 1px solid #84c0e655; padding: 1.4cqw 0 0 3cqw; min-width: 0; }
+.concept-room-control select { max-width: 100%; border: 0; border-radius: 0; background: none; font: 1.8cqw "WallTouch Manrope", sans-serif; min-height: 44px; padding: 0; }
+.concept-room-control label { display: flex; align-items: center; gap: 1.5cqw; }
+.concept-room-control label svg { color: #ffd474; width: 3.5cqw; height: 3.5cqw; }
+.concept-room-control input { appearance: none; accent-color: #efb06b; }
+.concept-room-control input::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: linear-gradient(to right, #efb06b 0 var(--concept-range-progress), #7799a866 var(--concept-range-progress) 100%); }
+.concept-room-control input::-webkit-slider-thumb { appearance: none; width: 28px; height: 28px; margin-top: -11px; border: 1px solid #ffe2a7; border-radius: 50%; background: #efb06b; box-shadow: 0 0 12px #efb06b44; }
+.concept-room-control output { min-width: 4.5cqw; font-size: 1.8cqw; }
+.concept-room-control > small { display: block; font-size: 1.3cqw; }
+.concept-orbital .concept-task-slot { left: 4.4%; top: 57.7%; width: 91.2%; height: 15.3%; }
+.concept-orbital .home-tasks-toolbar { border-bottom: 1px solid #72a5c755; flex-basis: 5cqw; }
+.concept-orbital .today-task-mode-picker { font: 2.1cqw "WallTouch Manrope", sans-serif; }
+.concept-orbital .home-task-row { min-height: 5.9cqw; gap: .5cqw; border-color: #72a5c755; }
+.concept-orbital .home-task-check { width: 6cqw; min-height: 6cqw; padding-left: 0; }
+.concept-orbital .home-task-copy strong { font: 2cqw/1.25 "WallTouch Manrope", sans-serif; }
+.concept-orbital .home-task-copy small { display: none; }
+.concept-orbital .home-task-check[aria-pressed="true"] svg { color: #001a2d; }
+.concept-orbital .concept-media { left: 4.4%; top: 74.1%; width: 91.2%; height: 6.8%; border-block: 1px solid #72a5c755; }
+.concept-orbital .concept-media-open img, .concept-orbital .concept-album-empty { flex-basis: 16cqw; width: 16cqw; height: 10.7cqw; }
+.concept-orbital .concept-media-open { flex: 1; }
+.concept-orbital .concept-portfolio { left: 4.4%; top: 81.3%; width: 91.2%; height: 5.4%; justify-content: flex-start; }
+.concept-orbital .concept-portfolio > svg:not([role="img"]) { width: 4cqw; height: 4cqw; }
+.concept-orbital .concept-portfolio-change { max-width: 23%; font-size: 1.8cqw; color: #8bdbff; }
+.concept-history-empty { margin-left: auto; }
+
+/* Studio: ink on pinned paper, not a dashboard card pile. */
+.home-widgets-host .today-composition.concept-studio { --concept-accent: #103dc2; color: #052267; font-family: "WallTouch Manrope", sans-serif; }
+.concept-studio .concept-scene { width: 100%; max-width: none; }
+.concept-studio .concept-brand { left: 13.1%; top: 3.7%; }
+.concept-studio .concept-brand strong { font: 600 3.3cqw "WallTouch Manrope", sans-serif; letter-spacing: .45em; color: #083398; }
+.concept-studio .concept-brand small { font-size: 1.7cqw; }
+.concept-studio .concept-clock-slot { left: 5.6%; top: 9.2%; width: 49%; height: 16%; }
+.concept-studio .concept-weather { left: 59.5%; top: 9.2%; width: 34%; height: 16.5%; flex-direction: column; color: #30231b; }
+.concept-studio .concept-weather-current { flex-basis: 60%; width: 100%; }
+.concept-studio .concept-weather-current > :is(.today-weather-artwork,.concept-weather-image) { width: 15cqw; height: 15cqw; right: auto; left: 1%; top: -5%; }
+.concept-studio .concept-weather-current > :is(.concept-temperature,.concept-conditions,.concept-location) { margin-right: 0; margin-left: 47%; }
+.concept-studio .concept-temperature { font: 8.5cqw/1 "WallTouch Manrope", sans-serif; }
+.concept-studio .concept-conditions { font-size: 2.25cqw; }
+.concept-studio .concept-location { font-size: 1.3cqw; }
+.concept-studio .concept-forecast { border-top: 1px solid #8a786a44; padding-top: 1cqw; color: #092667; }
+.concept-studio .concept-forecast > button:first-child { border-left: 0; }
+.concept-studio .concept-forecast > button { font-size: 1.5cqw; gap: .2cqw; }
+.concept-studio .concept-forecast :is(.today-weather-artwork,.concept-weather-image) { width: 4.8cqw; height: 4.8cqw; }
+.concept-studio .concept-forecast strong { font-size: 2cqw; }
+.concept-studio .concept-forecast small { font-size: 1.1cqw; }
+.home-widgets-host .concept-studio .concept-calendar { left: 5.5%; top: 27.1%; width: 87.5%; height: 5.2%; display: flex; flex-direction: row; gap: 2cqw; align-items: center; }
+.concept-next-label { display: flex; flex: 0 0 20%; align-items: center; gap: 1.5cqw; }
+.concept-next-label svg { width: 4cqw; height: 4cqw; }
+.concept-next-label strong { font-size: 2.5cqw; white-space: nowrap; }
+.concept-studio .concept-calendar-events { flex: 1; display: flex; gap: 0; height: 100%; overflow-x: hidden; }
+.concept-studio .concept-event { flex: 1; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: .5cqw; padding: 0 1.5cqw 0 3cqw; border-left: 1px solid #8a786a66; }
+.concept-studio .concept-event-day { display: none; }
+.concept-studio .concept-event-time { align-self: auto; border: 0; gap: .6cqw; font-size: 1.85cqw; white-space: nowrap; }
+.concept-studio .concept-event-time small { font-size: 1.7cqw; }
+.concept-studio .concept-event-copy { border: 0; align-self: auto; }
+.concept-studio .concept-event-copy strong { font-size: 1.8cqw; font-weight: 500; }
+.concept-studio .concept-event-copy small { display: none; }
+.concept-studio .concept-board-slot { left: 2.7%; top: 34.2%; width: 65.8%; height: 45%; }
+.concept-studio .concept-task-slot { left: 72.5%; top: 37%; width: 23%; height: 39%; }
+.concept-studio .home-tasks-toolbar { flex-basis: 6cqw; border-bottom: 1px solid #8a786a55; }
+.concept-studio .today-task-mode-picker { font: 600 2.6cqw "WallTouch Manrope", sans-serif; }
+.concept-studio .home-task-row { gap: 1.1cqw; min-height: 11.8cqw; }
+.concept-studio .home-task-check { width: 5cqw; padding: 0; }
+.concept-studio .home-task-check svg { width: 4cqw; height: 4cqw; }
+.concept-studio .home-task-copy strong { font: 500 2cqw/1.35 "WallTouch Manrope", sans-serif; }
+.concept-studio .home-task-copy small { font-size: 1.5cqw; }
+.concept-studio .concept-media { left: 9.6%; top: 81.3%; width: 82%; height: 7.7%; padding-bottom: 1cqw; }
+.concept-studio .concept-media-open img, .concept-studio .concept-album-empty { width: 10cqw; height: 10cqw; flex-basis: 10cqw; border-radius: .3cqw; }
+.concept-studio .concept-transport { gap: 1.5cqw; }
+.concept-studio .concept-transport .concept-play { background: #0b35b1; color: #fff4d2; border: 0; }
+
+/* Native shell actions share the composition's materials and positions. */
+.portrait-shell[data-visual-theme="solstice"][data-active-module="today"],
+.portrait-shell[data-visual-theme="orbital"][data-active-module="today"],
+.portrait-shell[data-visual-theme="studio"][data-active-module="today"] { --today-player-clearance: 0px; }
+.home-widgets-host[data-widget-theme="solstice"] > .home-edit-entry,
+.home-widgets-host[data-widget-theme="orbital"] > .home-edit-entry,
+.home-widgets-host[data-widget-theme="studio"] > .home-edit-entry { position: absolute; z-index: 8; top: 4.8vw; right: 5.5%; padding: 0; background: none; }
+.home-widgets-host:is([data-widget-theme="solstice"],[data-widget-theme="orbital"],[data-widget-theme="studio"]) > .home-edit-entry > button { min-height: 48px !important; border: 0; background: none; backdrop-filter: none; box-shadow: none; color: inherit; border-radius: 0; padding: 0; }
+.home-widgets-host[data-widget-theme="solstice"] > .home-edit-entry { top: 7.6vw; right: 8.8%; color: #302016; font: 2.1vw Georgia, serif; }
+.home-widgets-host[data-widget-theme="orbital"] > .home-edit-entry { right: 3.5%; top: 2.8vw; color: #f1f8ff; }
+.home-widgets-host[data-widget-theme="orbital"] > .home-edit-entry > button:not(.home-layout-undo) { flex-direction: column; gap: .5vw; font-size: 1.4vw; }
+.home-widgets-host[data-widget-theme="orbital"] > .home-edit-entry > button:not(.home-layout-undo) svg { width: 5.2vw; height: 5.2vw; padding: 1.2vw; border: 1px solid #96cef0; border-radius: 50%; }
+.home-widgets-host[data-widget-theme="studio"] > .home-edit-entry { right: 5.5%; top: 5vw; color: #073599; }
+.portrait-shell:is([data-visual-theme="solstice"],[data-visual-theme="orbital"],[data-visual-theme="studio"])[data-active-module="today"] .portrait-dock-shell { position: absolute; grid-area: 1 / 1 / -1 / -1;  margin: 0; background: none; border: 0; box-shadow: none; backdrop-filter: none; border-radius: 0; bottom: 3.25%; left: 5%; right: 5%; width: 90%; min-height: 0; padding: 0; }
+.portrait-shell:is([data-visual-theme="solstice"],[data-visual-theme="orbital"],[data-visual-theme="studio"])[data-active-module="today"] .dock-bar { width: 100%; background: none; border: 0; box-shadow: none; padding: 0; gap: 0; }
+.portrait-shell:is([data-visual-theme="solstice"],[data-visual-theme="orbital"],[data-visual-theme="studio"])[data-active-module="today"] .dock-button { position: relative; border: 0; background: none; box-shadow: none; border-radius: 0; gap: .7vw; padding: 1vw 0 1.5vw; font-size: 1.9vw; font-weight: 400; }
+.portrait-shell:is([data-visual-theme="solstice"],[data-visual-theme="orbital"],[data-visual-theme="studio"])[data-active-module="today"] .dock-icon-wrap { width: auto; height: auto; background: none; border: 0; }
+.portrait-shell:is([data-visual-theme="solstice"],[data-visual-theme="orbital"],[data-visual-theme="studio"])[data-active-module="today"] .dock-icon-wrap svg { width: 3.8vw; height: 3.8vw; stroke-width: 1.5; }
+.portrait-shell[data-visual-theme="solstice"][data-active-module="today"] .dock-button { color: #2f2117; font-family: Georgia, serif; }
+.portrait-shell[data-visual-theme="solstice"][data-active-module="today"] .dock-button.selected { color: #ad4b2c; }
+.portrait-shell[data-visual-theme="orbital"][data-active-module="today"] .dock-button { color: #baddf5; }
+.portrait-shell[data-visual-theme="orbital"][data-active-module="today"] .dock-button.selected { color: #ffcc81; }
+.portrait-shell[data-visual-theme="studio"][data-active-module="today"] .portrait-dock-shell { left: 23%; right: 16%; width: 63%; bottom: 2.3%; }
+.portrait-shell[data-visual-theme="studio"][data-active-module="today"] .dock-button { color: #0b329f; font-size: 1.7vw; }
+.portrait-shell[data-visual-theme="studio"][data-active-module="today"] .dock-icon-wrap svg { width: 3.2vw; height: 3.2vw; }
+.portrait-shell:is([data-visual-theme="solstice"],[data-visual-theme="orbital"])[data-active-module="today"] .dock-button.selected::after { content: ""; position: absolute; bottom: 0; width: 6vw; height: .4vw; background: currentColor; border-radius: 1vw; }
+.portrait-shell[data-visual-theme="studio"][data-active-module="today"] .dock-button.selected::after { content: ""; position: absolute; top: .7vw; left: calc(50% + 1vw); width: 1vw; height: 1vw; border-radius: 50%; background: coral; }
+.portrait-shell[data-interface-version="2"]:is([data-visual-theme="solstice"],[data-visual-theme="orbital"],[data-visual-theme="studio"])[data-active-module="today"] .portrait-dock-shell .dock-button.selected { background: none; box-shadow: none; color: var(--concept-dock-active); }
+.portrait-shell[data-visual-theme="solstice"] { --concept-dock-active: #ad4b2c; }
+.portrait-shell[data-visual-theme="orbital"] { --concept-dock-active: #ffcc81; }
+.portrait-shell[data-visual-theme="studio"] { --concept-dock-active: #0b329f; }
+.home-widgets-host:is([data-widget-theme="solstice"],[data-widget-theme="orbital"],[data-widget-theme="studio"]) .home-widget-content { background: transparent; }
+.home-widgets-host[data-widget-theme="solstice"] .home-widget-card { --home-material: #eed3a422; }
+.home-widgets-host[data-widget-theme="orbital"] .home-widget-card { --home-material: #05223b44; }
+.home-widgets-host[data-widget-theme="studio"] .home-widget-card { --home-material: #ffefce33; }
+.home-widgets-host[data-widget-theme="solstice"] .widget-home { background: url("../../../../assets/themes/solstice/scene-master.webp") center / cover; color: #302016; }
+.home-widgets-host[data-widget-theme="orbital"] .widget-home { background: url("../../../../assets/themes/orbital/scene-master.webp") center / cover; color: #d4eaff; }
+.home-widgets-host[data-widget-theme="studio"] .widget-home { background: url("../../../../assets/themes/studio/scene-master.webp") center / cover; color: #052267; }
+.home-widgets-host:is([data-widget-theme="solstice"],[data-widget-theme="orbital"],[data-widget-theme="studio"]) .home-widget-card { background: var(--home-material); border: 1px solid color-mix(in srgb, currentColor 25%, transparent); box-shadow: none; }
+.portrait-shell:is([data-visual-theme="solstice"],[data-visual-theme="orbital"],[data-visual-theme="studio"])[data-active-module="today"] .quick-settings-trigger { left: auto; right: 5.5%; top: 1.8vw; transform: none; }
+.portrait-shell:is([data-visual-theme="solstice"],[data-visual-theme="orbital"],[data-visual-theme="studio"])[data-active-module="today"] .quick-settings-trigger__button { min-height: 48px !important; border: 0; border-radius: 0; box-shadow: none; background: none; backdrop-filter: none; color: inherit; font-size: 2.1vw; font-weight: 400; gap: 2vw; padding: 0; }
+.portrait-shell:is([data-visual-theme="solstice"],[data-visual-theme="orbital"],[data-visual-theme="studio"])[data-active-module="today"] .quick-settings-trigger__settings-icon { color: inherit; width: 3.2vw; height: 3.2vw; stroke-width: 1.5; }
+.portrait-shell:is([data-visual-theme="solstice"],[data-visual-theme="orbital"],[data-visual-theme="studio"])[data-active-module="today"] .quick-settings-trigger__chevron { display: none; }
+.portrait-shell[data-visual-theme="solstice"][data-active-module="today"] .quick-settings-trigger { color: #302016; font-family: Georgia, serif; }
+.portrait-shell[data-visual-theme="orbital"][data-active-module="today"] .quick-settings-trigger { right: 16%; top: 2.3vw; color: #e8f5ff; }
+.portrait-shell[data-visual-theme="orbital"][data-active-module="today"] .quick-settings-trigger__button { font-size: 1.6vw; gap: 1vw; }
+.portrait-shell[data-visual-theme="orbital"][data-active-module="today"] .quick-settings-trigger__button > span { max-width: 8vw; white-space: normal; text-align: left; }
+.portrait-shell[data-visual-theme="orbital"][data-active-module="today"] .quick-settings-trigger__settings-icon { width: 5.7vw; height: 5.7vw; padding: 1.2vw; border: 1px solid #96cef0; border-radius: 50%; }
+.portrait-shell[data-visual-theme="studio"][data-active-module="today"] .quick-settings-trigger { left: 57%; right: auto; top: 4.8vw; color: #083398; }
+.portrait-shell[data-visual-theme="studio"][data-active-module="today"] .quick-settings-trigger__button { font-size: 1.9vw; gap: 1.8vw; }
+.portrait-shell:is([data-visual-theme="solstice"],[data-visual-theme="orbital"],[data-visual-theme="studio"])[data-active-module="today"]:has(.home-widgets-host[data-home-editing="true"]) .quick-settings-trigger { visibility: hidden; pointer-events: none; }
+.concept-theme[data-ambient-motion="drift"] .concept-weather-image { animation: concept-cloud-breath 9s ease-in-out infinite alternate; }
+.concept-theme[data-ambient-motion="drift"] .concept-solar-glyph { animation: concept-solar-turn 80s linear infinite; }
+@keyframes concept-cloud-breath { from { transform: translateY(-1px); } to { transform: translateY(4px); } }
+@keyframes concept-solar-turn { to { transform: rotate(360deg); } }
+
+@media (max-width: 620px) {
+  .home-widgets-host .today-composition.concept-theme { aspect-ratio: auto; min-height: 1700px; display: flex; flex-direction: column; gap: 22px; padding: 100px 22px 150px !important; overflow: visible; container-type: normal; font-size: 16px; }
+  .concept-theme .concept-scene { object-fit: cover; object-position: center; }
+  .concept-theme .concept-brand { top: 22px; left: 22px; }
+  .concept-theme .concept-brand strong { font-size: 23px; }
+  .concept-theme .concept-brand small { font-size: 12px; }
+  .concept-theme .concept-motto, .concept-theme .concept-solar-glyph { display: none; }
+  .concept-theme :is(.concept-clock-slot,.concept-weather,.concept-calendar,.concept-task-slot,.concept-board-slot,.concept-media,.concept-lighting,.concept-portfolio) { position: relative; inset: auto; width: 100%; height: auto; }
+  .concept-theme .concept-clock-slot { height: 170px; }
+  .concept-theme .concept-weather { min-height: 160px; }
+  .concept-theme .concept-task-slot { height: 300px; }
+  .concept-theme .concept-calendar { min-height: 260px; }
+  .concept-theme .concept-board-slot { height: 450px; }
+  .concept-theme .concept-media { min-height: 95px; }
+  .concept-theme .concept-portfolio { min-height: 65px; }
+  .concept-theme .concept-lighting { min-height: 120px; }
+  .concept-theme :is(.home-task-copy strong,.concept-event-copy strong,.concept-media-open strong) { font-size: 16px; }
+  .concept-theme :is(.concept-conditions,.concept-event-time,.concept-event-copy small,.home-task-copy small,.concept-media-open small,.concept-forecast > button,.concept-scene-action small) { font-size: 13px; }
+  .concept-theme .today-task-mode-picker { font-size: 22px; }
+  .concept-theme .home-task-row { min-height: 66px; }
+  .concept-theme .home-tasks-toolbar { flex-basis: 54px; }
+  .concept-theme .home-task-check svg { width: 28px; height: 28px; }
+  .concept-theme .home-task-add svg { width: 26px; height: 26px; }
+  .concept-theme .home-tasks-footer button { font-size: 13px; }
+}
+@media (prefers-reduced-motion: reduce) { .concept-theme *, .concept-theme *::after { animation: none !important; transition: none !important; } }
+@media (forced-colors: active) { .concept-theme .concept-scene { opacity: .08; } .concept-theme { color: CanvasText !important; } }

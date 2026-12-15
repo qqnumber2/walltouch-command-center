@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "themeId": "studio",
+  "relativePath": "studio/cinematic-loop-v1.mp4",
+  "sha256": "0dd05d9e2956b370f0e51ffb71d52b160374134d2400e4a7b304c46d43572b07",
+  "bytes": 552710,
+  "width": 900,
+  "height": 1600,
+  "durationSeconds": 12,
+  "fps": 24,
+  "codec": "h264",
+  "audio": false,
+  "sourceRelativePath": "studio/scene-master.webp",
+  "sourceSha256": "0112f05b91e7c96b06c2c33c22cd4c20fbca4a43390f8a0223c24fbd0859ae32",
+  "generationMethod": "Existing theme artwork with local GSAP/WebGL/Playwright/FFmpeg render"
+}

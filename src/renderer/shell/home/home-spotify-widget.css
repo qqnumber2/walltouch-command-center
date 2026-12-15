@@ -1,0 +1,78 @@
+.home-spotify { container: spotify-player / size; width: 100%; height: 100%; color: var(--wt-surfaceText); min-width: 0; }
+.home-spotify-body { height: 100%; overflow: auto; scrollbar-width: none; display: flex; flex-direction: column; gap: 12px; box-sizing: border-box; }
+.home-spotify-body::-webkit-scrollbar { display: none; }
+.home-spotify button { color: inherit; border: 0; background: transparent; border-radius: 16px; min-width: 72px !important; min-height: 72px !important; flex-shrink: 0; padding: 10px; }
+.home-spotify button:not(:disabled):hover { background: color-mix(in srgb, var(--wt-primary) 15%, transparent); }
+.home-spotify button:disabled { opacity: .42; }
+.home-spotify-main { display: flex; align-items: center; gap: 12px; }
+.home-spotify .home-spotify-track { display: flex; align-items: center; text-align: left; gap: 14px; min-width: 0 !important; padding: 0; flex: 1; }
+.home-spotify-art { width: 76px; height: 76px; flex: 0 0 auto; display: grid; place-items: center; overflow: hidden; border-radius: 16px; background: color-mix(in srgb, var(--wt-primary) 16%, transparent); }
+.home-spotify-art img { width: 100%; height: 100%; object-fit: cover; }
+.home-spotify-copy { display: grid; gap: 4px; min-width: 0; }
+.home-spotify-copy > * { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.home-spotify-copy small { font-size: 10px; letter-spacing: .2em; color: var(--wt-primary); }
+.home-spotify-copy strong { font: inherit; font-weight: 650; font-size: clamp(18px, 3cqw, 26px); }
+.home-spotify-copy > span { font-size: 14px; opacity: .76; }
+.home-spotify-transport { display: flex; gap: 4px; align-items: center; }
+.home-spotify .home-spotify-play { background: var(--wt-primary); color: var(--wt-onPrimary, var(--wt-background)); border-radius: 50%; width: 72px; height: 72px; }
+.home-spotify-progress input { width: 100%; height: 72px; margin: 0; padding: 0; accent-color: var(--wt-primary); touch-action: pan-y; }
+.home-spotify-progress > span { display: flex; justify-content: space-between; font-size: 12px; opacity: .72; font-variant-numeric: tabular-nums; }
+.home-spotify-shortcuts { display: flex; gap: 8px; }
+.home-spotify-shortcuts button { flex: 1 1 0; display: flex; align-items: center; justify-content: center; gap: 8px; background: color-mix(in srgb, var(--wt-primary) 9%, transparent); font-size: 14px; }
+.home-spotify-shortcuts svg { width: 20px; flex-shrink: 0; }
+.home-spotify-device-row { display: flex; gap: 12px; align-items: center; }
+.home-spotify-device { display: flex; gap: 8px; align-items: center; flex: 1; min-width: 0; }
+.home-spotify-device > svg { width: 18px; flex-shrink: 0; opacity: .75; }
+.home-spotify-device select { min-width: 0; width: 100%; height: 72px; color: inherit; background: color-mix(in srgb, var(--wt-surface) 65%, transparent); border: 1px solid color-mix(in srgb, var(--wt-border) 55%, transparent); border-radius: 14px; padding: 8px; font: inherit; font-size: 14px; }
+.home-spotify-volume { display: flex; align-items: center; gap: 2px; }
+.home-spotify-volume span { font-size: 12px; min-width: 34px; text-align: center; }
+.home-spotify-status { display: flex; align-items: center; gap: 8px; font-size: 12px; opacity: .8; }
+.home-spotify-status > span { flex: 1; }
+.home-spotify .home-spotify-up-next { display: flex; flex-direction: column; text-align: left; gap: 5px; border-top: 1px solid color-mix(in srgb, var(--wt-border) 40%, transparent); border-radius: 0; }
+.home-spotify-up-next small { font-size: 10px; letter-spacing: .15em; opacity: .65; }
+.home-spotify-up-next > span { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; max-width: 100%; font-size: 14px; }
+.home-spotify-feedback { font-size: 12px; padding: 8px; border-radius: 10px; background: color-mix(in srgb, var(--wt-surface) 80%, transparent); }
+@container spotify-player (width >= 640px) and (height >= 180px) {
+  .home-spotify-body { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-content: start; }
+  .home-spotify-main, .home-spotify-device-row, .home-spotify-status, .home-spotify-up-next, .home-spotify-feedback { grid-column: 1 / -1; }
+  .home-spotify-shortcuts { align-items: center; }
+  .home-spotify-shortcuts button { flex-direction: column; min-width: 80px !important; }
+}
+@container spotify-player (width < 460px) {
+  .home-spotify-main { flex-direction: column; align-items: stretch; }
+  .home-spotify-transport { justify-content: center; }
+  .home-spotify-device-row { flex-direction: column; align-items: stretch; }
+  .home-spotify-volume { justify-content: center; }
+  .home-spotify-refresh { align-self: center; }
+  .home-spotify-shortcuts { gap: 4px; }
+  .home-spotify-shortcuts button { padding: 6px; flex-direction: column; font-size: 12px; }
+}
+@container spotify-player (height < 180px) {
+  .home-spotify-body { gap: 4px; }
+  .home-spotify-main { flex-direction: row; }
+  .home-spotify-art { width: 48px; height: 48px; border-radius: 10px; }
+  .home-spotify-copy small, .home-spotify-progress, .home-spotify-device-row, .home-spotify-status, .home-spotify-up-next { display: none !important; }
+  .home-spotify-copy strong { font-size: 17px; }
+  .home-spotify-copy > span { font-size: 12px; }
+  .home-spotify-shortcuts button { flex-direction: row; padding: 4px; }
+}
+@container spotify-player (width < 240px) and (height >= 180px) {
+  .home-spotify-transport, .home-spotify-shortcuts, .home-spotify-volume { flex-wrap: wrap; }
+  .home-spotify-art { width: 48px; height: 48px; }
+}
+@container spotify-player (width < 160px) and (height < 180px) {
+  .home-spotify-transport, .home-spotify-shortcuts { display: none; }
+}
+@container spotify-player (height < 105px) and (width >= 600px) {
+  .home-spotify-body { flex-direction: row; align-items: center; gap: 12px; }
+  .home-spotify-main { flex: 1; min-width: 0; }
+  .home-spotify-shortcuts button span { display: none; }
+  .home-spotify-feedback { position: absolute; inset: auto 0 0; }
+}
+@container spotify-player (height < 180px) and (width < 460px) {
+  .home-spotify-art, .home-spotify-skip { display: none; }
+}
+@container spotify-player (height < 105px) and (width < 600px) {
+  .home-spotify-shortcuts { display: none; }
+  .home-spotify-main { flex: 1; }
+}

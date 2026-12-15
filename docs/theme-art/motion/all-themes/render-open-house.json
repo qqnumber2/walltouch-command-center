@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "themeId": "open-house",
+  "relativePath": "open-house/cinematic-loop-v1.mp4",
+  "sha256": "0396372d662d0fb8027d4f7c5836d8654e9b4454be21a76426d36a18922ada6f",
+  "bytes": 1958665,
+  "width": 900,
+  "height": 1600,
+  "durationSeconds": 12,
+  "fps": 24,
+  "codec": "h264",
+  "audio": false,
+  "sourceRelativePath": "open-house/gallery-environment.webp",
+  "sourceSha256": "a7b8289905ceea5cf1fad406144b521637a1e8d230b0bad878a62117266b7d95",
+  "generationMethod": "Existing theme artwork with local GSAP/WebGL/Playwright/FFmpeg render"
+}

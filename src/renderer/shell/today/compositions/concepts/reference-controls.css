@@ -1,0 +1,40 @@
+.reference-calendar { display: flex; flex-direction: column; min-height: 0; }
+.reference-calendar-heading { display: flex; align-items: center; justify-content: space-between; gap: 2cqw; }
+.reference-calendar-heading h2 { margin: 0; font: inherit; }
+.reference-calendar-heading > button { display: inline-flex; align-items: center; gap: 1.5cqw; font-size: 1.4cqw; letter-spacing: .08em; }
+.reference-calendar-heading > button svg { width: 2cqw; height: 2cqw; }
+.reference-calendar-events { min-height: 0; overflow-y: auto; overscroll-behavior-y: auto; scrollbar-width: none; }
+.reference-calendar-events::-webkit-scrollbar { display: none; }
+.reference-event { display: grid; grid-template-columns: 24% minmax(0, 1fr); align-items: center; width: 100%; min-height: 7cqw; gap: 2.5cqw; padding: 1cqw 0; text-align: left; }
+.reference-event-time { font: 400 2.2cqw/1.3 "WallTouch Manrope", sans-serif; white-space: nowrap; }
+.reference-event-copy { display: flex; flex-direction: column; min-width: 0; gap: .4cqw; }
+.reference-event-copy strong { font: inherit; font-size: 2.5cqw; font-weight: 400; overflow-wrap: anywhere; }
+.reference-event-copy small { font: 400 1.75cqw/1.3 "WallTouch Manrope", sans-serif; opacity: .8; }
+.reference-calendar-empty { width: 100%; display: flex; flex-direction: column; gap: .8cqw; padding: 1.5cqw 0; text-align: left; }
+.reference-calendar-empty strong { font-size: 2.3cqw; font-weight: 400; }
+.reference-calendar-empty small { font-size: 1.6cqw; opacity: .8; }
+.reference-calendar-week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.reference-calendar-week button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .8cqw; min-width: 0; font-size: 1.6cqw; }
+.reference-week-dot { width: .8cqw; height: .8cqw; border-radius: 50%; background: currentColor; opacity: .35; }
+.reference-week-dot[data-has-events="true"] { opacity: 1; }
+.reference-calendar-plan,.reference-calendar-add { display: flex; align-items: center; justify-content: center; gap: 1.5cqw; }
+.reference-dial { position: relative; display: block; width: 100%; aspect-ratio: 1; touch-action: none; }
+.reference-dial input[type="range"] { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: grab; touch-action: none; margin: 0; z-index: 2; }
+.reference-dial:focus-within { outline: 2px solid currentColor; outline-offset: .5cqw; border-radius: 50%; }
+.reference-dial-face { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.reference-dial-center { position: absolute; inset: 27% 18% 15%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.5cqw; pointer-events: none; }
+.reference-dial-center > svg { width: 5cqw; height: 5cqw; stroke-width: 1.4; }
+.reference-dial-center > output { font: 400 4.7cqw/1 "WallTouch Manrope", sans-serif; }
+.reference-dial-voltage .reference-dial-face { overflow: visible; filter: drop-shadow(0 0 .8cqw #40dcff88); }
+.reference-dial-playhouse { border-radius: 50%; background: #de6044; box-shadow: inset .4cqw .4cqw .6cqw #ffbc87, inset -.5cqw -.7cqw 1cqw #7b241b88, .4cqw .6cqw .8cqw #35201566; }
+.reference-dial-playhouse .reference-dial-pointer { position: absolute; left: 47%; top: 12%; height: 27%; width: 6%; border-radius: 100px; background: #fff1cc; transform-origin: 50% 141%; transform: rotate(var(--dial-angle)); box-shadow: 1px 2px 2px #66281988; }
+.purpose-theme .concept-media[data-reference-instrument] .concept-media-progress { position: absolute; left: 16cqw; top: 73%; width: 34%; display: flex; flex-direction: column; gap: .4cqw; padding: 0; }
+.purpose-theme .concept-media[data-reference-instrument] .concept-media-progress progress { height: .45cqw; width: 100%; accent-color: var(--concept-accent); }
+.purpose-theme .concept-media[data-reference-instrument] .concept-media-progress small { font-size: 1.25cqw; }
+.purpose-theme .concept-media[data-reference-instrument] .concept-media-open { align-self: stretch; padding-bottom: 2.5cqw; }
+.purpose-theme .concept-media[data-reference-instrument="voltage"] .concept-volume { display: none; }
+.purpose-voltage .voltage-reference-lighting .concept-lighting { grid-template-columns: 58% 42%; }
+.purpose-voltage .voltage-reference-lighting .concept-room-control { inset: 0 auto auto -1%; width: 55%; height: 100%; padding: 0; border: 0; border-radius: 0; box-shadow: none; justify-content: start; }
+.purpose-voltage .voltage-reference-lighting .concept-room-control > label { width: 100%; display: block; }
+.purpose-voltage .voltage-reference-lighting .concept-room-control select { position: absolute; left: 13%; bottom: 11%; width: 74%; z-index: 3; background: transparent; appearance: none; color: #a9def1; font-size: 1.65cqw; }
+.purpose-voltage .voltage-reference-lighting .concept-room-control > small { position: absolute; bottom: -1%; width: 100%; }

@@ -1,0 +1,29 @@
+{
+  "device": {
+    "id": "desktop-device",
+    "is_active": true,
+    "is_private_session": false,
+    "is_restricted": false,
+    "name": "Kitchen PC",
+    "type": "Computer",
+    "volume_percent": 42,
+    "supports_volume": true
+  },
+  "repeat_state": "off",
+  "shuffle_state": false,
+  "is_playing": true,
+  "progress_ms": 61500,
+  "timestamp": 1788350400000,
+  "actions": { "disallows": { "skipping_prev": true } },
+  "item": {
+    "type": "track",
+    "id": "4uLU6hMCjMI75M1A2tKUQC",
+    "uri": "spotify:track:4uLU6hMCjMI75M1A2tKUQC",
+    "name": "Never Gonna Give You Up",
+    "duration_ms": 213000,
+    "artists": [{ "name": "Rick Astley" }],
+    "album": {
+      "images": [{ "url": "https://i.scdn.co/image/ab67616d0000b273one", "height": 640, "width": 640 }]
+    }
+  }
+}

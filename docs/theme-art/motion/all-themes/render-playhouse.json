@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "themeId": "playhouse",
+  "relativePath": "playhouse/cinematic-loop-v1.mp4",
+  "sha256": "95840fad7d84009b6751fe52dac257e710af9b66382a6967f4d209ab0a3c733c",
+  "bytes": 963273,
+  "width": 900,
+  "height": 1600,
+  "durationSeconds": 12,
+  "fps": 24,
+  "codec": "h264",
+  "audio": false,
+  "sourceRelativePath": "playhouse/scene-master.webp",
+  "sourceSha256": "2ca7ffa01e33feb9c29ce8e8ed1108210fb7241c96586e7110121226a6b616b4",
+  "generationMethod": "Existing theme artwork with local GSAP/WebGL/Playwright/FFmpeg render"
+}

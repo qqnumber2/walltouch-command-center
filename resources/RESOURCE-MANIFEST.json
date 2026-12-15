@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "pokemon-guide/guide-assets/basculegion-m.png",
+      "bytes": 142322,
+      "mediaType": "image/png",
+      "sha256": "52d42b194bb8421c4a14f4cbcdae5ab323380d2374f60844ffc2838a9d5e73cb"
+    },
+    {
+      "path": "pokemon-guide/guide-assets/garchomp.png",
+      "bytes": 152831,
+      "mediaType": "image/png",
+      "sha256": "c9122fe26666487f152bc299ce73257141d5e762d486ac49867c97b19342980f"
+    },
+    {
+      "path": "pokemon-guide/guide-assets/kingambit.png",
+      "bytes": 124566,
+      "mediaType": "image/png",
+      "sha256": "6b5ba19f7c1c880ecb95bf692444949bc93af0d5128be80932ef9a9043f10455"
+    },
+    {
+      "path": "pokemon-guide/guide-assets/mega-charizard-y.png",
+      "bytes": 152506,
+      "mediaType": "image/png",
+      "sha256": "c22b1f5d692e7ce241a2784ab4816ad362140e266173968c4facc7d310e84d13"
+    },
+    {
+      "path": "pokemon-guide/guide-assets/sneasler.png",
+      "bytes": 107384,
+      "mediaType": "image/png",
+      "sha256": "5668b45d33b097e8caef5f6bd53dec924486095d63a8f63f349c2b86bc39cf84"
+    },
+    {
+      "path": "pokemon-guide/guide-assets/whimsicott.png",
+      "bytes": 170856,
+      "mediaType": "image/png",
+      "sha256": "1d6c01ad624a6e7ca2095331d49280e1eb0facbb5228513da08101d3de98f3e0"
+    },
+    {
+      "path": "pokemon-guide/source/index.html",
+      "bytes": 31957,
+      "mediaType": "text/html; charset=utf-8",
+      "sha256": "748dc6a8a1b306e39f1e75a1a78ebe08764960dd861b112f46efb1d2cc35c120"
+    },
+    {
+      "path": "provisioning/walltouch-provision.ps1",
+      "bytes": 6584,
+      "mediaType": "text/plain; charset=utf-8",
+      "sha256": "b69c2bde5a7b65eb5701af3c433b436460323d521d7e6e9d715f9d96ed77a88e"
+    },
+    {
+      "path": "traffic-lab/app/assets/index-BtVrbqHw.css",
+      "bytes": 53270,
+      "mediaType": "text/css; charset=utf-8",
+      "sha256": "cc388dd228cf7f52017da36d0dfea41752626105ea670ea81b353ca0fd65e002"
+    },
+    {
+      "path": "traffic-lab/app/assets/index-D6n_aUow.js",
+      "bytes": 340251,
+      "mediaType": "text/javascript; charset=utf-8",
+      "sha256": "961764e9fca6fc058c0e0cff86ba9e34933c109e5da9cefa9c6eb212ccd13a29"
+    },
+    {
+      "path": "traffic-lab/app/assets/simulationWorker-8CBvjI2l.js",
+      "bytes": 91857,
+      "mediaType": "text/javascript; charset=utf-8",
+      "sha256": "0a7ee6155a3cc8020ef6b9a4ecc6eae4408c753dead0ede7d6094c38e31f7cf2"
+    },
+    {
+      "path": "traffic-lab/app/favicon.svg",
+      "bytes": 292,
+      "mediaType": "image/svg+xml",
+      "sha256": "9df696716ac73c8fc1b45c54006a43acd3f1c8d2fa21cee1823b2338122a6de7"
+    },
+    {
+      "path": "traffic-lab/app/index.html",
+      "bytes": 617,
+      "mediaType": "text/html; charset=utf-8",
+      "sha256": "401b0947b027b08b783ad5ff3f0d731d21e1d3e736bb6d73cf3f6ade920a26b4"
+    },
+    {
+      "path": "traffic-lab/traffic-lab-manifest.json",
+      "bytes": 1088,
+      "mediaType": "application/json; charset=utf-8",
+      "sha256": "790eda38e3d9f1dab71fb636f9f79f277f55b6b4643bf19d1b41a3cdbfa4e16c"
+    },
+    {
+      "path": "tv-cast/WallTouch.TvCast.exe",
+      "bytes": 26112,
+      "mediaType": "application/vnd.microsoft.portable-executable",
+      "sha256": "d6c7dc17a69183d598f1b31c07b468878df3519233c7d839998bc03afc236d7b"
+    },
+    {
+      "path": "tv-cast/manifest.json",
+      "bytes": 195,
+      "mediaType": "application/json; charset=utf-8",
+      "sha256": "35a0db266928a36a4a6e201fdaaf642bb47ef5ee8f477a6dcb44028004d55e16"
+    },
+    {
+      "path": "voice/assistant.py",
+      "bytes": 24918,
+      "mediaType": "text/x-python; charset=utf-8",
+      "sha256": "fe4f7276cdec283506f8ee03c3632e3ea85e0593df5aa6515b0895f9e149ec6b"
+    },
+    {
+      "path": "voice/capture.cs",
+      "bytes": 4233,
+      "mediaType": "text/plain; charset=utf-8",
+      "sha256": "6103748a4ef8263ae3c5ceb61a4b5b47908668531658702a29a8bbf3e7212123"
+    },
+    {
+      "path": "voice/en_US-ryan-high.onnx.json",
+      "bytes": 4167,
+      "mediaType": "application/json; charset=utf-8",
+      "sha256": "1d98c463fd52159d880cf504079c972dbc53f705060df1b7e586cb0532e8e271"
+    },
+    {
+      "path": "voice/install_enhanced.py",
+      "bytes": 3992,
+      "mediaType": "text/x-python; charset=utf-8",
+      "sha256": "0180cff3c628faf19ec06abb3ffdf138cf63cb51f7d4887ee5a27c2e9755de3e"
+    },
+    {
+      "path": "voice/kokoro_voice.py",
+      "bytes": 3758,
+      "mediaType": "text/x-python; charset=utf-8",
+      "sha256": "480c94965524209440cf617c518b53fd9a0897b75ad5bdf5e33f230ac9ba4e46"
+    },
+    {
+      "path": "voice/runtime-manifest.json",
+      "bytes": 17195,
+      "mediaType": "application/json; charset=utf-8",
+      "sha256": "5bf80abaf0a67c4e0790de1860353dc5d017a43871f64d384b133c4cf64df523"
+    },
+    {
+      "path": "voice/ryan-attribution.json",
+      "bytes": 402,
+      "mediaType": "application/json; charset=utf-8",
+      "sha256": "4a4c53a916cb6bb3d3b067b46f36f5a2d18f635a0601c01206124618133bb62e"
+    },
+    {
+      "path": "voice/voice.ps1",
+      "bytes": 5925,
+      "mediaType": "text/plain; charset=utf-8",
+      "sha256": "acef49c4ca51679bd47afbd79533e3d15257ff81d62191ce380f7725894bd162"
+    }
+  ]
+}

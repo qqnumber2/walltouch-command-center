@@ -1,0 +1,42 @@
+/* Hide only scrollbar chrome. Overflow, touch panning, wheels and keyboard
+   scrolling remain native, including inside sheets and form controls. */
+* {
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+
+*::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+/* The card supplies a bounded viewport even when its contents are taller than
+   its saved size. The page remains the next native scroll owner at the edge. */
+.home-widgets-host .home-widget-card .home-widget-content {
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior-y: auto;
+  touch-action: pan-y;
+}
+
+.home-widgets-host .home-widget-card .today-dense-rows {
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior-y: auto;
+  touch-action: pan-y;
+}
+
+.home-widgets-host :is(.home-calendar-day-events, .home-tasks-rows) {
+  overscroll-behavior-y: auto;
+  touch-action: pan-y;
+}
+
+/* Openable modules put a button behind their content. Scroll areas must be
+   hit-testable so a swipe in a row gap begins inside that area's scroll chain.
+   During editing the existing inert content and manipulation overlay own input. */
+.home-widgets-host:not([data-home-editing="true"]) :is(.today-dense-rows, .home-calendar-grid-view, .home-calendar-day-events, .home-tasks-rows) {
+  pointer-events: auto;
+}

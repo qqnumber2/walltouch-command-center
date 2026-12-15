@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "source": "native/display-watch/WallTouch.DisplayWatch.cs",
+  "sourceSha256": "d45ca6bf6e09e5e37aa4534e37a293c5f585f7580f0de8e118c29e8176086901",
+  "executable": "WallTouch.DisplayWatch.exe",
+  "executableSha256": "cac57edbf808c2af5af77a62ab3f0d45ca33b7851b2b880b9b5b615571e49b91",
+  "compiler": "C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\csc.exe",
+  "compilerArguments": [
+    "/target:winexe",
+    "/optimize+",
+    "/platform:x64"
+  ],
+  "deterministicNormalization": "coff-timestamp-zero-and-mvid-source-sha256-v1",
+  "protocolVersion": 1
+}

@@ -1,0 +1,77 @@
+/* Wall-size reading scale. Each composition keeps its own typefaces, colors,
+   geometry and artwork. Both Gallery variants already have a wall-size scale. */
+/* Narrow finance columns need a separate holdings row at either screen size. */
+.today-composition :is(.forge-portfolio, .wildheart-portfolio) {
+  grid-template-columns: minmax(0, 1fr) minmax(72px, max-content);
+}
+.today-composition :is(.forge-portfolio, .wildheart-portfolio) .today-module-open { grid-column: 2; grid-row: 1; }
+.today-composition :is(.forge-portfolio, .wildheart-portfolio) .today-portfolio-holdings { grid-column: 1 / -1; grid-row: 2; }
+
+@media (min-width: 1000px) and (min-height: 1400px) {
+  .today-composition:not(.gallery-dashboard) {
+    font-size: clamp(24px, 1.9vw, 30px);
+  }
+
+  .today-composition:not(.gallery-dashboard) .today-entry-copy {
+    gap: 0.4rem;
+  }
+
+  .today-composition:not(.gallery-dashboard) .today-entry-copy strong {
+    font-size: clamp(26px, 2vw, 32px);
+    line-height: 1.35;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .today-composition:not(.gallery-dashboard) .today-entry-copy small {
+    font-size: clamp(22px, 1.6vw, 26px);
+    line-height: 1.4;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .today-composition:not(.gallery-dashboard) .today-module-heading {
+    font-size: clamp(24px, 1.9vw, 30px);
+  }
+
+  .today-composition:not(.gallery-dashboard) :is(.today-compact-state, .today-recipe-image-state, .today-weather-freshness, .today-portfolio-context) {
+    font-size: 22px;
+    line-height: 1.4;
+    flex-wrap: wrap;
+  }
+
+  .today-composition:not(.gallery-dashboard) :is(.today-weather-label, .today-weather-range, .today-weather-location) {
+    font-size: clamp(24px, 1.9vw, 30px);
+    line-height: 1.4;
+  }
+
+  .today-composition:not(.gallery-dashboard) .today-hero-date {
+    font-size: clamp(28px, 2.25vw, 36px);
+    line-height: 1.35;
+  }
+
+  .today-composition:not(.gallery-dashboard) :is(.today-portfolio-copy > span, .today-portfolio-copy small, .today-weather-unavailable, .today-photo-action span) {
+    font-size: 22px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+
+  .prism-daybook .prism-horizon-label,
+  .prism-daybook .prism-month-label { font-size: 22px; }
+  .prism-daybook .prism-month-grid { font-size: 22px; }
+
+  /* Finance modules are also read from across the room, including Gallery.
+     Keep numeric groups intact and let narrow compositions grow vertically. */
+  .today-composition .today-portfolio-holdings > div {
+    font-size: 22px;
+    line-height: 1.35;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+  }
+  .today-composition .today-portfolio-holdings :is(strong, span, small) { white-space: nowrap; }
+  .today-composition .today-portfolio-holdings small { font-size: 18px; }
+  .today-composition .today-portfolio-visual figcaption { font-size: 20px; line-height: 1.35; }
+  .today-composition .today-portfolio-visual small,
+  .today-composition .today-portfolio-allocation-legend { font-size: 18px; line-height: 1.35; }
+  .today-composition .today-portfolio-visual .portfolio-sparkline { height: 112px; }
+}

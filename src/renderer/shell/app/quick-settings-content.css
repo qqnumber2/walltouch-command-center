@@ -1,0 +1,68 @@
+.quick-settings-sheet[open] {
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  scrollbar-gutter: stable;
+}
+
+.quick-settings-sheet .quick-monitor-blackout {
+  display: flex; align-items: center; gap: 18px; width: 100%; min-height: 88px;
+  margin-top: 22px; padding: 16px 20px; text-align: left;
+  background: var(--wt-primary, #8ed7ff); color: var(--wt-onPrimary, #10252f);
+}
+.quick-monitor-blackout > svg { width: 32px; height: 32px; flex: none; }
+.quick-monitor-blackout > span { display: grid; gap: 4px; }
+.quick-monitor-blackout strong { font-size: 21px; font-weight: 600; }
+.quick-monitor-blackout small { font-size: 16px; }
+
+.quick-settings-sheet .quick-settings-media {
+  margin: 0 0 22px;
+  padding: 16px;
+  border: 1px solid var(--wt-border, #78909c);
+  border-radius: 18px;
+}
+
+.quick-settings-sheet .quick-settings-media h3 { margin: 0 0 12px; }
+.quick-settings-sheet .quick-settings-media > p { margin: 0; line-height: 1.5; }
+
+.quick-settings-sheet[open] .quick-settings-media .today-spotify-mini {
+  position: relative;
+  inset: auto;
+  width: 100%;
+  margin: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.quick-settings-sheet .today-spotify-open {
+  background: transparent;
+  border: 0;
+  padding: 4px 10px 12px 0;
+}
+
+.quick-settings-sheet .today-spotify-toggle {
+  align-self: start;
+  background: var(--wt-primary, #8ed7ff);
+  color: var(--wt-onPrimary, #10252f);
+}
+
+.quick-settings-sheet .today-spotify-toggle:disabled { opacity: .6; }
+
+@media (max-width: 480px) {
+  .quick-settings-sheet .quick-settings-media { padding: 12px; }
+  .quick-settings-sheet .today-spotify-open { grid-template-columns: minmax(0, 1fr); }
+  .quick-settings-sheet .today-spotify-open > img,
+  .quick-settings-sheet .today-spotify-artwork-placeholder { display: none; }
+  .quick-settings-sheet .today-spotify-progress { left: 0; }
+}
+
+.screen-brightness-label { display: flex; justify-content: space-between; gap: 20px; }
+#screen-brightness { width: 100%; min-height: 52px; touch-action: pan-x; accent-color: var(--accent, #70d8eb); }
+body::after, dialog:not(.screen-blackout)::after, .wt-touch-keyboard[popover]::after { content: ""; position: fixed; inset: 0; background: #000; opacity: var(--screen-dim-opacity, 0); pointer-events: none; z-index: 2147483646; }
+dialog.screen-blackout { position: fixed !important; inset: 0 !important; margin: 0 !important; padding: 0 !important; border: 0 !important; border-radius: 0 !important; width: 100vw !important; height: 100vh !important; max-width: none !important; max-height: none !important; background: #000 !important; box-shadow: none !important; outline: none !important; cursor: none; }
+dialog.screen-blackout::backdrop { background: #000 !important; }
+dialog.screen-blackout, dialog.screen-blackout::backdrop { forced-color-adjust: none; }
+html[data-walltouch-blackout="true"] *, html[data-walltouch-blackout="true"] *::before, html[data-walltouch-blackout="true"] *::after { animation-play-state: paused !important; }

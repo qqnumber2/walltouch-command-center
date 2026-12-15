@@ -1,0 +1,211 @@
+/* These are the authored themes' clock materials, independent of grid shape.
+   Query both dimensions so a short, wide widget cannot crop its time/date. */
+.home-themed-clock {
+  --home-clock-family: "WallTouch Manrope", sans-serif;
+  --home-clock-weight: 400;
+  --home-clock-ink: currentColor;
+  --home-clock-muted: color-mix(in srgb, currentColor 78%, transparent);
+  --home-clock-accent: var(--wt-secondary);
+  position: relative;
+  display: grid;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  container-type: size;
+  color: var(--home-clock-ink);
+}
+.home-themed-clock-face { position: relative; isolation: isolate; min-width: 0; box-sizing: border-box; width: 100%; }
+.home-themed-clock .today-module.today-hero-clock { position: relative; height: auto; padding: 0; margin: 0; border: 0; background: transparent; }
+.home-themed-clock .home-themed-clock-nameplate {
+  margin: 0 0 clamp(8px, 4cqh, 20px);
+  color: var(--home-clock-accent);
+  font-family: var(--widget-body-family, "WallTouch Manrope", sans-serif);
+  font-size: clamp(11px, min(3.2cqw, 5cqh), 17px);
+  line-height: 1.4;
+  letter-spacing: .23em;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+.home-themed-clock .today-hero-clock .today-hero-period { display: none; }
+.home-themed-clock .today-module.today-hero-clock time {
+  display: block;
+  color: var(--home-clock-ink);
+  font-family: var(--home-clock-family);
+  font-size: clamp(32px, min(26cqw, 52cqh), 208px);
+  font-weight: var(--home-clock-weight);
+  line-height: 1.05;
+  letter-spacing: -.055em;
+  white-space: nowrap;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.home-themed-clock .today-hero-clock .today-clock-day-period { font-family: inherit; font-size: .27em; font-weight: 500; letter-spacing: 0; }
+.home-themed-clock .today-hero-clock:not(.concept-clock) .today-hero-date {
+  margin: clamp(8px, 3cqh, 16px) 0 0;
+  color: var(--home-clock-muted);
+  font-size: clamp(12px, min(3.8cqw, 6.5cqh), 24px);
+  line-height: 1.5;
+  letter-spacing: .07em;
+  text-transform: none;
+  text-wrap: balance;
+}
+
+/* Canopy keeps the open, large serif clock and a restrained botanical accent. */
+.home-themed-clock:is([data-clock-theme="living-canopy"], [data-clock-theme="living-canopy-cinematic"], [data-clock-theme="aurora-falls-cinematic"]) {
+  --home-clock-family: "WallTouch Cormorant Garamond", Georgia, serif;
+  --home-clock-weight: 420;
+  --home-clock-ink: var(--wt-title, #f8faea);
+  --home-clock-muted: #e7ead7;
+  --home-clock-accent: #c7d995;
+  text-shadow: 0 2px 20px #102315b3;
+}
+.home-themed-clock:is([data-clock-theme="living-canopy"], [data-clock-theme="living-canopy-cinematic"], [data-clock-theme="aurora-falls-cinematic"]) .today-hero-clock time { font-size: clamp(38px, min(30cqw, 54cqh), 240px); line-height: 1.1; }
+.home-themed-clock:is([data-clock-theme="living-canopy"], [data-clock-theme="living-canopy-cinematic"], [data-clock-theme="aurora-falls-cinematic"]) .today-hero-date { text-transform: uppercase; letter-spacing: .16em; }
+.home-themed-clock:is([data-clock-theme="living-canopy"], [data-clock-theme="living-canopy-cinematic"], [data-clock-theme="aurora-falls-cinematic"]) .home-themed-clock-face::after { content: ""; display: block; width: 36px; height: 1px; margin-top: clamp(10px, 5cqh, 26px); background: #d5cc86a8; }
+.home-themed-clock[data-clock-theme="aurora-falls-cinematic"] { --home-clock-accent: #bfece0; --home-clock-muted: #e3f1e9; }
+
+/* Gallery's condensed numerals sit directly in its warm photographic light. */
+.home-themed-clock:is([data-clock-theme="open-house"], [data-clock-theme="gallery-two"]) { --home-clock-family: "WallTouch Barlow Condensed", sans-serif; --home-clock-ink: #fff9ed; --home-clock-muted: #e8dfd1; text-shadow: 0 2px 16px #1a100bbf; }
+.home-themed-clock:is([data-clock-theme="open-house"], [data-clock-theme="gallery-two"]) .today-hero-clock time { font-size: clamp(38px, min(32cqw, 60cqh), 224px); letter-spacing: -.025em; }
+.home-themed-clock:is([data-clock-theme="open-house"], [data-clock-theme="gallery-two"]) .today-hero-date { font-weight: 500; text-transform: uppercase; letter-spacing: .045em; }
+.home-themed-clock[data-clock-theme="gallery-two"] { --home-clock-weight: 200; }
+.home-themed-clock[data-clock-theme="gallery-two"] .today-hero-date { font-weight: 400; }
+
+/* Prism uses dark editorial ink and its coral-to-violet daybook rule. */
+.home-themed-clock[data-clock-theme="colorful"] { --home-clock-family: "WallTouch Inter", sans-serif; --home-clock-weight: 600; --home-clock-ink: #43256b; --home-clock-muted: #685b7c; text-shadow: none; }
+.home-themed-clock[data-clock-theme="colorful"] .today-hero-clock time { letter-spacing: -.045em; }
+.home-themed-clock[data-clock-theme="colorful"] .home-themed-clock-face::after { content: ""; display: block; width: min(45%, 160px); height: 3px; margin-top: clamp(10px, 5cqh, 26px); border-radius: 2px; background: linear-gradient(90deg, #da827b, #9d80c3); }
+.home-themed-clock[data-clock-theme="colorful"] .today-hero-date { font-weight: 500; letter-spacing: .02em; }
+
+/* The technical themes retain different instrument accents and numeral weight. */
+.home-themed-clock:is([data-clock-theme="techno"], [data-clock-theme="signal-lattice"], [data-clock-theme="deep-sea"]) { --home-clock-family: "WallTouch Space Grotesk", sans-serif; }
+.home-themed-clock[data-clock-theme="techno"] { --home-clock-ink: #e8f9f5; --home-clock-muted: #aec6c6; --home-clock-accent: #adf266; }
+.home-themed-clock[data-clock-theme="techno"] .home-themed-clock-face { padding-left: clamp(12px, 3cqw, 24px); border-left: 2px solid #adf2669c; }
+.home-themed-clock[data-clock-theme="techno"] .home-themed-clock-face::before { content: ""; position: absolute; top: 0; left: -2px; width: 28px; height: 2px; background: #adf266; box-shadow: 0 0 12px #adf26640; }
+.home-themed-clock[data-clock-theme="techno"] .today-hero-clock time { letter-spacing: -.065em; }
+.home-themed-clock[data-clock-theme="signal-lattice"] { --home-clock-weight: 300; --home-clock-ink: #e8f6f6; --home-clock-muted: #a8c2c7; --home-clock-accent: #a6e4ed; }
+.home-themed-clock[data-clock-theme="signal-lattice"] .home-themed-clock-face { padding-left: clamp(14px, 4cqw, 28px); border-left: 1px solid #82d6df70; }
+.home-themed-clock[data-clock-theme="signal-lattice"] .home-themed-clock-face::before { content: ""; position: absolute; left: -5px; top: 8px; width: 7px; height: 7px; border: 1px solid #bceded; border-radius: 50%; background: #5ac7d5; box-shadow: 0 0 12px #5ac7d566; }
+.home-themed-clock[data-clock-theme="signal-lattice"] .today-hero-clock time { letter-spacing: -.06em; }
+.home-themed-clock[data-clock-theme="deep-space"] { --home-clock-weight: 320; --home-clock-ink: #f5fbff; --home-clock-muted: #c2d4e3; text-shadow: 0 2px 18px #000814b8; }
+.home-themed-clock[data-clock-theme="deep-space"] .home-themed-clock-face { padding-block: clamp(10px, 4cqh, 24px); border-block: 1px solid #aadaff38; }
+.home-themed-clock[data-clock-theme="deep-space"] .home-themed-clock-face::before { content: ""; position: absolute; left: 0; top: -2px; width: 28px; height: 3px; background: #b4e4f3ad; box-shadow: 0 0 12px #6cd2ef50; }
+.home-themed-clock[data-clock-theme="deep-sea"] { --home-clock-ink: #e9f8ff; --home-clock-muted: #aed0de; --home-clock-accent: #9bdeef; }
+.home-themed-clock[data-clock-theme="deep-sea"] .home-themed-clock-face { padding: clamp(12px, min(4cqw, 5cqh), 28px); border-bottom: 1px solid #87d2eb61; border-radius: 38% 38% 0 0; background: radial-gradient(ellipse at 50% 0, #69c8e61a, #0115210a 75%); }
+.home-themed-clock[data-clock-theme="deep-sea"] .today-hero-clock time { letter-spacing: -.075em; }
+
+/* Bathysphere reproduces its authored brass rim, teal glass, and side rivets.
+   The diameter follows the smaller widget dimension; widening never ovalizes it. */
+.home-themed-clock[data-clock-theme="bathysphere"] { --home-clock-family: "WallTouch Barlow Condensed", sans-serif; --home-clock-ink: #edf3df; --home-clock-muted: #accdc9; --home-clock-accent: #e0c58b; }
+.home-themed-clock[data-clock-theme="bathysphere"] .bathysphere-clock-porthole {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  justify-self: center;
+  width: min(94cqw, 94cqh, 420px);
+  height: min(94cqw, 94cqh, 420px);
+  max-width: none;
+  aspect-ratio: 1;
+  padding: clamp(16px, 8cqmin, 38px);
+  border: 5px solid #ccad6fa6;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at 35% 25%, #33787b4d, #01191d57);
+  box-shadow: 0 0 0 5px #07282b4d, 0 0 0 6px #debf8052, inset 0 0 0 8px #06252947, inset 0 0 0 9px #debf8052, 0 12px 30px #00141938;
+  backdrop-filter: blur(10px);
+  text-align: center;
+  container-type: inline-size;
+  container-name: home-clock-porthole;
+}
+.home-themed-clock[data-clock-theme="bathysphere"] .bathysphere-clock-porthole::before,
+.home-themed-clock[data-clock-theme="bathysphere"] .bathysphere-clock-porthole::after { content: ""; position: absolute; top: 50%; left: -6px; width: 7px; height: 7px; border-radius: 50%; background: #e0c58b; box-shadow: inset 1px 1px 1px #0006; }
+.home-themed-clock[data-clock-theme="bathysphere"] .bathysphere-clock-porthole::after { left: auto; right: -6px; }
+.home-themed-clock[data-clock-theme="bathysphere"] .home-themed-clock-nameplate { margin: 0 0 4cqw; font-size: clamp(10px, 5.2cqw, 17px); letter-spacing: .2em; }
+.home-themed-clock[data-clock-theme="bathysphere"] .today-hero-clock { width: 100%; }
+.home-themed-clock[data-clock-theme="bathysphere"] .today-hero-clock time { font-size: clamp(28px, 34cqw, 128px); line-height: 1; letter-spacing: -.025em; }
+.home-themed-clock[data-clock-theme="bathysphere"] .today-hero-clock .today-hero-date { margin: 4cqw 0 0; font-size: clamp(11px, 7.2cqw, 24px); letter-spacing: 0; line-height: 1.4; }
+/* At the smallest diameter the decorative nameplate wraps and consumes the
+   date's clearance from the rim. Give that space to the live time and date. */
+@container home-clock-porthole (max-width: 150px) {
+  .home-themed-clock[data-clock-theme="bathysphere"] .home-themed-clock-nameplate { display: none; }
+}
+
+/* Skykeep's ivory serif and carved gold corners, Wildheart's organic clearing,
+   and the archive's gilded ledger each retain their own silhouette. */
+.home-themed-clock:is([data-clock-theme="fantasy"], [data-clock-theme="nature"], [data-clock-theme="moonlit-archive"]) { --home-clock-family: "WallTouch Cormorant Garamond", Georgia, serif; }
+.home-themed-clock[data-clock-theme="fantasy"] { --home-clock-ink: #fffdf4; --home-clock-muted: #e8f1ffc7; }
+.home-themed-clock[data-clock-theme="fantasy"] .home-themed-clock-face { padding: clamp(12px, min(4cqw, 5cqh), 28px); }
+.home-themed-clock[data-clock-theme="fantasy"] .home-themed-clock-face::before,
+.home-themed-clock[data-clock-theme="fantasy"] .home-themed-clock-face::after { content: ""; position: absolute; width: 24px; height: 24px; border-color: #e9ca8280; border-style: solid; }
+.home-themed-clock[data-clock-theme="fantasy"] .home-themed-clock-face::before { top: 0; left: 0; border-width: 1px 0 0 1px; }
+.home-themed-clock[data-clock-theme="fantasy"] .home-themed-clock-face::after { bottom: 0; right: 0; border-width: 0 1px 1px 0; }
+.home-themed-clock[data-clock-theme="fantasy"] .today-hero-clock time { letter-spacing: -.06em; }
+.home-themed-clock[data-clock-theme="nature"] { --home-clock-ink: #f2f5df; --home-clock-muted: #e0e8d2; --home-clock-accent: #d7e9a8; text-shadow: 0 2px 24px #102119; }
+.home-themed-clock[data-clock-theme="nature"] .home-themed-clock-face { padding: clamp(12px, min(4cqw, 5cqh), 28px); border-radius: 38px 12px 38px 12px; border-bottom: 1px solid #e0f5c633; background: radial-gradient(ellipse at 0 100%, #0d27183d, transparent 75%); }
+.home-themed-clock[data-clock-theme="moonlit-archive"] { --home-clock-ink: #fff3c7; --home-clock-muted: #dbcfea; --home-clock-accent: #edc862; text-shadow: 0 2px 18px #08041ccc; }
+.home-themed-clock[data-clock-theme="moonlit-archive"] .home-themed-clock-face { padding-block: clamp(8px, 3cqh, 20px); border-bottom: 3px double #ecc86270; }
+.home-themed-clock[data-clock-theme="moonlit-archive"] .today-hero-date { font-family: "WallTouch Cormorant Garamond", Georgia, serif; font-size: clamp(16px, min(4.5cqw, 7cqh), 28px); letter-spacing: .02em; }
+
+/* Movable concept clocks carry a crop of the approved, text-free scene.
+   The fixed crop aspect ratio scales against BOTH widget dimensions; the
+   live ink remains a separate child and the material never stretches. */
+.home-concept-clock { justify-items: center; overflow: hidden; }
+.home-concept-clock-scene {
+  position: relative;
+  isolation: isolate;
+  flex: none;
+  max-width: 100%;
+  max-height: 100%;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+.home-concept-clock-ink { position: absolute; min-width: 0; min-height: 0; }
+.home-concept-clock[data-clock-theme="solstice"] .home-concept-clock-scene {
+  width: min(100cqw, 197.18cqh, 700px);
+  aspect-ratio: 700 / 355;
+  background-image: url("../../assets/themes/solstice/scene-master.png");
+  background-size: 135.5714% 467.0423%;
+  background-position: 52.2088% 4.6048%;
+}
+.home-concept-clock[data-clock-theme="solstice"] .home-concept-clock-ink {
+  left: 20%; top: 48%; width: 60%; height: 43%;
+}
+.home-concept-clock[data-clock-theme="orbital"] .home-concept-clock-scene {
+  width: min(100cqw, 103.57cqh, 580px);
+  aspect-ratio: 580 / 560;
+  border-radius: 50%;
+  background-image: url("../../assets/themes/orbital/scene-master.png");
+  background-size: 163.6207% 296.0714%;
+  background-position: 50.1355% 1.8198%;
+}
+.home-concept-clock[data-clock-theme="orbital"] .home-concept-clock-ink {
+  left: 14%; top: 30%; width: 72%; height: 35%;
+}
+.home-concept-clock[data-clock-theme="studio"] .home-concept-clock-scene {
+  width: min(100cqw, 187.92cqh, 600px);
+  aspect-ratio: 498 / 265;
+  background-image: url("../../assets/themes/studio/scene-master.png");
+  background-size: 197.992% 602.2642%;
+  background-position: 10.2459% 10.5184%;
+}
+.home-concept-clock[data-clock-theme="studio"] .home-concept-clock-ink {
+  left: 1.2%; top: 3%; width: 97.2%; height: 95.3%;
+}
+
+.home-purpose-clock { display: grid; place-items: center; container-type: size; }
+.home-purpose-clock .purpose-clock { width: 100%; height: 100%; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.home-purpose-clock .purpose-clock-time { font-size: clamp(30px, min(23cqw, 34cqh), 132px); }
+.home-purpose-clock .purpose-clock-date { font-size: clamp(12px, min(3.6cqw, 7cqh), 20px); white-space: normal; }
+.home-purpose-clock[data-clock-theme="voltage"] { color: #dcfaff; text-shadow: 0 0 20px #2cbaff66; }
+.home-purpose-clock[data-clock-theme="stillwater"] { color: #f4f0df; font-family: "WallTouch Cormorant Garamond", Georgia, serif; }
+.home-purpose-clock[data-clock-theme="playhouse"] .purpose-analog { position: relative; inset: auto; width: min(76cqw, 66cqh, 280px); height: min(76cqw, 66cqh, 280px); aspect-ratio: 1; flex: 0 0 auto; container-type: size; border: 5px solid #e8c18a; border-radius: 50%; background: #253e55; box-shadow: 0 3px 7px #152a3440; }
+.home-purpose-clock[data-clock-theme="playhouse"] .purpose-clock-time { position: static; margin-top: 6px; font-size: clamp(16px, min(5cqw, 8cqh), 28px); color: #21354b; }
+.home-purpose-clock[data-clock-theme="playhouse"] .purpose-clock-date { position: static; width: 100%; color: #21354b; text-align: center; }
+@media (forced-colors: active) {
+  .home-concept-clock .home-concept-clock-scene { background: Canvas; outline: 1px solid CanvasText; }
+  .home-themed-clock[data-clock-theme] { --home-clock-ink: CanvasText; --home-clock-muted: CanvasText; --home-clock-accent: CanvasText; text-shadow: none; }
+  .home-themed-clock[data-clock-theme] .home-themed-clock-face { color: CanvasText; background: Canvas; border-color: CanvasText; box-shadow: none; backdrop-filter: none; }
+  .home-themed-clock[data-clock-theme] .home-themed-clock-face::before,
+  .home-themed-clock[data-clock-theme] .home-themed-clock-face::after { background: CanvasText; border-color: CanvasText; box-shadow: none; }
+}
