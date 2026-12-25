@@ -18,6 +18,8 @@ const conceptDockIcons: Record<ConceptThemeId, Record<typeof dockModules[number]
   edition: { today: House, remote: Tv, media: Music, "home-control": SlidersHorizontal, board: Clipboard, apps: LayoutGrid },
   spellbound: { today: House, remote: Tv, media: Music, "home-control": SlidersHorizontal, board: Clipboard, apps: LayoutGrid },
   mixtape: { today: House, remote: Tv, media: Music, "home-control": SlidersHorizontal, board: Clipboard, apps: LayoutGrid },
+  velvet: { today: House, remote: Tv, media: Music, "home-control": SlidersHorizontal, board: Clipboard, apps: LayoutGrid },
+  nightcap: { today: House, remote: Tv, media: Music, "home-control": SlidersHorizontal, board: Clipboard, apps: LayoutGrid },
   jarvis: { today: House, remote: Tv, media: Music, "home-control": SlidersHorizontal, board: Clipboard, apps: LayoutGrid },
   patchwork: { today: House, remote: Tv, media: Music, "home-control": SlidersHorizontal, board: Clipboard, apps: LayoutGrid },
   solstice: { today: House, remote: Tv, media: Music, "home-control": Sun, board: ClipboardList, apps: LayoutGrid },

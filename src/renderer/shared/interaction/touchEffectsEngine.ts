@@ -1,17 +1,27 @@
-export type TouchEffectsMode = "off" | "subtle" | "lightning";
+import type { WallTouchSettings } from "../../../shared/contracts";
+import { paintPenTrail, penTrailLifetimeMs } from "./penTrails";
+
+export type TouchEffectsMode = NonNullable<WallTouchSettings["touchEffects"]>;
 export interface TouchEffectPoint { readonly x: number; readonly y: number; readonly at: number; }
-export interface TouchEffectFrame { readonly points: readonly TouchEffectPoint[]; readonly pulses: readonly TouchEffectPoint[]; }
+export interface TrailPoint extends TouchEffectPoint { readonly distance: number; }
+export interface TouchEffectFrame { readonly points: readonly TrailPoint[]; readonly pulses: readonly TouchEffectPoint[]; }
 export const touchEffectLifetimeMs = 300;
 
 /** Ephemeral bounded geometry only: no timers, input ownership, IPC or storage. */
 export class TouchEffectsEngine {
-  private points: TouchEffectPoint[] = [];
+  private points: TrailPoint[] = [];
   private pulses: TouchEffectPoint[] = [];
+  private readonly lifetime: number;
+
+  constructor(mode: TouchEffectsMode = "off") {
+    this.lifetime = mode === "ink" || mode === "silver" ? penTrailLifetimeMs : touchEffectLifetimeMs;
+  }
 
   addPoint(x: number, y: number, at: number): void {
     const previous = this.points.at(-1);
-    if (![x, y, at].every(Number.isFinite) || at < 0 || previous && (at < previous.at || Math.hypot(x - previous.x, y - previous.y) < 2)) return;
-    this.points.push({ x, y, at });
+    const step = previous ? Math.hypot(x - previous.x, y - previous.y) : 0;
+    if (![x, y, at].every(Number.isFinite) || at < 0 || previous && (at < previous.at || step < 2)) return;
+    this.points.push({ x, y, at, distance: previous && step <= 180 ? previous.distance + step : 0 });
     if (this.points.length > 64) this.points.shift();
   }
 
@@ -22,8 +32,8 @@ export class TouchEffectsEngine {
   }
 
   sample(now: number): TouchEffectFrame {
-    this.points = this.points.filter(point => now >= point.at && now - point.at < touchEffectLifetimeMs);
-    this.pulses = this.pulses.filter(point => now >= point.at && now - point.at < touchEffectLifetimeMs);
+    this.points = this.points.filter(point => now >= point.at && now - point.at < this.lifetime);
+    this.pulses = this.pulses.filter(point => now >= point.at && now - point.at < this.lifetime);
     return { points: this.points, pulses: this.pulses };
   }
 
@@ -31,8 +41,10 @@ export class TouchEffectsEngine {
 }
 
 export function paintTouchEffects(context: CanvasRenderingContext2D, frame: TouchEffectFrame, now: number, mode: TouchEffectsMode): void {
+  if (mode === "off") return;
   context.lineCap = "round";
   context.lineJoin = "round";
+  if (mode === "ink" || mode === "silver") return paintPenTrail(context, frame, now, mode);
   if (mode === "lightning") {
     for (let index = 1; index < frame.points.length; index++) {
       const a = frame.points[index - 1], b = frame.points[index];

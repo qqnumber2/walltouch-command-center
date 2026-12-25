@@ -1,0 +1,134 @@
+/* All coordinates follow the 1440 × 2560 still life. The art and its touch
+   targets always scale together, including when the page needs to scroll. */
+.home-widgets-host .today-composition.nightcap-home {
+  --nc-gold:#ffda92;
+  --nc-rule:#c9a46380;
+  --nc-serif:"WallTouch Cormorant Garamond",Georgia,serif;
+  display:block; position:relative; isolation:isolate; container-type:inline-size;
+  width:100%; max-width:none; height:auto; aspect-ratio:9/16; min-height:max(100dvh,1070px);
+  overflow:clip; margin:0; padding:0!important; box-sizing:border-box;
+  background:#180e06 url("../../../../assets/themes/nightcap/scene-master.webp") center/100% 100% no-repeat;
+  color:#fff2db; font:clamp(15px,1.8vw,30px)/1.25 "WallTouch Inter",sans-serif;
+}
+.nightcap-home :where(button,select) { color:inherit; font:inherit; background:none; border:0; padding:0; }
+.nightcap-home :focus-visible { outline:3px solid var(--nc-gold); outline-offset:2px; }
+.nc-bar { position:absolute; inset:0 0 71%; }
+.nc-bar::before { content:""; position:absolute; inset:0 20%; background:radial-gradient(ellipse 48% 43% at 38% 26%,#0b0b0aef,#0c090384 63%,transparent),linear-gradient(transparent 75%,#080605c9 89%,#080503b3); }
+.nc-effects,.nc-effects > * { position:absolute; pointer-events:none; }
+.nc-effects { inset:0; overflow:hidden; }
+.nc-glass { inset:0 20%; overflow:hidden; border-radius:30% 30% 0 0 / 40% 40% 0 0; }
+.nc-glass i { position:absolute; top:-9%; width:1.5px; height:8%; border-radius:100%; background:linear-gradient(transparent,#ffe6b455 95%,#fff6e599); animation:nc-rain linear infinite; }
+.nc-river { inset:83% 21% 1%; background:repeating-linear-gradient(174deg,transparent 0 5px,#ffc76c80 6px,transparent 7px 13px); mask-image:repeating-linear-gradient(90deg,transparent 0 4%,#000 6%,transparent 9% 14%); animation:nc-wave 2.8s ease-in-out infinite alternate; }
+.nc-lamp { left:0; top:1%; width:17%; height:55%; background:radial-gradient(ellipse,#fff9c6bb,transparent 68%); animation:nc-glow 4.7s ease-in-out infinite alternate; }
+.nc-lamp.nc-right { left:83%; animation-delay:-3s; }
+.nc-glint { left:6%; top:65%; width:4cqw; height:4cqw; background:radial-gradient(ellipse 8% 50%,#fffbe0,transparent),radial-gradient(ellipse 50% 8%,#fffbe0,transparent); animation:nc-glint 8s infinite; }
+@keyframes nc-rain { 0% { opacity:0; transform:translateY(0); } 12%,75% { opacity:.82; } 100% { transform:translateY(1400%); opacity:0; } }
+@keyframes nc-wave { from { transform:scaleX(.96) translateY(-3%);opacity:.26; } to { transform:scaleX(1.04) translateY(4%);opacity:.95; } }
+@keyframes nc-glow { from { opacity:.08; } to { opacity:.95; } }
+@keyframes nc-glint { 0%,66%,85%,100% { opacity:0; transform:scale(.2) rotate(-20deg); } 73% { opacity:1; transform:scale(1) rotate(18deg); } }
+.nc-lettering { position:absolute; inset:8% 39% auto 24%; text-align:center; text-shadow:0 2px 6px #000,0 0 12px #160c02; }
+.nc-lettering h1 { margin:0; display:flex; align-items:center; justify-content:center; gap:.7cqw; text-transform:uppercase; font:600 1.9cqw/1.4 var(--nc-serif); letter-spacing:.3em; color:var(--nc-gold); }
+.nc-lettering h1 svg { width:2.1cqw; height:2.1cqw; stroke-width:1.25; }
+.nc-lettering time { display:block; font:400 10.3cqw/1.09 Georgia,serif; letter-spacing:-.055em; color:#fff1d5; }
+.nc-lettering time small { font:500 2.2cqw/1 var(--nc-serif); margin-left:.65cqw; letter-spacing:.05em; color:var(--nc-gold); }
+.nc-date { font:600 2.25cqw/1.3 var(--nc-serif); }
+.nc-bar .nc-weather { position:absolute; inset:81% 20% 0; display:flex; flex-direction:column; align-items:center; justify-content:center; text-shadow:0 2px 6px black,0 0 12px black; font:600 3.5cqw/1.12 var(--nc-serif); color:#fff3d5; }
+.nc-weather em { font-size:.8em; font-style:normal; }
+.nc-weather small { font:400 1.65cqw/1.5 "WallTouch Inter",sans-serif; color:#ffdfa2; }
+.nc-weather>* { max-width:96%; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; }
+.nc-bar .nc-sconce { position:absolute; top:11%; width:17%; height:48%; display:flex; justify-content:center; align-items:flex-end; padding-bottom:.35cqw; text-transform:uppercase; letter-spacing:.15em; font-size:clamp(11px,1.55cqw,24px); color:#ffe5a9; text-shadow:0 1px 4px black; }
+.nc-sconce.nc-right { right:0; }
+.nc-sconce.nc-left { left:0; }
+.nc-light { position:absolute; z-index:7; left:19%; right:19%; top:21%; padding:3cqw 2cqw 1.5cqw; border:3px double #d1aa67; background:#101a12fa; color:#ffedcf; box-shadow:0 8px 40px #0008; }
+.nc-light .nc-close { position:absolute; right:0; top:0; width:48px; height:48px; z-index:1; }
+
+/* The record, glass face, knobs and tuning scale are separate touch zones. */
+.nc-music { position:absolute; inset:32% 0 55%; }
+.nc-music .nc-vinyl { position:absolute; inset:6% 70% 8% 3%; border-radius:50%; overflow:hidden; }
+.nightcap-home[data-record="playing"] .nc-vinyl span { display:block; position:absolute; inset:0; background:repeating-conic-gradient(transparent 0deg 34deg,#f7ce793d 44deg,transparent 53deg 90deg); mask-image:radial-gradient(ellipse,transparent 5%,black 12% 60%,transparent 70%); animation:nc-spin 5s linear infinite; }
+@keyframes nc-spin { to { transform:rotate(360deg); } }
+.nc-music .concept-media { display:contents; }
+.nc-music .concept-media-open { position:absolute; inset:7% 3% 57% 36%; text-align:center; display:grid; justify-items:center; color:#ffe7ac; }
+.nc-music .concept-media-open :is(img,.concept-album-empty) { display:none; }
+.nc-music .concept-media-open>span:last-child { width:100%; gap:.3cqw; }
+.nc-music .concept-media-open strong { font:600 3.55cqw/1.12 var(--nc-serif); white-space:nowrap; text-overflow:ellipsis; overflow:hidden; }
+.nc-music .concept-media-open small { display:block; font-size:max(12px,1.7cqw); opacity:1; white-space:nowrap; text-overflow:ellipsis; color:#edc187; }
+.nc-links { position:absolute; inset:44% 3% 32% 36%; display:flex; justify-content:space-evenly; color:#ffda92; font-size:max(12px,1.72cqw); }
+.nc-links button { flex:1; white-space:nowrap; letter-spacing:.02em; }
+.nc-links button+button { border-left:1px solid #e0bc6d66; border-radius:0; }
+.nc-music .concept-transport { display:contents; }
+.nc-music .concept-transport button { position:absolute; top:85%; transform:translate(-50%,-50%); display:grid; place-items:center; width:max(48px,7cqw); min-width:0; height:31%; min-height:40px; color:#271200; border:0; box-shadow:none; background:none; }
+.nc-music .concept-transport button:first-child { left:85.9%; }
+.nc-music .concept-transport .concept-play { left:39.75%; }
+.nc-music .concept-transport button:last-child { left:93.6%; }
+.nc-music .concept-transport button svg { color:#311a07; width:max(16px,2.25cqw); height:auto; fill:currentColor; filter:drop-shadow(0 1px 1px #fff3b2); }
+.nc-music .concept-volume { position:absolute; inset:72% 20% 2% 45%; display:flex; align-items:center; width:auto; margin:0; }
+.nc-music .concept-volume svg { position:absolute; left:0; color:#ffe1a3; width:2cqw; filter:drop-shadow(0 1px 2px #000); }
+.nc-music .concept-volume input { appearance:none; width:100%; min-width:0; margin:0; height:100%; background:transparent; }
+.nc-music .concept-volume input::-webkit-slider-thumb { appearance:none; width:5px; height:max(22px,3cqw); border:1px solid #fff6b2; border-radius:3px; background:#bf330b; box-shadow:0 0 5px #160602; }
+
+.home-widgets-host .nightcap-home :is(.nc-music,.nc-diary,.nc-bar) button:not(.nc-light *) { min-height:0!important; min-width:0!important; padding:0; background:transparent; box-shadow:none; }
+.nightcap-home .nc-account { position:absolute; inset:84.2% 75% 6% 0; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:.3cqw; color:#ffdf9d; text-shadow:0 1px 4px #000; isolation:isolate; }
+.nc-account::before { content:""; position:absolute; z-index:-1; inset:0; background:radial-gradient(ellipse,#100902fc 25%,#170c02ce 53%,transparent 75%); }
+.nc-account span { display:flex; gap:.6cqw; align-items:center; font:600 max(16px,2.6cqw) var(--nc-serif); }
+.nc-account svg { width:1em; height:1em; }
+.nc-account strong,.nc-account small { font-weight:500; font-size:max(11px,1.55cqw); max-width:96%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; color:#fff2db; }
+.nc-pad { position:absolute; inset:73.25% 3.75% 6.4% 29%; }
+.portrait-shell[data-visual-theme="nightcap"][data-active-module="today"] .quick-settings-trigger { left:1.5vw; right:auto; top:1.25vw; transform:none; }
+.portrait-shell[data-interface-version="2"][data-visual-theme="nightcap"][data-active-module="today"] :is(.quick-settings-trigger__button,.home-edit-entry button) {
+  color:#ffe6b8; background:#110d09de; border:1px solid #c29757a3; border-radius:4px; min-height:48px!important; padding:.55vw 1.2vw; font-size:clamp(13px,1.35vw,24px); font-weight:400; box-shadow:none; }
+.portrait-shell[data-interface-version="2"][data-active-module][data-visual-theme="nightcap"] .portrait-dock-shell { color:#f7dfb6; background:linear-gradient(#110b03a1,#100a03ed); border:0; border-radius:0; box-shadow:none; }
+.portrait-shell[data-visual-theme="nightcap"] .dock-button[aria-current="page"] { color:#f3d092; background:#b4935321; border-bottom:2px solid #ddba77; border-radius:0; }
+.portrait-shell[data-visual-theme="nightcap"] .theme-route-backdrop { background:#071b17; }
+.portrait-shell[data-visual-theme="nightcap"] .theme-route-backdrop img { object-fit:cover; object-position:top; opacity:.7; }
+.portrait-shell[data-visual-theme="nightcap"] .theme-route-backdrop-tint { background:linear-gradient(#061511b0,#081e1bd4); }
+.home-widgets-host[data-widget-theme="nightcap"] .widget-home { background:linear-gradient(#04120ed4,#091e19ed),url("../../../../assets/themes/nightcap/scene-master.webp") top center/100% auto no-repeat,#08201a; }
+
+@media(max-width:1000px) {
+  .nc-pad { bottom:max(7%,125px); }
+  .nightcap-home .nc-account { bottom:110px; top:83%; }
+  .nc-pad .studio-home-board__toolbar { margin-bottom:16px; }
+  .nc-pad .studio-home-board__toolbar>button span { position:absolute; clip-path:inset(50%); }
+  .nc-diary { left:10%; right:10%; }
+  .nc-task button:first-child { width:34px; }
+  .nc-light { left:8%; right:8%; top:29%; padding-top:44px; }
+  .nc-lettering { top:17%; }
+  .nc-weather small { font-size:2.2cqw; }
+  .nc-date { font-size:2.65cqw; }
+  .nc-lettering h1 { font-size:2.4cqw; }
+}
+@media(max-width:650px) {
+  .home-widgets-host .today-composition.nightcap-home { min-height:1230px; }
+  .nc-lettering { top:20%; }
+  .nc-lettering h1 { font-size:3cqw; }
+  .nc-date { font-size:3.2cqw; }
+  .nc-bar .nc-weather { font-size:5.3cqw; }
+  .nc-weather small { font-size:3cqw; }
+  .nc-music .concept-media-open strong { font-size:4.6cqw; }
+  .nc-music .concept-transport button { width:8cqw; }
+  .nc-links button { font-size:11px; }
+  .nc-sconce.nc-left,.nc-sconce.nc-right { letter-spacing:0; }
+  .nc-light { left:2%; right:2%; }
+  .nc-diary { left:9%; right:9%; }
+  .nc-diary>section { overflow:hidden; }
+  .nc-task:nth-child(n+6) { display:none; }
+  .nc-task { height:20%; }
+  .nc-links { left:35%; right:2.5%; }
+  .nc-pad .studio-home-board__toolbar { flex-wrap:nowrap; padding:0; gap:0; }
+  .nc-pad .studio-home-board__toolbar button { min-width:0; width:9cqw; padding:0; }
+  .nc-pad .studio-home-board__pen { display:none; }
+  .nc-pad .studio-home-board__toolbar button svg { width:18px; }
+  .nc-pad .studio-home-board__inks span { width:18px; height:18px; }
+  .nc-pad .studio-home-board__note { padding:6px; gap:2px; }
+  .nc-account span svg { display:none; }
+  .nc-account strong,.nc-account small { font-size:10px; }
+}
+@media(prefers-reduced-motion:reduce),(forced-colors:active) {
+  .nc-effects { display:none; }
+  .nightcap-home[data-record] .nc-vinyl span { animation:none; }
+}
+@media(forced-colors:active) {
+  .home-widgets-host .today-composition.nightcap-home { background:Canvas; }
+  .nightcap-home button { border:1px solid ButtonText; }
+  .nc-vinyl::after { content:"Music"; }
+}

@@ -7,7 +7,7 @@ import { runtimeAssetUrls } from "./runtimeThemeAssetUrls.generated";
 export const installedRuntimeThemeIds = Object.freeze([
   "open-house", "gallery-two", "colorful", "techno", "deep-space", "deep-sea", "fantasy", "nature",
   "signal-lattice", "bathysphere", "moonlit-archive", "living-canopy", "living-canopy-cinematic", "aurora-falls-cinematic",
-  "solstice", "orbital", "studio", "voltage", "stillwater", "playhouse", "regatta", "rainwild", "edition", "spellbound", "mixtape", "patchwork", "jarvis"
+  "solstice", "orbital", "studio", "voltage", "stillwater", "playhouse", "regatta", "rainwild", "edition", "spellbound", "mixtape", "patchwork", "jarvis", "nightcap", "velvet"
 ] as const satisfies readonly VisualThemeId[]);
 
 function mapFromManifest(manifest: ThemeManifest): LocalThemeAssetMap {

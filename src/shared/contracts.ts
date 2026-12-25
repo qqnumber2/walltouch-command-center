@@ -311,7 +311,7 @@ const settingsV4Shape = {
   googleOAuthClientId: googleOAuthClientIdSchema,
   appsShelf: appsShelfPreferencesSchema.optional(),
   // Missing means Off; do not rewrite historical preferences just to add it.
-  touchEffects: z.enum(["off", "subtle", "lightning"]).optional()
+  touchEffects: z.enum(["off", "subtle", "lightning", "ink", "silver"]).optional()
 } as const;
 
 export const settingsV4Schema = z.strictObject(settingsV4Shape);

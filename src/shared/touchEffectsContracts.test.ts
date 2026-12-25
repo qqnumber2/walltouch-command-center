@@ -1,9 +1,9 @@
 import { defaultSettings, rendererSettingsPatchSchema, settingsSchema, settingsV3Schema } from "./contracts";
 
-it("accepts only the three optional touch effects modes without changing historical preferences", () => {
+it("accepts only the five optional touch effects modes without changing historical preferences", () => {
   expect(settingsSchema.parse(defaultSettings)).toEqual(defaultSettings);
   expect(settingsSchema.parse(defaultSettings)).not.toHaveProperty("touchEffects");
-  for (const touchEffects of ["off", "subtle", "lightning"]) {
+  for (const touchEffects of ["off", "subtle", "lightning", "ink", "silver"]) {
     expect(rendererSettingsPatchSchema.safeParse({ touchEffects }).success).toBe(true);
     expect(settingsSchema.parse({ ...defaultSettings, touchEffects })).toEqual({ ...defaultSettings, touchEffects });
   }

@@ -1,3 +1,5 @@
+import { VELVET_THEME_ART } from "./velvet-theme-art.mjs";
+import { NIGHTCAP_THEME_ART } from "./nightcap-theme-art.mjs";
 import { JARVIS_THEME_ART } from "./jarvis-theme-art.mjs";
 import { WORLD_THEME_ART } from './world-theme-art.mjs';
 import { open as nodeOpen, lstat as nodeLstat, realpath as nodeRealpath, readdir as nodeReaddir } from "node:fs/promises";
@@ -10,7 +12,7 @@ export const PRODUCTION_MANIFEST_PATH = "src/renderer/assets/themes/manifest.jso
 export const REGISTERED_THEME_IDS = Object.freeze([
   "open-house", "gallery-two", "colorful", "techno", "deep-space", "deep-sea", "fantasy", "nature",
   "signal-lattice", "bathysphere", "moonlit-archive", "living-canopy", "living-canopy-cinematic", "aurora-falls-cinematic",
-  "solstice", "orbital", "studio", "voltage", "stillwater", "playhouse", "regatta", "rainwild", "edition", "spellbound", "mixtape", "patchwork", "jarvis"
+  "solstice", "orbital", "studio", "voltage", "stillwater", "playhouse", "regatta", "rainwild", "edition", "spellbound", "mixtape", "patchwork", "jarvis", "nightcap", "velvet"
 ]);
 
 const ASSET_ROLES = new Set(["basePlate", "midground", "foreground", "frame", "fallback"]);
@@ -18,6 +20,8 @@ const ASSET_FORMATS = new Set(["webp", "avif", "png"]);
 // Exact generated source and optimized runtime bytes from the approved concept task.
 // Integrated qualification reviews are pending; these facts do not claim review approval.
 const CONCEPT_ART_AUTHORITY = Object.freeze({
+  velvet: { width: VELVET_THEME_ART.width, height: VELVET_THEME_ART.height },
+  nightcap: { width: NIGHTCAP_THEME_ART.width, height: NIGHTCAP_THEME_ART.height },
   jarvis: { width: 941, height: 1672 },
   ...Object.fromEntries(Object.entries(WORLD_THEME_ART).map(([id, value]) => [id, { width: value.asset.width, height: value.asset.height }])),
   "voltage": {
@@ -372,7 +376,11 @@ export function validateManifestDocument(candidate) {
     const expectedGenerationMethod = GENERATION_METHOD_BY_ASSET[authorityAsset.id] ?? GENERATION_METHOD_BY_THEME[authorityAsset.themeId];
     const clockAuthority = CONCEPT_CLOCK_ART_AUTHORITY[asset.id];
     const materialAuthority = CONCEPT_MATERIAL_ART_AUTHORITY[asset.id];
-    if (asset.themeId === "jarvis") {
+    if (asset.themeId === "velvet") {
+      if (Object.keys(VELVET_THEME_ART).some(key => JSON.stringify(VELVET_THEME_ART[key]) !== JSON.stringify(asset[key]))) fail(`${label} Velvet Hour artwork does not match its source record.`);
+    } else if (asset.themeId === "nightcap") {
+      if (Object.keys(NIGHTCAP_THEME_ART).some(key => JSON.stringify(NIGHTCAP_THEME_ART[key]) !== JSON.stringify(asset[key]))) fail(`${label} Nightcap artwork does not match its source record.`);
+    } else if (asset.themeId === "jarvis") {
       if (Object.keys(JARVIS_THEME_ART).some(key => JSON.stringify(JARVIS_THEME_ART[key]) !== JSON.stringify(asset[key]))) fail(`${label} selected-concept provenance does not match authority.`);
     } else if (WORLD_THEME_ART[asset.themeId]) {
       const expected = WORLD_THEME_ART[asset.themeId].asset;
@@ -496,6 +504,8 @@ const RETAINED_PACKAGES = Object.freeze({
   edition: { label: "Edition", basePlate: "edition-scene-master", midground: [], description: "approved scene master" },
   spellbound: { label: "Spellbound", basePlate: "spellbound-scene-master", midground: [], description: "approved scene master" },
   mixtape: { label: "Mixtape", basePlate: "mixtape-scene-master", midground: [], description: "approved scene master" },
+  velvet: { label: "Velvet Hour", basePlate: "velvet-scene-master", midground: [], description: "Velvet jazz club" },
+  nightcap: { label: "Nightcap", basePlate: "nightcap-scene-master", midground: [], description: "London speakeasy" },
   jarvis: { label: "JARVIS", basePlate: "jarvis-scene-master", midground: [], description: "selected Reactor Observatory concept" },
   patchwork: { label: "Patchwork", basePlate: "patchwork-scene-master", midground: [], description: "approved scene master" },
   voltage: { label: "Voltage", basePlate: "voltage-scene-master", midground: [], description: "approved scene master" },
@@ -537,6 +547,8 @@ const SCENE_RECIPE_CINEMATIC_CARDINALITY = Object.freeze({
   "scene-v1/spellbound": Object.freeze({}),
   "scene-v1/mixtape": Object.freeze({}),
   "scene-v1/patchwork": Object.freeze({}),
+  "scene-v1/velvet": Object.freeze({}),
+  "scene-v1/nightcap": Object.freeze({}),
   "scene-v1/jarvis": Object.freeze({})
 });
 

@@ -1,3 +1,5 @@
+import { velvetTodayComposition } from "./velvet/VelvetTodayComposition";
+import { nightcapTodayComposition } from "./nightcap/NightcapTodayComposition";
 import { jarvisTodayComposition } from "./jarvis/JarvisTodayComposition";
 import type { VisualThemeId } from "../../../../shared/themeContracts";
 import type { TodayCompositionDefinition } from "./TodayComposition";
@@ -40,5 +42,7 @@ export const todayCompositionRegistry = Object.freeze({
   stillwater: stillwaterTodayComposition,
   playhouse: playhouseTodayComposition,
   ...worldTodayCompositions,
-  jarvis: jarvisTodayComposition
+  jarvis: jarvisTodayComposition,
+  velvet: velvetTodayComposition,
+  nightcap: nightcapTodayComposition
 } satisfies Record<VisualThemeId, TodayCompositionDefinition>);

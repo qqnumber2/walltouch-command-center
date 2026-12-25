@@ -6,9 +6,20 @@ it("defaults missing feedback to Off without saving and explains it is visual", 
   const updates: unknown[] = [];
   render(<TouchEffectsSettings settings={defaultSettings} onUpdate={async patch => { updates.push(patch); }} />);
   expect(screen.getByRole("radio", { name: "Off" })).toBeChecked();
-  expect(screen.getByText(/visual feedback, not physical vibration/i)).toBeVisible();
+  expect(screen.getByText(/visual feedback follows your finger or pen/i)).toBeVisible();
   expect(screen.getByRole("region", { name: "Touch effects preview" })).toBeVisible();
   expect(updates).toEqual([]);
+});
+
+it.each([["Quill Ink", "ink"], ["Silver Dust", "silver"]])("previews and saves %s", async (label, mode) => {
+  const updates: unknown[] = [];
+  render(<TouchEffectsSettings settings={defaultSettings} onUpdate={async patch => { updates.push(patch); }} />);
+  const option = screen.getByRole("radio", { name: label });
+  fireEvent.click(option);
+  await waitFor(() => expect(option).toBeEnabled());
+  expect(option).toBeChecked();
+  expect(document.querySelector('[data-touch-effects-layer="preview"]')).toHaveAttribute("data-touch-effects-mode", mode);
+  expect(updates).toEqual([{ touchEffects: mode }]);
 });
 
 it("disables pending controls and retries only the failed touch preference", async () => {

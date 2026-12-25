@@ -27,6 +27,8 @@ export const displayFamilyByTheme = {
   edition: '"WallTouch Cormorant Garamond"',
   spellbound: '"WallTouch Cormorant Garamond"',
   mixtape: '"WallTouch Manrope"',
+  velvet: '"WallTouch Cormorant Garamond"',
+  nightcap: '"WallTouch Cormorant Garamond"',
   jarvis: '"WallTouch Space Grotesk"',
   patchwork: '"WallTouch Manrope"'
 } as const satisfies Record<VisualThemeId, string>;
@@ -113,7 +115,9 @@ const authoredRouteSurfaceDefinitions = [
   { themeId: "spellbound", identity: "spellbound-world", surfaceAlpha: 0.26, readingAlpha: 0.4, blurPx: 10, cornerFamily: "soft", displayFamily: displayFamilyByTheme.spellbound, bodyFamily: '"WallTouch Inter"', edge: "hairline", dock: "integrated", selection: "underline" },
   { themeId: "mixtape", identity: "mixtape-world", surfaceAlpha: 0.26, readingAlpha: 0.4, blurPx: 10, cornerFamily: "soft", displayFamily: displayFamilyByTheme.mixtape, bodyFamily: '"WallTouch Inter"', edge: "hairline", dock: "integrated", selection: "underline" },
   { themeId: "patchwork", identity: "patchwork-world", surfaceAlpha: 0.26, readingAlpha: 0.4, blurPx: 10, cornerFamily: "soft", displayFamily: displayFamilyByTheme.patchwork, bodyFamily: '"WallTouch Inter"', edge: "hairline", dock: "integrated", selection: "underline" },
-  { themeId: "jarvis", identity: "jarvis-console", surfaceAlpha: 0.28, readingAlpha: 0.42, blurPx: 18, cornerFamily: "orbital", displayFamily: displayFamilyByTheme.jarvis, bodyFamily: '"WallTouch Inter"', edge: "luminous", dock: "integrated", selection: "ring" }
+  { themeId: "jarvis", identity: "jarvis-console", surfaceAlpha: 0.28, readingAlpha: 0.42, blurPx: 18, cornerFamily: "orbital", displayFamily: displayFamilyByTheme.jarvis, bodyFamily: '"WallTouch Inter"', edge: "luminous", dock: "integrated", selection: "ring" },
+  { themeId: "nightcap", identity: "nightcap-lounge", surfaceAlpha: 0.26, readingAlpha: 0.4, blurPx: 10, cornerFamily: "archival", displayFamily: displayFamilyByTheme.nightcap, bodyFamily: '"WallTouch Inter"', edge: "hairline", dock: "integrated", selection: "underline" },
+  { themeId: "velvet", identity: "velvet-stage", surfaceAlpha: 0.26, readingAlpha: 0.4, blurPx: 10, cornerFamily: "archival", displayFamily: displayFamilyByTheme.velvet, bodyFamily: '"WallTouch Inter"', edge: "hairline", dock: "integrated", selection: "underline" },
 ] as const satisfies readonly RouteSurfaceDefinition[];
 
 export function parseRouteSurfaceDefinitions(candidate: unknown): readonly RouteSurfaceDefinition[] {

@@ -1,5 +1,5 @@
 import type { CSSProperties, JSX } from "react";
-import { AudioLines, Bot, CalendarDays, Camera, ChartNoAxesCombined, CheckCheck, Cherry, Cloud, Globe2, ListTodo, Mail, Monitor, Newspaper, Sparkles, TrafficCone, Utensils, type LucideIcon } from "lucide-react";
+import { AudioLines, Martini, Bot, CalendarDays, Camera, ChartNoAxesCombined, CheckCheck, Cherry, Cloud, Globe2, ListTodo, Mail, Monitor, Newspaper, Sparkles, TrafficCone, Utensils, type LucideIcon } from "lucide-react";
 import type { ApplicationCatalogSnapshot } from "../../../shared/contracts";
 
 type App = ApplicationCatalogSnapshot["applications"][number];
@@ -11,6 +11,7 @@ const designs: Record<string, IconDesign> = {
   chatgpt: { icon: Sparkles, color: "#087968" },
   "chatgpt-desktop": { icon: Bot, color: "#245e52" },
   "microsoft-edge": { icon: Globe2, color: "#0876a5" },
+  cocktails: { icon: Martini, color: "#162d40", ink: "#ffd688" },
   recipes: { icon: Utensils, color: "#a74b28" },
   photos: { icon: Camera, color: "#9552b5" },
   "onedrive-web": { icon: Cloud, color: "#096ac5" },

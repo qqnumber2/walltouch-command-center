@@ -30,6 +30,8 @@ export const todayCompositionIds = {
   edition: "edition-world",
   spellbound: "spellbound-world",
   mixtape: "mixtape-world",
+  velvet: "velvet-stage",
+  nightcap: "nightcap-lounge",
   jarvis: "jarvis-command-center",
   patchwork: "patchwork-world"
 } as const satisfies Record<VisualThemeId, string>;

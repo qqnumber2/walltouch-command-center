@@ -1,0 +1,7275 @@
+{
+  "summary": {
+    "poster": 69,
+    "additional": 11,
+    "recipes": 80,
+    "versions": 84,
+    "ingredientLabels": 92,
+    "glassTypes": 12,
+    "unmatchedLabels": 0,
+    "exactPrintMatchesVerified": 0
+  },
+  "names": [
+    {
+      "slot": "R01",
+      "id": "drink:gin-and-tonic",
+      "name": "Gin and Tonic",
+      "centerPermille": [
+        556,
+        348
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:gin-and-tonic",
+          "version": "Liquor.com",
+          "source": "https://www.liquor.com/recipes/gin-and-tonic/",
+          "glass": "Highball",
+          "parts": [
+            [
+              "Gin",
+              "2 fl oz"
+            ],
+            [
+              "Tonic",
+              "4 fl oz"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lime Slice",
+              "2 wheels"
+            ]
+          ],
+          "steps": [
+            "Fill the glass with ice cubes and pour in the gin.",
+            "Add chilled tonic and stir gently with a bar spoon. Tuck the lime wheels beside the ice."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R02",
+      "id": "drink:golden-dawn",
+      "name": "Golden Dawn",
+      "centerPermille": [
+        578,
+        352
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:golden-dawn",
+          "version": "Difford’s Guide",
+          "source": "https://www.diffordsguide.com/cocktails/recipe/873/golden-dawn",
+          "glass": "Martini",
+          "parts": [
+            [
+              "London Gin",
+              "0.75 fl oz"
+            ],
+            [
+              "Apple Brandy",
+              "1 fl oz"
+            ],
+            [
+              "Apricot Brandy",
+              "1 fl oz"
+            ],
+            [
+              "Orange Juice",
+              "1 fl oz"
+            ],
+            [
+              "Angostura Bitters",
+              "2 dashes"
+            ],
+            [
+              "Grenadine",
+              "1/12 fl oz"
+            ]
+          ],
+          "garnish": [
+            [
+              "Orange Peel",
+              "1 twist"
+            ]
+          ],
+          "steps": [
+            "Shake London dry gin, apple brandy, sweet apricot liqueur, orange juice and bitters with ice in a shaker.",
+            "Fine-strain into a chilled martini glass. Pour the grenadine slowly into the center so it sinks.",
+            "Finish with a twist of orange peel."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R03",
+      "id": "drink:orange-blossom",
+      "name": "Orange Blossom",
+      "centerPermille": [
+        603,
+        357
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:orange-blossom",
+          "version": "Liquor.com",
+          "source": "https://www.liquor.com/recipes/orange-blossom/",
+          "glass": "Cocktail",
+          "parts": [
+            [
+              "Gin",
+              "1 fl oz"
+            ],
+            [
+              "Sweet Vermouth",
+              "1 fl oz"
+            ],
+            [
+              "Orange Juice",
+              "1 fl oz"
+            ]
+          ],
+          "garnish": [
+            [
+              "Orange Wedge",
+              "1 wedge"
+            ]
+          ],
+          "steps": [
+            "Shake gin, sweet vermouth and freshly squeezed orange juice with ice in a shaker until cold.",
+            "Strain into a chilled cocktail glass and set the orange wedge on the rim."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R04",
+      "id": "drink:tom-collins",
+      "name": "Tom Collins",
+      "centerPermille": [
+        625,
+        363
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:tom-collins",
+          "version": "Liquor.com",
+          "source": "https://www.liquor.com/recipes/tom-collins-2/",
+          "glass": "Collins",
+          "parts": [
+            [
+              "London Gin",
+              "2 fl oz"
+            ],
+            [
+              "Lemon Juice",
+              "1 fl oz"
+            ],
+            [
+              "Simple Syrup",
+              "0.5 fl oz"
+            ],
+            [
+              "Club Soda",
+              "Top up"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lemon Slice",
+              "1 wheel"
+            ],
+            [
+              "Maraschino Cherry",
+              "1 cherry"
+            ]
+          ],
+          "steps": [
+            "Pour London dry gin, fresh lemon juice and syrup into the glass. Fill with ice cubes.",
+            "Top with club soda and stir with a bar spoon. Finish with a lemon wheel and cherry."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R05",
+      "id": "drink:pink-gin",
+      "name": "Pink Gin",
+      "centerPermille": [
+        650,
+        370
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:pink-gin",
+          "version": "Social and Cocktail",
+          "source": "https://www.socialandcocktail.co.uk/cocktails/pink-gin/",
+          "glass": "Martini",
+          "parts": [
+            [
+              "Gin",
+              "25 ml"
+            ],
+            [
+              "Angostura Bitters",
+              "3 dashes"
+            ]
+          ],
+          "garnish": [],
+          "steps": [
+            "Chill the gin and martini glass. Swirl the bitters around the inside of the glass.",
+            "Measure in the cold gin with a jigger and serve without ice."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R06",
+      "id": "drink:paradise",
+      "name": "Paradise",
+      "centerPermille": [
+        672,
+        379
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:paradise",
+          "version": "IBA",
+          "source": "https://iba-world.com/iba-cocktail/paradise/",
+          "glass": "Cocktail",
+          "parts": [
+            [
+              "Gin",
+              "30 ml"
+            ],
+            [
+              "Apricot Brandy",
+              "20 ml"
+            ],
+            [
+              "Orange Juice",
+              "15 ml"
+            ]
+          ],
+          "garnish": [],
+          "steps": [
+            "Pour gin, apricot brandy and fresh orange juice into a shaker filled with ice cubes.",
+            "Shake until cold and strain into a chilled cocktail glass."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R07",
+      "id": "drink:gin-buck",
+      "name": "Gin Buck",
+      "centerPermille": [
+        691,
+        389
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:gin-buck",
+          "version": "Liquor.com",
+          "source": "https://www.liquor.com/recipes/gin-buck/",
+          "glass": "Collins",
+          "parts": [
+            [
+              "Gin",
+              "1.5 fl oz"
+            ],
+            [
+              "Lemon Juice",
+              "0.5 fl oz"
+            ],
+            [
+              "Ginger Ale",
+              "Top up"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lemon Wedge",
+              "1 wedge"
+            ]
+          ],
+          "steps": [
+            "Fill the glass with ice and pour in the gin and fresh lemon juice.",
+            "Top with ginger ale, stir briefly with a bar spoon and garnish with a lemon wedge."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R08",
+      "id": "drink:salty-dog",
+      "name": "Salty Dog",
+      "centerPermille": [
+        713,
+        400
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:salty-dog",
+          "version": "Liquor.com",
+          "source": "https://www.liquor.com/recipes/salty-dog/",
+          "glass": "Highball",
+          "parts": [
+            [
+              "Gin",
+              "1.5 fl oz"
+            ],
+            [
+              "Grapefruit Juice",
+              "3 fl oz"
+            ],
+            [
+              "Salt",
+              "1 rim"
+            ]
+          ],
+          "garnish": [
+            [
+              "Grapefruit Slice",
+              "1 slice"
+            ]
+          ],
+          "steps": [
+            "Moisten the rim and dip it into a saucer of coarse salt. Fill the glass with ice cubes.",
+            "Pour in gin and freshly squeezed grapefruit juice. Stir gently with a bar spoon and add a grapefruit slice."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R09",
+      "id": "drink:gin-fizz",
+      "name": "Gin Fizz",
+      "centerPermille": [
+        728,
+        411
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:gin-fizz",
+          "version": "IBA",
+          "source": "https://iba-world.com/iba-cocktail/gin-fizz/",
+          "glass": "Highball",
+          "parts": [
+            [
+              "Gin",
+              "45 ml"
+            ],
+            [
+              "Lemon Juice",
+              "30 ml"
+            ],
+            [
+              "Simple Syrup",
+              "10 ml"
+            ],
+            [
+              "Club Soda",
+              "1 splash"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lemon Slice",
+              "1 slice"
+            ]
+          ],
+          "steps": [
+            "Shake gin, fresh lemon juice and syrup vigorously with ice in a shaker.",
+            "Strain into a narrow highball without ice. Add a splash of club soda and a lemon slice."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R10",
+      "id": "drink:gin-rickey",
+      "name": "Gin Rickey",
+      "centerPermille": [
+        744,
+        422
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:gin-rickey",
+          "glass": "Highball",
+          "version": "Conker Distillery",
+          "source": "https://www.conkerspirit.co.uk/blogs/cocktails/gin-rickey",
+          "parts": [
+            [
+              "Gin",
+              "50 ml"
+            ],
+            [
+              "Lime Juice",
+              "25 ml"
+            ],
+            [
+              "Simple Syrup",
+              "20 ml"
+            ],
+            [
+              "Club Soda",
+              "Top up"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lime Peel",
+              "1 strip"
+            ]
+          ],
+          "steps": [
+            "Shake dry gin, lime juice and syrup with ice in a shaker. Strain over fresh ice cubes.",
+            "Top with club soda. Stir briefly with a bar spoon and add the lime peel."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R11",
+      "id": "drink:bacardi",
+      "name": "Bacardi",
+      "centerPermille": [
+        756,
+        433
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:bacardi",
+          "version": "Social and Cocktail",
+          "source": "https://www.socialandcocktail.co.uk/cocktails/bacardi/",
+          "glass": "Cocktail",
+          "parts": [
+            [
+              "Light Rum",
+              "45 ml"
+            ],
+            [
+              "Lime Juice",
+              "20 ml"
+            ],
+            [
+              "Grenadine",
+              "5 ml"
+            ]
+          ],
+          "garnish": [],
+          "steps": [
+            "Measure Bacardí white rum, lime juice and grenadine into a shaker filled with ice.",
+            "Shake until chilled and strain into a cocktail glass."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R12",
+      "id": "drink:commodore",
+      "name": "Commodore",
+      "centerPermille": [
+        769,
+        444
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:commodore",
+          "version": "Social and Cocktail",
+          "source": "https://www.socialandcocktail.co.uk/cocktails/commodore/",
+          "glass": "Cocktail",
+          "parts": [
+            [
+              "Rum",
+              "50 ml"
+            ],
+            [
+              "Egg White",
+              "1 white"
+            ],
+            [
+              "Sugar",
+              "0.5 tsp"
+            ],
+            [
+              "Lemon Juice",
+              "1 dash"
+            ],
+            [
+              "Grenadine",
+              "1 dash"
+            ],
+            [
+              "Raspberry Syrup",
+              "1 dash"
+            ]
+          ],
+          "garnish": [],
+          "steps": [
+            "Combine rum, pasteurized egg white, sugar, lemon juice, grenadine and raspberry syrup in a shaker.",
+            "Fill with ice and shake hard until frothy. Strain into a chilled cocktail glass."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R13",
+      "id": "drink:abbey",
+      "name": "Abbey",
+      "centerPermille": [
+        781,
+        457
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:abbey",
+          "version": "Nathan Lee Bitters",
+          "source": "https://www.nathanleebitters.com/abbey-cocktail",
+          "glass": "Cocktail",
+          "parts": [
+            [
+              "Gin",
+              "1.5 fl oz"
+            ],
+            [
+              "Lillet Blanc",
+              "0.75 fl oz"
+            ],
+            [
+              "Orange Juice",
+              "0.75 fl oz"
+            ],
+            [
+              "Aromatic Bitters",
+              "0.25 tsp"
+            ]
+          ],
+          "garnish": [
+            [
+              "Maraschino Cherry",
+              "1 cherry"
+            ],
+            [
+              "Orange Peel",
+              "1 twist"
+            ]
+          ],
+          "steps": [
+            "Shake gin, Lillet Blanc, orange juice and aromatic bitters with ice in a shaker.",
+            "Strain into a cocktail glass. Drop in the cherry and twist orange peel over the drink."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R14",
+      "id": "drink:jersey-flashlight",
+      "name": "Jersey Flashlight",
+      "centerPermille": [
+        791,
+        468
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:jersey-flashlight",
+          "version": "No-flame adaptation",
+          "source": "https://www.socialandcocktail.co.uk/cocktails/jersey-flashlight/",
+          "glass": "Irish Coffee",
+          "parts": [
+            [
+              "Apple Whiskey",
+              "50 ml"
+            ],
+            [
+              "Angostura Bitters",
+              "1 dash"
+            ],
+            [
+              "Sugar",
+              "2 tbsp"
+            ],
+            [
+              "Hot Water",
+              "Top up"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lemon Peel",
+              "1 strip"
+            ]
+          ],
+          "steps": [
+            "Put sugar and bitters in a heatproof Irish coffee glass. Stir with a spoon and a little hot water until dissolved.",
+            "Add apple whiskey and top with hot water. Stir and finish with lemon peel. Serve warm without ice or flame."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R15",
+      "id": "drink:jersey",
+      "name": "Jersey",
+      "centerPermille": [
+        800,
+        479
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:jersey",
+          "version": "Social and Cocktail",
+          "source": "https://www.socialandcocktail.co.uk/cocktails/jersey-cocktail/",
+          "glass": "Old-Fashioned",
+          "parts": [
+            [
+              "Apple Whiskey",
+              "50 ml"
+            ],
+            [
+              "Simple Syrup",
+              "2 dashes"
+            ],
+            [
+              "Angostura Bitters",
+              "1 dash"
+            ]
+          ],
+          "garnish": [],
+          "steps": [
+            "Pour apple whiskey and syrup over ice cubes in the glass.",
+            "Add the bitters and stir with a bar spoon until chilled."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R16",
+      "id": "drink:sidecar",
+      "name": "Sidecar",
+      "centerPermille": [
+        806,
+        492
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:sidecar",
+          "version": "IBA",
+          "source": "https://iba-world.com/iba-cocktail/sidecar/",
+          "glass": "Cocktail",
+          "parts": [
+            [
+              "Cognac",
+              "50 ml"
+            ],
+            [
+              "Triple Sec",
+              "20 ml"
+            ],
+            [
+              "Lemon Juice",
+              "20 ml"
+            ]
+          ],
+          "garnish": [],
+          "steps": [
+            "Fill a shaker with ice and add Cognac, triple sec and fresh lemon juice.",
+            "Shake briskly until the tin is cold and strain into a chilled cocktail glass."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R17",
+      "id": "drink:old-fashioned",
+      "name": "Old-Fashioned",
+      "centerPermille": [
+        813,
+        503
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:old-fashioned",
+          "version": "Liquor.com",
+          "source": "https://www.liquor.com/recipes/bourbon-old-fashioned/",
+          "glass": "Old-Fashioned",
+          "parts": [
+            [
+              "Bourbon",
+              "2 fl oz"
+            ],
+            [
+              "Sugar",
+              "1 tsp"
+            ],
+            [
+              "Angostura Bitters",
+              "3 dashes"
+            ],
+            [
+              "Water",
+              "1 tsp"
+            ]
+          ],
+          "garnish": [
+            [
+              "Orange Peel",
+              "1 twist"
+            ]
+          ],
+          "steps": [
+            "Stir sugar, bitters and water with a bar spoon in a mixing glass until nearly dissolved.",
+            "Add ice cubes and bourbon. Stir until cold and strain over one large cube.",
+            "Twist the orange peel over the drink to release its oils, then drop it in."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R18",
+      "id": "drink:commodore-no-2",
+      "name": "Commodore No. 2",
+      "centerPermille": [
+        816,
+        514
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:commodore-no-2",
+          "version": "Difford’s Guide",
+          "source": "https://www.diffordsguide.com/cocktails/recipe/590/commodore-no-2",
+          "glass": "Coupe",
+          "parts": [
+            [
+              "Bourbon",
+              "5/6 fl oz"
+            ],
+            [
+              "Creme de Cacao",
+              "5/6 fl oz"
+            ],
+            [
+              "Lemon Juice",
+              "5/6 fl oz"
+            ],
+            [
+              "Grenadine",
+              "1/6 fl oz"
+            ]
+          ],
+          "garnish": [
+            [
+              "Maraschino Cherry",
+              "1 cherry"
+            ]
+          ],
+          "steps": [
+            "Fill a chilled coupe with crushed ice. Shake bourbon, white crème de cacao, fresh lemon juice and grenadine with ice cubes in a shaker.",
+            "Fine-strain over the crushed ice and top with a cherry."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R19",
+      "id": "drink:john-collins",
+      "name": "John Collins",
+      "centerPermille": [
+        819,
+        525
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:john-collins",
+          "version": "IBA",
+          "source": "https://iba-world.com/iba-cocktail/john-collins/",
+          "glass": "Highball",
+          "parts": [
+            [
+              "Gin",
+              "45 ml"
+            ],
+            [
+              "Lemon Juice",
+              "30 ml"
+            ],
+            [
+              "Simple Syrup",
+              "15 ml"
+            ],
+            [
+              "Club Soda",
+              "60 ml"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lemon Slice",
+              "1 slice"
+            ],
+            [
+              "Maraschino Cherry",
+              "1 cherry"
+            ]
+          ],
+          "steps": [
+            "Fill the glass with ice cubes. Pour in gin, fresh lemon juice and syrup.",
+            "Add club soda and stir gently with a bar spoon. Garnish with a lemon slice and a cherry."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R20",
+      "id": "drink:brown-university",
+      "name": "Brown University",
+      "centerPermille": [
+        822,
+        538
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:brown-university",
+          "version": "Social and Cocktail",
+          "source": "https://www.socialandcocktail.co.uk/cocktails/brown-university/",
+          "glass": "Cocktail",
+          "parts": [
+            [
+              "Bourbon",
+              "37.5 ml"
+            ],
+            [
+              "Dry Vermouth",
+              "37.5 ml"
+            ],
+            [
+              "Orange Bitters",
+              "2 dashes"
+            ]
+          ],
+          "garnish": [],
+          "steps": [
+            "Combine bourbon, dry vermouth and orange bitters in a shaker tin with ice cubes.",
+            "Stir with a bar spoon until chilled and strain into a cold cocktail glass."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R21",
+      "id": "drink:rosemary",
+      "name": "Rosemary",
+      "centerPermille": [
+        825,
+        549
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:rosemary",
+          "version": "Easy Cook Find",
+          "source": "https://www.easycookfind.com/recipe/the-rosemary-cocktail.html",
+          "glass": "Martini",
+          "parts": [
+            [
+              "Bourbon",
+              "2 fl oz"
+            ],
+            [
+              "Dry Vermouth",
+              "2 fl oz"
+            ],
+            [
+              "Angostura Bitters",
+              "2 dashes"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lemon Twist",
+              "1 twist"
+            ]
+          ],
+          "steps": [
+            "Add bourbon, dry vermouth and Angostura to an ice-filled shaker. Shake until the tin frosts.",
+            "Strain into a chilled martini glass and garnish with a lemon twist."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R22",
+      "id": "drink:horses-neck",
+      "name": "Horse’s Neck",
+      "centerPermille": [
+        828,
+        560
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:horses-neck",
+          "version": "IBA",
+          "source": "https://iba-world.com/iba-cocktail/horses-neck/",
+          "glass": "Highball",
+          "parts": [
+            [
+              "Cognac",
+              "40 ml"
+            ],
+            [
+              "Ginger Ale",
+              "120 ml"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lemon Peel",
+              "1 long spiral"
+            ]
+          ],
+          "steps": [
+            "Cut a continuous spiral of lemon peel with a peeler. Fill the glass with ice cubes.",
+            "Pour in Cognac and ginger ale. Stir gently with a bar spoon and drape the peel over the rim."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R23",
+      "id": "drink:mint-julep",
+      "name": "Mint Julep",
+      "centerPermille": [
+        828,
+        571
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:mint-julep",
+          "version": "IBA",
+          "source": "https://iba-world.com/iba-cocktail/mint-julep/",
+          "glass": "Julep Cup",
+          "parts": [
+            [
+              "Bourbon",
+              "60 ml"
+            ],
+            [
+              "Mint",
+              "4 sprigs"
+            ],
+            [
+              "Sugar",
+              "1 tsp"
+            ],
+            [
+              "Water",
+              "2 tsp"
+            ]
+          ],
+          "garnish": [
+            [
+              "Mint",
+              "1 sprig"
+            ]
+          ],
+          "steps": [
+            "Use a muddler to press the four mint sprigs gently with powdered sugar and water in a metal julep cup.",
+            "Pack with cracked ice and pour in bourbon. Stir with a bar spoon until the cup frosts.",
+            "Tuck a fresh mint sprig into the ice."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R24",
+      "id": "drink:creole",
+      "name": "Creole",
+      "centerPermille": [
+        825,
+        584
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:creole",
+          "version": "Schweppes",
+          "source": "https://www.schweppes.de/mixen/cocktails/creole",
+          "glass": "Cocktail",
+          "parts": [
+            [
+              "Bourbon",
+              "20 ml"
+            ],
+            [
+              "Sweet Vermouth",
+              "20 ml"
+            ],
+            [
+              "Benedictine",
+              "10 ml"
+            ]
+          ],
+          "garnish": [],
+          "steps": [
+            "Add bourbon, sweet red vermouth and Bénédictine to a mixing glass with ice cubes.",
+            "Stir with a bar spoon until cold and strain into a small cocktail glass."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R25",
+      "id": "drink:mojito",
+      "name": "Mojito",
+      "centerPermille": [
+        825,
+        595
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:mojito",
+          "version": "IBA",
+          "source": "https://iba-world.com/iba-cocktail/mojito/",
+          "glass": "Highball",
+          "parts": [
+            [
+              "Light Rum",
+              "45 ml"
+            ],
+            [
+              "Lime Juice",
+              "20 ml"
+            ],
+            [
+              "Mint",
+              "6 sprigs"
+            ],
+            [
+              "Sugar",
+              "2 tsp"
+            ],
+            [
+              "Club Soda",
+              "Top up"
+            ]
+          ],
+          "garnish": [
+            [
+              "Mint",
+              "1 sprig"
+            ],
+            [
+              "Lime Slice",
+              "1 slice"
+            ]
+          ],
+          "steps": [
+            "Lightly muddle the six mint sprigs with white cane sugar and fresh lime juice in the glass.",
+            "Add a splash of club soda, fill with ice and pour in white Cuban rum.",
+            "Top with more soda and stir gently with a bar spoon. Add fresh mint and a lime slice."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R26",
+      "id": "drink:cuba-libre",
+      "name": "Cuba Libre",
+      "centerPermille": [
+        825,
+        606
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:cuba-libre",
+          "version": "IBA",
+          "source": "https://iba-world.com/iba-cocktail/cuba-libre/",
+          "glass": "Highball",
+          "parts": [
+            [
+              "Light Rum",
+              "50 ml"
+            ],
+            [
+              "Cola",
+              "120 ml"
+            ],
+            [
+              "Lime Juice",
+              "10 ml"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lime Wedge",
+              "1 wedge"
+            ]
+          ],
+          "steps": [
+            "Fill the glass with ice cubes. Use a jigger to measure in white rum and fresh lime juice.",
+            "Pour in cold cola and garnish with the lime wedge."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R27",
+      "id": "drink:french-75",
+      "name": "French 75",
+      "centerPermille": [
+        822,
+        619
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:french-75",
+          "version": "IBA",
+          "source": "https://iba-world.com/iba-cocktail/french-75/",
+          "glass": "Champagne Flute",
+          "parts": [
+            [
+              "Gin",
+              "30 ml"
+            ],
+            [
+              "Lemon Juice",
+              "15 ml"
+            ],
+            [
+              "Simple Syrup",
+              "15 ml"
+            ],
+            [
+              "Champagne",
+              "60 ml"
+            ]
+          ],
+          "garnish": [],
+          "steps": [
+            "Shake gin, fresh lemon juice and syrup with ice in a shaker. Strain into a flute.",
+            "Slowly pour in the chilled Champagne and stir gently with a bar spoon."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R28",
+      "id": "drink:dorflinger",
+      "name": "Dorflinger",
+      "centerPermille": [
+        819,
+        630
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:dorflinger",
+          "version": "Social and Cocktail",
+          "source": "https://www.socialandcocktail.co.uk/cocktails/dorflinger/",
+          "glass": "Cocktail",
+          "parts": [
+            [
+              "Plymouth Gin",
+              "50 ml"
+            ],
+            [
+              "Absinthe",
+              "25 ml"
+            ],
+            [
+              "Orange Bitters",
+              "1 dash"
+            ]
+          ],
+          "garnish": [],
+          "steps": [
+            "Measure Plymouth gin, absinthe and orange bitters into a shaker tin filled with ice cubes.",
+            "Stir with a bar spoon until well chilled and strain into a cold cocktail glass."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R29",
+      "id": "drink:greyhound",
+      "name": "Greyhound",
+      "centerPermille": [
+        816,
+        641
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:greyhound",
+          "version": "Liquor.com",
+          "source": "https://www.liquor.com/recipes/greyhound/",
+          "glass": "Old-Fashioned",
+          "parts": [
+            [
+              "Vodka",
+              "1.5 fl oz"
+            ],
+            [
+              "Grapefruit Juice",
+              "Top up"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lime Slice",
+              "1 wheel"
+            ]
+          ],
+          "steps": [
+            "Fill the glass with ice cubes and add vodka. Top with fresh grapefruit juice.",
+            "Stir gently with a bar spoon and add a lime wheel."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R30",
+      "id": "drink:vesper",
+      "name": "Vesper",
+      "centerPermille": [
+        809,
+        654
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:vesper",
+          "version": "IBA",
+          "source": "https://iba-world.com/iba-cocktail/vesper/",
+          "glass": "Cocktail",
+          "parts": [
+            [
+              "Gin",
+              "45 ml"
+            ],
+            [
+              "Vodka",
+              "15 ml"
+            ],
+            [
+              "Lillet Blanc",
+              "7.5 ml"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lemon Peel",
+              "1 strip"
+            ]
+          ],
+          "steps": [
+            "Fill a shaker with ice cubes, then add gin, vodka and Lillet Blanc.",
+            "Shake until cold and strain into a chilled cocktail glass. Twist lemon peel over the surface."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R31",
+      "id": "drink:bolo",
+      "name": "Bolo",
+      "centerPermille": [
+        803,
+        665
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:bolo",
+          "version": "Absolut Drinks · 1 fl oz per part",
+          "source": "https://www.absolutdrinks.com/en/drinks/bolo/",
+          "glass": "Cocktail",
+          "parts": [
+            [
+              "Light Rum",
+              "1.5 fl oz"
+            ],
+            [
+              "Lemon Juice",
+              "2/3 fl oz"
+            ],
+            [
+              "Orange Juice",
+              "1/3 fl oz"
+            ],
+            [
+              "Simple Syrup",
+              "1/3 fl oz"
+            ]
+          ],
+          "garnish": [],
+          "steps": [
+            "Fill a shaker with ice cubes. Pour in light rum, lemon juice, orange juice and syrup.",
+            "Shake until cold and strain into a cocktail glass."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R32",
+      "id": "drink:manhattan",
+      "name": "Manhattan",
+      "centerPermille": [
+        797,
+        676
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:manhattan",
+          "version": "IBA",
+          "source": "https://iba-world.com/iba-cocktail/manhattan/",
+          "glass": "Cocktail",
+          "parts": [
+            [
+              "Rye Whiskey",
+              "50 ml"
+            ],
+            [
+              "Sweet Vermouth",
+              "20 ml"
+            ],
+            [
+              "Angostura Bitters",
+              "1 dash"
+            ]
+          ],
+          "garnish": [
+            [
+              "Maraschino Cherry",
+              "1 cherry"
+            ]
+          ],
+          "steps": [
+            "Stir rye whiskey, sweet red vermouth and Angostura in a mixing glass with ice cubes until cold.",
+            "Strain into a chilled cocktail glass and add a cherry."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R33",
+      "id": "drink:sazerac",
+      "name": "Sazerac",
+      "centerPermille": [
+        788,
+        689
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:sazerac",
+          "version": "IBA",
+          "source": "https://iba-world.com/iba-cocktail/sazerac/",
+          "glass": "Old-Fashioned",
+          "parts": [
+            [
+              "Cognac",
+              "50 ml"
+            ],
+            [
+              "Absinthe",
+              "10 ml"
+            ],
+            [
+              "Sugar",
+              "1 cube"
+            ],
+            [
+              "Peychaud’s Bitters",
+              "2 dashes"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lemon Peel",
+              "1 strip"
+            ]
+          ],
+          "steps": [
+            "Swirl absinthe in the chilled serving glass to coat it. Fill with crushed ice and set aside.",
+            "Crush the sugar cube with Peychaud’s bitters in a mixing glass. Add Cognac and ice, then stir until cold.",
+            "Discard crushed ice and excess absinthe. Strain into the rinsed glass and finish with lemon peel."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R34",
+      "id": "drink:daiquiri",
+      "name": "Daiquiri",
+      "centerPermille": [
+        781,
+        700
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:daiquiri",
+          "glass": "Coupe",
+          "parts": [
+            [
+              "Light Rum",
+              "2 fl oz"
+            ],
+            [
+              "Lime Juice",
+              "1 fl oz"
+            ],
+            [
+              "Simple Syrup",
+              "0.75 fl oz"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lime Peel",
+              "1 twist"
+            ]
+          ],
+          "steps": [
+            "Chill a coupe. Pour white rum, fresh lime juice and the syrup into a shaker.",
+            "Fill with ice, shake until the tin frosts and strain into the empty coupe. Finish with a lime twist."
+          ],
+          "source": "https://www.liquor.com/recipes/daiquiri/",
+          "version": "House · simple syrup"
+        },
+        {
+          "id": "drink:daiquiri",
+          "glass": "Coupe",
+          "parts": [
+            [
+              "Light Rum",
+              "2 fl oz"
+            ],
+            [
+              "Lime Juice",
+              "1 fl oz"
+            ],
+            [
+              "Demerara Syrup",
+              "0.75 fl oz"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lime Peel",
+              "1 twist"
+            ]
+          ],
+          "steps": [
+            "Chill a coupe. Pour white rum, fresh lime juice and the syrup into a shaker.",
+            "Fill with ice, shake until the tin frosts and strain into the empty coupe. Finish with a lime twist."
+          ],
+          "source": "https://www.liquor.com/recipes/daiquiri/",
+          "version": "Demerara"
+        },
+        {
+          "id": "drink:daiquiri",
+          "version": "IBA",
+          "source": "https://iba-world.com/iba-cocktail/daiquiri/",
+          "glass": "Cocktail",
+          "parts": [
+            [
+              "Light Rum",
+              "60 ml"
+            ],
+            [
+              "Lime Juice",
+              "20 ml"
+            ],
+            [
+              "Sugar",
+              "2 bar spoons"
+            ]
+          ],
+          "garnish": [],
+          "steps": [
+            "Stir white Cuban rum, fresh lime juice and superfine sugar in a shaker until the sugar dissolves.",
+            "Add ice and shake until chilled. Strain into a cold cocktail glass."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "R35",
+      "id": "drink:algonquin",
+      "name": "Algonquin",
+      "centerPermille": [
+        769,
+        711
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:algonquin",
+          "glass": "Coupe",
+          "version": "Liquor.com",
+          "source": "https://www.liquor.com/algonquin-cocktail-recipe-8383879",
+          "parts": [
+            [
+              "Rye Whiskey",
+              "1.5 fl oz"
+            ],
+            [
+              "Dry Vermouth",
+              "0.75 fl oz"
+            ],
+            [
+              "Pineapple Juice",
+              "0.75 fl oz"
+            ]
+          ],
+          "garnish": [
+            [
+              "Pineapple Wedge",
+              "1 wedge"
+            ],
+            [
+              "Maraschino Cherry",
+              "1 cherry"
+            ]
+          ],
+          "steps": [
+            "Shake rye, dry vermouth and pineapple juice with ice in a shaker for 10–15 seconds.",
+            "Double-strain through a fine sieve into a chilled coupe. Garnish with a pineapple wedge and cherry."
+          ]
+        },
+        {
+          "id": "drink:algonquin",
+          "glass": "Cocktail",
+          "version": "Queen Ann",
+          "source": "https://www.diffordsguide.com/cocktails/recipe/41/algonquin",
+          "parts": [
+            [
+              "Rye Whiskey",
+              "1.5 fl oz"
+            ],
+            [
+              "Dry Vermouth",
+              "0.75 fl oz"
+            ],
+            [
+              "Pineapple Juice",
+              "0.75 fl oz"
+            ],
+            [
+              "Peach Bitters",
+              "2 dashes"
+            ]
+          ],
+          "garnish": [],
+          "steps": [
+            "Add rye, dry vermouth, pineapple juice and peach bitters to a shaker with ice.",
+            "Shake until the pineapple foams and strain into a chilled cocktail glass."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L01",
+      "id": "drink:last-word",
+      "name": "Last Word",
+      "centerPermille": [
+        431,
+        350
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:last-word",
+          "version": "IBA",
+          "source": "https://iba-world.com/iba-cocktail/last-word/",
+          "glass": "Cocktail",
+          "parts": [
+            [
+              "Gin",
+              "22.5 ml"
+            ],
+            [
+              "Green Chartreuse",
+              "22.5 ml"
+            ],
+            [
+              "Maraschino Liqueur",
+              "22.5 ml"
+            ],
+            [
+              "Lime Juice",
+              "22.5 ml"
+            ]
+          ],
+          "garnish": [],
+          "steps": [
+            "Measure the gin, Chartreuse, maraschino and fresh lime juice into a shaker.",
+            "Add ice and shake until the tin frosts. Strain into a chilled cocktail glass."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L02",
+      "id": "drink:thanksgiving",
+      "name": "Thanksgiving",
+      "centerPermille": [
+        406,
+        352
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:thanksgiving",
+          "version": "Thanksgiving Special · Shake & Stir",
+          "source": "https://shakeandstirapp.com/en/cocktails/senksgiving-speshl",
+          "glass": "Coupe",
+          "parts": [
+            [
+              "Gin",
+              "25 ml"
+            ],
+            [
+              "Dry Vermouth",
+              "25 ml"
+            ],
+            [
+              "Apricot Brandy",
+              "25 ml"
+            ],
+            [
+              "Lemon Juice",
+              "4 dashes"
+            ]
+          ],
+          "garnish": [
+            [
+              "Maraschino Cherry",
+              "1 cherry"
+            ]
+          ],
+          "steps": [
+            "Shake the gin, vermouth, sweet apricot brandy liqueur and lemon juice with ice until cold.",
+            "Strain into a chilled coupe. Finish with a cherry."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L03",
+      "id": "drink:polar",
+      "name": "Polar",
+      "centerPermille": [
+        381,
+        357
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:polar",
+          "version": "1945–47 collection · measured adaptation",
+          "source": "https://wirbellose.at/wp-content/uploads/2023/01/Cocktail-Vater.pdf#page=30",
+          "glass": "Cocktail",
+          "parts": [
+            [
+              "Gin",
+              "1 fl oz"
+            ],
+            [
+              "Maraschino Liqueur",
+              "1 fl oz"
+            ],
+            [
+              "Lemon Juice",
+              "½ lemon, juiced"
+            ],
+            [
+              "Egg White",
+              "1 white"
+            ]
+          ],
+          "garnish": [
+            [
+              "Cream",
+              "1 tbsp"
+            ]
+          ],
+          "steps": [
+            "Shake dry gin, maraschino, lemon juice and pasteurized egg white in a sealed shaker without ice for 15 seconds.",
+            "Add ice and shake again until chilled. Fine-strain into a cold cocktail glass.",
+            "Spoon the whipped cream over the foam."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L04",
+      "id": "drink:million-dollar",
+      "name": "Million Dollar",
+      "centerPermille": [
+        356,
+        363
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:million-dollar",
+          "version": "Difford’s Guide",
+          "source": "https://www.diffordsguide.com/cocktails/recipe/1319/million-dollar-cocktail",
+          "glass": "Coupe",
+          "parts": [
+            [
+              "London Gin",
+              "1.5 fl oz"
+            ],
+            [
+              "Sweet Vermouth",
+              "0.75 fl oz"
+            ],
+            [
+              "Pineapple Juice",
+              "0.5 fl oz"
+            ],
+            [
+              "Grenadine",
+              "0.25 fl oz"
+            ],
+            [
+              "Egg White",
+              "0.5 fl oz"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lemon Twist",
+              "1 twist"
+            ],
+            [
+              "Pineapple Wedge",
+              "1 wedge"
+            ]
+          ],
+          "steps": [
+            "Shake London dry gin, vermouth, pineapple juice, grenadine and pasteurized egg white with ice until cold.",
+            "Strain out the ice. Shake the liquid again in the empty shaker until foamy, then fine-strain into a chilled coupe.",
+            "Squeeze the lemon twist over the foam and discard it. Set the pineapple wedge on the rim."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L05",
+      "id": "drink:bronx",
+      "name": "Bronx",
+      "centerPermille": [
+        334,
+        372
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:bronx",
+          "version": "Liquor.com · without bitters",
+          "source": "https://www.liquor.com/recipes/bronx/",
+          "glass": "Cocktail",
+          "parts": [
+            [
+              "Gin",
+              "2 fl oz"
+            ],
+            [
+              "Dry Vermouth",
+              "0.25 fl oz"
+            ],
+            [
+              "Sweet Vermouth",
+              "0.25 fl oz"
+            ],
+            [
+              "Orange Juice",
+              "1 fl oz"
+            ]
+          ],
+          "garnish": [],
+          "steps": [
+            "Shake the gin, both vermouths and fresh orange juice with ice until well chilled.",
+            "Pour through a cocktail strainer and fine sieve into a chilled glass to catch the pulp."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L06",
+      "id": "drink:gin-and-it",
+      "name": "Gin & It",
+      "centerPermille": [
+        313,
+        383
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:gin-and-it",
+          "version": "Difford’s Guide · served up",
+          "source": "https://www.diffordsguide.com/cocktails/recipe/833/gin-and-it",
+          "glass": "Coupe",
+          "parts": [
+            [
+              "London Gin",
+              "1.75 fl oz"
+            ],
+            [
+              "Sweet Vermouth",
+              "0.75 fl oz"
+            ],
+            [
+              "Orange Bitters",
+              "1 dash"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lemon Twist",
+              "1 twist"
+            ]
+          ],
+          "steps": [
+            "Stir London dry gin, sweet vermouth and orange bitters over ice in a mixing glass until cold.",
+            "Fine-strain into a chilled coupe and squeeze the lemon twist above the surface to release its oils."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L07",
+      "id": "drink:star",
+      "name": "Star",
+      "centerPermille": [
+        291,
+        392
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:star",
+          "version": "Kitchy Cooking · applejack and Angostura",
+          "source": "https://www.kitchycooking.com/star-cocktail/",
+          "glass": "Cocktail",
+          "parts": [
+            [
+              "Applejack",
+              "1.5 fl oz"
+            ],
+            [
+              "Sweet Vermouth",
+              "1.5 fl oz"
+            ],
+            [
+              "Angostura Bitters",
+              "2 dashes"
+            ],
+            [
+              "Simple Syrup",
+              "¼ tsp"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lemon Twist",
+              "1 twist"
+            ]
+          ],
+          "steps": [
+            "Stir the applejack, vermouth, bitters and syrup in a mixing glass with ice until chilled.",
+            "Strain into a cold cocktail glass and finish with a twist of lemon."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L08",
+      "id": "drink:charlie-chaplin",
+      "name": "Charlie Chaplin",
+      "centerPermille": [
+        272,
+        403
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:charlie-chaplin",
+          "version": "Liquor.com · lime",
+          "source": "https://www.liquor.com/charlie-chaplin-cocktail-recipe-5094223",
+          "glass": "Cocktail",
+          "parts": [
+            [
+              "Sloe Gin",
+              "1 fl oz"
+            ],
+            [
+              "Apricot Brandy",
+              "1 fl oz"
+            ],
+            [
+              "Lime Juice",
+              "1 fl oz"
+            ]
+          ],
+          "garnish": [],
+          "steps": [
+            "Pour sloe gin, sweet apricot brandy liqueur and fresh lime juice into a shaker filled with ice.",
+            "Shake until the tin feels cold and strain into a chilled cocktail glass."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L09",
+      "id": "drink:minnehaha",
+      "name": "Minnehaha",
+      "centerPermille": [
+        256,
+        414
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:minnehaha",
+          "version": "Shake & Stir",
+          "source": "https://shakeandstirapp.com/en/cocktails/minnehaha",
+          "glass": "Coupe",
+          "parts": [
+            [
+              "Gin",
+              "40 ml"
+            ],
+            [
+              "Sweet Vermouth",
+              "20 ml"
+            ],
+            [
+              "Dry Vermouth",
+              "20 ml"
+            ],
+            [
+              "Orange Juice",
+              "10 ml"
+            ]
+          ],
+          "garnish": [
+            [
+              "Orange Peel",
+              "1 strip"
+            ]
+          ],
+          "steps": [
+            "Shake gin, sweet and dry vermouth and orange juice with ice until chilled.",
+            "Strain into a cold coupe. Twist the orange peel over the drink and lay it on the rim."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L10",
+      "id": "drink:gin-sling",
+      "name": "Gin Sling",
+      "centerPermille": [
+        238,
+        427
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:gin-sling",
+          "version": "Burning Witch Cocktails",
+          "source": "https://burningwitchcocktails.com/2022/10/03/gin-sling/",
+          "glass": "Collins",
+          "parts": [
+            [
+              "Gin",
+              "1.5 fl oz"
+            ],
+            [
+              "Sweet Vermouth",
+              "1 fl oz"
+            ],
+            [
+              "Lemon Juice",
+              "0.75 fl oz"
+            ],
+            [
+              "Simple Syrup",
+              "0.5 fl oz"
+            ],
+            [
+              "Aromatic Bitters",
+              "2 dashes"
+            ],
+            [
+              "Club Soda",
+              "top up"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lemon Twist",
+              "1 twist"
+            ]
+          ],
+          "steps": [
+            "Shake gin, vermouth, lemon juice, syrup and bitters with ice for 15 seconds.",
+            "Double-strain into a Collins glass over fresh ice. Top up with club soda and stir gently.",
+            "Add the lemon twist and serve with a straw."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L11",
+      "id": "drink:negroni",
+      "name": "Negroni",
+      "centerPermille": [
+        228,
+        438
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:negroni",
+          "version": "IBA",
+          "source": "https://iba-world.com/iba-cocktail/negroni/",
+          "glass": "Old-Fashioned",
+          "parts": [
+            [
+              "Gin",
+              "30 ml"
+            ],
+            [
+              "Campari",
+              "30 ml"
+            ],
+            [
+              "Sweet Vermouth",
+              "30 ml"
+            ]
+          ],
+          "garnish": [
+            [
+              "Orange Slice",
+              "½ slice"
+            ]
+          ],
+          "steps": [
+            "Fill a chilled old-fashioned glass with ice and pour in the gin, Campari and sweet vermouth.",
+            "Stir gently with a bar spoon. Tuck half an orange slice against the ice."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L12",
+      "id": "drink:monkey-gland",
+      "name": "Monkey Gland",
+      "centerPermille": [
+        216,
+        449
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:monkey-gland",
+          "version": "IBA",
+          "source": "https://iba-world.com/iba-cocktail/monkey-gland/",
+          "glass": "Cocktail",
+          "parts": [
+            [
+              "Gin",
+              "45 ml"
+            ],
+            [
+              "Orange Juice",
+              "45 ml"
+            ],
+            [
+              "Absinthe",
+              "1 tbsp"
+            ],
+            [
+              "Grenadine",
+              "1 tbsp"
+            ]
+          ],
+          "garnish": [],
+          "steps": [
+            "Combine dry gin, fresh orange juice, absinthe and grenadine in a shaker.",
+            "Shake vigorously with ice and strain into a chilled cocktail glass."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L13",
+      "id": "drink:adirondack",
+      "name": "Adirondack",
+      "centerPermille": [
+        206,
+        462
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:adirondack",
+          "version": "Cocktailshaker24",
+          "source": "https://cocktailshaker24.wordpress.com/2013/06/08/adirondack-cocktail/",
+          "glass": "Old-Fashioned",
+          "parts": [
+            [
+              "Gin",
+              "60 ml"
+            ],
+            [
+              "Orange Juice",
+              "60 ml"
+            ]
+          ],
+          "garnish": [
+            [
+              "Orange Peel",
+              "1 strip"
+            ]
+          ],
+          "steps": [
+            "Fill a cold old-fashioned glass with ice cubes. Pour in chilled gin and freshly squeezed orange juice.",
+            "Finish with a small strip of orange peel."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L14",
+      "id": "drink:journalist",
+      "name": "Journalist",
+      "centerPermille": [
+        194,
+        473
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:journalist",
+          "version": "Difford’s Guide · without syrup",
+          "source": "https://www.diffordsguide.com/cocktails/recipe/1072/journalist",
+          "glass": "Coupe",
+          "parts": [
+            [
+              "London Gin",
+              "1.5 fl oz"
+            ],
+            [
+              "Dry Vermouth",
+              "0.5 fl oz"
+            ],
+            [
+              "Sweet Vermouth",
+              "0.5 fl oz"
+            ],
+            [
+              "Curaçao",
+              "0.25 fl oz"
+            ],
+            [
+              "Lemon Juice",
+              "0.25 fl oz"
+            ],
+            [
+              "Angostura Bitters",
+              "1 dash"
+            ]
+          ],
+          "garnish": [
+            [
+              "Maraschino Cherry",
+              "1 cherry"
+            ]
+          ],
+          "steps": [
+            "Measure London dry gin, both vermouths, dry curaçao, lemon juice and bitters into a shaker.",
+            "Shake with ice until cold. Fine-strain into a chilled coupe and add a cherry."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L15",
+      "id": "drink:martinez",
+      "name": "Martinez",
+      "centerPermille": [
+        188,
+        484
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:martinez",
+          "version": "IBA",
+          "source": "https://iba-world.com/iba-cocktail/martinez/",
+          "glass": "Cocktail",
+          "parts": [
+            [
+              "London Gin",
+              "45 ml"
+            ],
+            [
+              "Sweet Vermouth",
+              "45 ml"
+            ],
+            [
+              "Maraschino Liqueur",
+              "1 bar spoon"
+            ],
+            [
+              "Orange Bitters",
+              "2 dashes"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lemon Peel",
+              "1 strip"
+            ]
+          ],
+          "steps": [
+            "Stir London dry gin, vermouth, maraschino and orange bitters over ice in a mixing glass until chilled.",
+            "Strain into a cold cocktail glass and twist the lemon peel over the surface."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L16",
+      "id": "drink:martini",
+      "name": "Martini",
+      "centerPermille": [
+        181,
+        497
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:martini",
+          "version": "IBA · dry",
+          "source": "https://iba-world.com/iba-cocktail/dry-martini/",
+          "glass": "Martini",
+          "parts": [
+            [
+              "Gin",
+              "60 ml"
+            ],
+            [
+              "Dry Vermouth",
+              "10 ml"
+            ]
+          ],
+          "garnish": [
+            [
+              "Olive",
+              "1 olive"
+            ]
+          ],
+          "steps": [
+            "Pour gin and dry vermouth over ice cubes in a mixing glass. Stir with a bar spoon until very cold.",
+            "Strain into a chilled martini glass. Finish with a green olive on a pick."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L17",
+      "id": "drink:perfect-martini",
+      "name": "Perfect Martini",
+      "centerPermille": [
+        175,
+        508
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:perfect-martini",
+          "version": "Difford’s Guide",
+          "source": "https://www.diffordsguide.com/cocktails/recipe/1509/perfect-martini",
+          "glass": "Martini",
+          "parts": [
+            [
+              "London Gin",
+              "1.5 fl oz"
+            ],
+            [
+              "Dry Vermouth",
+              "0.75 fl oz"
+            ],
+            [
+              "Sweet Vermouth",
+              "0.75 fl oz"
+            ],
+            [
+              "Orange Bitters",
+              "1 dash"
+            ]
+          ],
+          "garnish": [
+            [
+              "Orange Peel",
+              "1 strip"
+            ]
+          ],
+          "steps": [
+            "Stir London dry gin, both vermouths and orange bitters with ice in a mixing glass until well chilled.",
+            "Strain into a chilled martini glass. Twist the peel over the drink to release the orange oils and add it to the glass."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L18",
+      "id": "drink:obituary",
+      "name": "Obituary",
+      "centerPermille": [
+        172,
+        519
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:obituary",
+          "version": "Difford’s Guide · dry gin",
+          "source": "https://www.diffordsguide.com/cocktails/recipe/2720/obituary",
+          "glass": "Coupe",
+          "parts": [
+            [
+              "Gin",
+              "60 ml"
+            ],
+            [
+              "Dry Vermouth",
+              "7.5 ml"
+            ],
+            [
+              "Absinthe",
+              "2.5 ml"
+            ]
+          ],
+          "garnish": [
+            [
+              "Olive",
+              "1 olive"
+            ]
+          ],
+          "steps": [
+            "Combine freezer-cold dry gin, chilled dry vermouth and absinthe in a mixing glass. Stir with ice.",
+            "Strain into a chilled coupe and add a skewered green olive."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L19",
+      "id": "drink:corpse-reviver",
+      "name": "Corpse Reviver",
+      "centerPermille": [
+        169,
+        532
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:corpse-reviver",
+          "version": "No. 1 · Liquor.com",
+          "source": "https://www.liquor.com/recipes/corpse-reviver-no-1/",
+          "glass": "Cocktail",
+          "parts": [
+            [
+              "Calvados",
+              "1 fl oz"
+            ],
+            [
+              "Cognac",
+              "1 fl oz"
+            ],
+            [
+              "Sweet Vermouth",
+              "0.5 fl oz"
+            ]
+          ],
+          "garnish": [],
+          "steps": [
+            "Pour the Calvados, cognac and sweet vermouth into a mixing glass filled with ice.",
+            "Stir until cold and strain into a chilled cocktail glass."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L20",
+      "id": "drink:deauville",
+      "name": "Deauville",
+      "centerPermille": [
+        163,
+        543
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:deauville",
+          "version": "Difford’s Guide · unsweetened",
+          "source": "https://www.diffordsguide.com/cocktails/recipe/2625/deauville",
+          "glass": "Coupe",
+          "parts": [
+            [
+              "Calvados",
+              "0.75 fl oz"
+            ],
+            [
+              "Cognac",
+              "0.75 fl oz"
+            ],
+            [
+              "Cointreau",
+              "0.75 fl oz"
+            ],
+            [
+              "Lemon Juice",
+              "0.75 fl oz"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lemon Twist",
+              "1 twist"
+            ]
+          ],
+          "steps": [
+            "Shake Calvados, cognac, Cointreau and freshly squeezed lemon juice with ice.",
+            "Fine-strain into a chilled coupe. Squeeze the twist over the surface to release its oils."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L21",
+      "id": "drink:waldorf",
+      "name": "Waldorf",
+      "centerPermille": [
+        163,
+        554
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:waldorf",
+          "version": "Liquor.com",
+          "source": "https://www.liquor.com/recipes/waldorf/",
+          "glass": "Coupe",
+          "parts": [
+            [
+              "Absinthe",
+              "1 rinse"
+            ],
+            [
+              "Rye Whiskey",
+              "2 fl oz"
+            ],
+            [
+              "Sweet Vermouth",
+              "0.75 fl oz"
+            ],
+            [
+              "Angostura Bitters",
+              "3 dashes"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lemon Twist",
+              "1 twist"
+            ]
+          ],
+          "steps": [
+            "Swirl absinthe around the inside of a chilled coupe to coat it, then pour off the excess.",
+            "Stir rye, sweet vermouth and bitters over ice in a mixing glass until cold.",
+            "Strain into the rinsed coupe. Finish with a lemon twist."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L22",
+      "id": "drink:rusty-nail",
+      "name": "Rusty Nail",
+      "centerPermille": [
+        163,
+        567
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:rusty-nail",
+          "version": "IBA",
+          "source": "https://iba-world.com/iba-cocktail/rusty-nail/",
+          "glass": "Old-Fashioned",
+          "parts": [
+            [
+              "Scotch Whiskey",
+              "45 ml"
+            ],
+            [
+              "Drambuie",
+              "25 ml"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lemon Peel",
+              "1 strip"
+            ]
+          ],
+          "steps": [
+            "Pour the Scotch and Drambuie over ice cubes in an old-fashioned glass.",
+            "Stir gently with a bar spoon until blended. Twist the lemon peel over the drink."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L23",
+      "id": "drink:whiskey-sour",
+      "name": "Whiskey Sour",
+      "centerPermille": [
+        163,
+        578
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:whiskey-sour",
+          "version": "IBA · on the rocks, egg-free",
+          "source": "https://iba-world.com/iba-cocktail/whiskey-sour/",
+          "glass": "Old-Fashioned",
+          "parts": [
+            [
+              "Bourbon",
+              "45 ml"
+            ],
+            [
+              "Lemon Juice",
+              "25 ml"
+            ],
+            [
+              "Simple Syrup",
+              "20 ml"
+            ]
+          ],
+          "garnish": [
+            [
+              "Orange Slice",
+              "½ slice"
+            ],
+            [
+              "Maraschino Cherry",
+              "1 cherry"
+            ]
+          ],
+          "steps": [
+            "Shake bourbon, fresh lemon juice and simple syrup with ice until the shaker feels cold.",
+            "Strain over fresh ice in an old-fashioned glass. Finish with half an orange slice and a cherry."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L24",
+      "id": "drink:brandy-alexander",
+      "name": "Brandy Alexander",
+      "centerPermille": [
+        159,
+        591
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:brandy-alexander",
+          "version": "IBA · Alexander",
+          "source": "https://iba-world.com/iba-cocktail/alexander/",
+          "glass": "Cocktail",
+          "parts": [
+            [
+              "Cognac",
+              "30 ml"
+            ],
+            [
+              "Creme de Cacao",
+              "30 ml"
+            ],
+            [
+              "Cream",
+              "30 ml"
+            ]
+          ],
+          "garnish": [
+            [
+              "Nutmeg",
+              "1 grating"
+            ]
+          ],
+          "steps": [
+            "Pour cognac, brown crème de cacao and fresh cream into a shaker filled with ice.",
+            "Shake until frothy and strain into a chilled cocktail glass. Grate nutmeg lightly over the top."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L25",
+      "id": "drink:saratoga",
+      "name": "Saratoga",
+      "centerPermille": [
+        163,
+        602
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:saratoga",
+          "version": "DrinkBoy",
+          "source": "https://www.drinkboy.com/Cocktails/Recipe.aspx?itemid=145",
+          "glass": "Cocktail",
+          "parts": [
+            [
+              "Brandy",
+              "0.75 fl oz"
+            ],
+            [
+              "Rye Whiskey",
+              "0.75 fl oz"
+            ],
+            [
+              "Sweet Vermouth",
+              "0.75 fl oz"
+            ],
+            [
+              "Angostura Bitters",
+              "2 dashes"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lemon Slice",
+              "1 slice"
+            ]
+          ],
+          "steps": [
+            "Stir brandy, rye, sweet vermouth and bitters over ice in a mixing glass until chilled.",
+            "Strain into a cold cocktail glass and finish with a slice of lemon."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L26",
+      "id": "drink:metropolitan",
+      "name": "Metropolitan",
+      "centerPermille": [
+        166,
+        613
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:metropolitan",
+          "version": "Michael Ruhlman · orange bitters",
+          "source": "https://ruhlman.com/metropolitan/",
+          "glass": "Coupe",
+          "parts": [
+            [
+              "Brandy",
+              "2 fl oz"
+            ],
+            [
+              "Sweet Vermouth",
+              "1 fl oz"
+            ],
+            [
+              "Simple Syrup",
+              "½ tsp"
+            ],
+            [
+              "Orange Bitters",
+              "3 dashes"
+            ]
+          ],
+          "garnish": [
+            [
+              "Maraschino Cherry",
+              "2 cherries"
+            ]
+          ],
+          "steps": [
+            "Swirl the brandy, vermouth, syrup and orange bitters with ice in a shaker for one minute.",
+            "Seal the shaker, shake well and strain into a chilled coupe. Add two maraschino cherries."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L27",
+      "id": "drink:rob-roy",
+      "name": "Rob Roy",
+      "centerPermille": [
+        169,
+        626
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:rob-roy",
+          "version": "Liquor.com",
+          "source": "https://www.liquor.com/recipes/rob-roy/",
+          "glass": "Cocktail",
+          "parts": [
+            [
+              "Scotch Whiskey",
+              "2 fl oz"
+            ],
+            [
+              "Sweet Vermouth",
+              "0.75 fl oz"
+            ],
+            [
+              "Angostura Bitters",
+              "3 dashes"
+            ]
+          ],
+          "garnish": [
+            [
+              "Brandied Cherry",
+              "2 cherries"
+            ]
+          ],
+          "steps": [
+            "Stir Scotch, sweet vermouth and bitters over ice in a mixing glass until cold.",
+            "Strain into a chilled cocktail glass. Thread the cherries onto a pick and rest it across the rim."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L28",
+      "id": "drink:planters-punch",
+      "name": "Planter’s Punch",
+      "centerPermille": [
+        172,
+        637
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:planters-punch",
+          "version": "Islands · sour mix",
+          "source": "https://www.islands.com/video-how-to-make-planters-punch/",
+          "glass": "Old-Fashioned",
+          "parts": [
+            [
+              "Dark Rum",
+              "2 fl oz"
+            ],
+            [
+              "Sour Mix",
+              "1.5 fl oz"
+            ],
+            [
+              "Angostura Bitters",
+              "2 dashes"
+            ],
+            [
+              "Grenadine",
+              "½ tsp"
+            ],
+            [
+              "Lime Juice",
+              "¼ lime, juiced"
+            ],
+            [
+              "Club Soda",
+              "top up"
+            ]
+          ],
+          "garnish": [
+            [
+              "Orange Slice",
+              "1 slice"
+            ],
+            [
+              "Maraschino Cherry",
+              "1 cherry"
+            ]
+          ],
+          "steps": [
+            "Fill an old-fashioned glass with ice. Add dark rum, sour mix, bitters, grenadine and fresh lime juice.",
+            "Stir with a bar spoon, then top up with club soda. Finish with an orange slice and a cherry."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L29",
+      "id": "drink:whiskey-punch",
+      "name": "Whiskey Punch",
+      "centerPermille": [
+        178,
+        648
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:whiskey-punch",
+          "version": "Shake & Stir · hot Irish whiskey",
+          "source": "https://shakeandstirapp.com/en/cocktails/viski-punsh",
+          "glass": "Irish Coffee",
+          "parts": [
+            [
+              "Whiskey",
+              "60 ml"
+            ],
+            [
+              "Hot Water",
+              "120 ml"
+            ],
+            [
+              "Simple Syrup",
+              "15 ml"
+            ],
+            [
+              "Lemon Juice",
+              "15 ml"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lemon Wedge",
+              "1 wedge"
+            ]
+          ],
+          "steps": [
+            "Warm a heatproof Irish coffee glass. Stir the syrup and lemon juice into the hot water with a bar spoon.",
+            "Add Irish whiskey and stir again. Serve hot without ice, with the lemon wedge on the rim."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L30",
+      "id": "drink:vieux-carre",
+      "name": "Vieux Carré",
+      "centerPermille": [
+        184,
+        659
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:vieux-carre",
+          "version": "IBA",
+          "source": "https://iba-world.com/iba-cocktail/vieux-carre/",
+          "glass": "Cocktail",
+          "parts": [
+            [
+              "Rye Whiskey",
+              "30 ml"
+            ],
+            [
+              "Cognac",
+              "30 ml"
+            ],
+            [
+              "Sweet Vermouth",
+              "30 ml"
+            ],
+            [
+              "Benedictine",
+              "1 bar spoon"
+            ],
+            [
+              "Peychaud’s Bitters",
+              "2 dashes"
+            ]
+          ],
+          "garnish": [
+            [
+              "Orange Peel",
+              "1 strip"
+            ],
+            [
+              "Maraschino Cherry",
+              "1 cherry"
+            ]
+          ],
+          "steps": [
+            "Stir rye, cognac, sweet vermouth, Bénédictine and Peychaud’s bitters in a mixing glass with ice until chilled.",
+            "Strain into a cold cocktail glass. Twist the orange peel over the drink and add a cherry."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L31",
+      "id": "drink:adonis",
+      "name": "Adonis",
+      "centerPermille": [
+        188,
+        670
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:adonis",
+          "version": "Liquor.com · fino",
+          "source": "https://www.liquor.com/recipes/adonis/",
+          "glass": "Coupe",
+          "parts": [
+            [
+              "Sherry",
+              "1.5 fl oz"
+            ],
+            [
+              "Sweet Vermouth",
+              "1.5 fl oz"
+            ]
+          ],
+          "garnish": [
+            [
+              "Orange Peel",
+              "1 strip"
+            ]
+          ],
+          "steps": [
+            "Pour fino sherry and sweet vermouth into a mixing glass over ice. Stir until very cold.",
+            "Strain into a chilled coupe and add a strip of orange peel."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L32",
+      "id": "drink:highball",
+      "name": "Highball",
+      "centerPermille": [
+        197,
+        683
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:highball",
+          "version": "Jim Beam · ginger highball",
+          "source": "https://www.jimbeam.com/en-us/cocktails/bourbon-ginger-highball",
+          "glass": "Highball",
+          "parts": [
+            [
+              "Bourbon",
+              "2 fl oz"
+            ],
+            [
+              "Ginger Ale",
+              "6 fl oz"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lemon Wedge",
+              "1 wedge"
+            ]
+          ],
+          "steps": [
+            "Fill a highball glass with ice cubes. Pour in the bourbon followed by chilled ginger ale.",
+            "Stir gently with a bar spoon to keep the fizz. Add a lemon wedge."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L33",
+      "id": "drink:brandy-smash",
+      "name": "Brandy Smash",
+      "centerPermille": [
+        209,
+        694
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:brandy-smash",
+          "version": "Difford’s Guide · shaken",
+          "source": "https://www.diffordsguide.com/cocktails/recipe/315/brandy-smash",
+          "glass": "Old-Fashioned",
+          "parts": [
+            [
+              "Cognac",
+              "2 fl oz"
+            ],
+            [
+              "Mint",
+              "7 leaves"
+            ],
+            [
+              "Rich Simple Syrup",
+              "0.25 fl oz"
+            ]
+          ],
+          "garnish": [
+            [
+              "Mint",
+              "2 sprigs"
+            ]
+          ],
+          "steps": [
+            "Shake cognac, fresh mint leaves and rich simple syrup (two parts sugar to one part water) with ice.",
+            "Fine-strain over a large ice cube in a chilled old-fashioned glass to remove mint fragments.",
+            "Tuck the fresh mint sprigs beside the ice."
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "L34",
+      "id": "drink:french-connection",
+      "name": "French Connection",
+      "centerPermille": [
+        216,
+        707
+      ],
+      "checked": "2026-12-24",
+      "evidence": "Sourced variation",
+      "printReview": {
+        "state": "Open",
+        "fields": [
+          "ingredient routes",
+          "amounts and units",
+          "garnishes",
+          "serving glass"
+        ],
+        "reason": "Labels located. Fine connector ends and measurements need a clearer print for comparison."
+      },
+      "variants": [
+        {
+          "id": "drink:french-connection",
+          "version": "IBA",
+          "source": "https://iba-world.com/iba-cocktail/french-connection/",
+          "glass": "Old-Fashioned",
+          "parts": [
+            [
+              "Cognac",
+              "35 ml"
+            ],
+            [
+              "Amaretto",
+              "35 ml"
+            ]
+          ],
+          "garnish": [],
+          "steps": [
+            "Fill an old-fashioned glass with ice cubes and pour in the cognac and amaretto.",
+            "Stir gently with a bar spoon until the liqueur is evenly blended. Serve over the ice."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drink:pina-colada",
+      "name": "Piña Colada",
+      "checked": "2026-12-24",
+      "evidence": "Additional recipe",
+      "printReview": null,
+      "variants": [
+        {
+          "id": "drink:pina-colada",
+          "glass": "Hurricane",
+          "parts": [
+            [
+              "Light Rum",
+              "2 fl oz"
+            ],
+            [
+              "Cream of Coconut",
+              "1.5 fl oz"
+            ],
+            [
+              "Pineapple Juice",
+              "1.5 fl oz"
+            ],
+            [
+              "Lime Juice",
+              "0.5 fl oz"
+            ]
+          ],
+          "garnish": [
+            [
+              "Pineapple Wedge",
+              "1"
+            ]
+          ],
+          "steps": [
+            "Add rum, sweetened cream of coconut, pineapple juice and fresh lime juice to a shaker with crushed ice.",
+            "Shake vigorously. Pour with the ice into a hurricane glass and add a pineapple wedge."
+          ],
+          "source": "https://www.liquor.com/recipes/pina-colada/"
+        }
+      ]
+    },
+    {
+      "id": "drink:mai-tai",
+      "name": "Mai Tai",
+      "checked": "2026-12-24",
+      "evidence": "Additional recipe",
+      "printReview": null,
+      "variants": [
+        {
+          "id": "drink:mai-tai",
+          "glass": "Old-Fashioned",
+          "parts": [
+            [
+              "Aged Rum",
+              "30 ml"
+            ],
+            [
+              "Martinique Rum",
+              "30 ml"
+            ],
+            [
+              "Curaçao",
+              "15 ml"
+            ],
+            [
+              "Orgeat",
+              "15 ml"
+            ],
+            [
+              "Lime Juice",
+              "30 ml"
+            ],
+            [
+              "Simple Syrup",
+              "7.5 ml"
+            ]
+          ],
+          "garnish": [
+            [
+              "Mint",
+              "1 sprig"
+            ],
+            [
+              "Lime Peel",
+              "1 strip"
+            ],
+            [
+              "Pineapple Wedge",
+              "1"
+            ]
+          ],
+          "steps": [
+            "Add aged Jamaican rum, Martinique molasses rum, orange curaçao, almond orgeat, lime juice and syrup to the shaker.",
+            "Shake with crushed ice and pour into a double rocks glass. Arrange mint, lime peel and pineapple on top."
+          ],
+          "source": "https://iba-world.com/iba-cocktail/mai-tai/"
+        }
+      ]
+    },
+    {
+      "id": "drink:margarita",
+      "name": "Margarita",
+      "checked": "2026-12-24",
+      "evidence": "Additional recipe",
+      "printReview": null,
+      "variants": [
+        {
+          "id": "drink:margarita",
+          "glass": "Cocktail",
+          "parts": [
+            [
+              "Tequila",
+              "50 ml"
+            ],
+            [
+              "Triple Sec",
+              "20 ml"
+            ],
+            [
+              "Lime Juice",
+              "15 ml"
+            ]
+          ],
+          "garnish": [
+            [
+              "Salt",
+              "Half rim"
+            ]
+          ],
+          "steps": [
+            "Run lime along half the rim of a chilled glass and dip the damp edge in salt if desired.",
+            "Shake tequila, triple sec and lime juice with ice. Strain into the prepared glass."
+          ],
+          "source": "https://iba-world.com/iba-cocktail/margarita/",
+          "version": "Classic"
+        },
+        {
+          "id": "drink:margarita",
+          "glass": "Old-Fashioned",
+          "parts": [
+            [
+              "Tequila",
+              "2 fl oz"
+            ],
+            [
+              "Lime Juice",
+              "1 fl oz"
+            ],
+            [
+              "Agave Nectar",
+              "0.5 fl oz"
+            ]
+          ],
+          "garnish": [],
+          "steps": [
+            "Shake blanco tequila, lime juice and agave nectar with ice until cold.",
+            "Strain over fresh ice in a rocks glass."
+          ],
+          "source": "https://www.liquor.com/recipes/tommys-margarita/",
+          "version": "Tommy’s"
+        }
+      ]
+    },
+    {
+      "id": "drink:paloma",
+      "name": "Paloma",
+      "checked": "2026-12-24",
+      "evidence": "Additional recipe",
+      "printReview": null,
+      "variants": [
+        {
+          "id": "drink:paloma",
+          "glass": "Highball",
+          "parts": [
+            [
+              "Tequila",
+              "50 ml"
+            ],
+            [
+              "Lime Juice",
+              "5 ml"
+            ],
+            [
+              "Salt",
+              "1 pinch"
+            ],
+            [
+              "Grapefruit Soda",
+              "100 ml"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lime Slice",
+              "1"
+            ]
+          ],
+          "steps": [
+            "Combine tequila, lime juice and salt in a tall glass. Stir to dissolve the salt.",
+            "Add ice, slowly pour in pink grapefruit soda and stir gently. Finish with lime."
+          ],
+          "source": "https://iba-world.com/iba-cocktail/paloma/"
+        }
+      ]
+    },
+    {
+      "id": "drink:tequila-sunrise",
+      "name": "Tequila Sunrise",
+      "checked": "2026-12-24",
+      "evidence": "Additional recipe",
+      "printReview": null,
+      "variants": [
+        {
+          "id": "drink:tequila-sunrise",
+          "glass": "Highball",
+          "parts": [
+            [
+              "Tequila",
+              "45 ml"
+            ],
+            [
+              "Orange Juice",
+              "90 ml"
+            ],
+            [
+              "Grenadine",
+              "15 ml"
+            ]
+          ],
+          "garnish": [
+            [
+              "Orange Slice",
+              "½"
+            ]
+          ],
+          "steps": [
+            "Fill the glass with ice and pour in tequila and fresh orange juice.",
+            "Slowly pour grenadine down the inside of the glass. Let it settle without stirring. Garnish with orange."
+          ],
+          "source": "https://iba-world.com/iba-cocktail/tequila-sunrise/"
+        }
+      ]
+    },
+    {
+      "id": "drink:espresso-martini",
+      "name": "Espresso Martini",
+      "checked": "2026-12-24",
+      "evidence": "Additional recipe",
+      "printReview": null,
+      "variants": [
+        {
+          "id": "drink:espresso-martini",
+          "glass": "Cocktail",
+          "parts": [
+            [
+              "Vodka",
+              "50 ml"
+            ],
+            [
+              "Coffee Liqueur",
+              "30 ml"
+            ],
+            [
+              "Simple Syrup",
+              "10 ml"
+            ],
+            [
+              "Espresso",
+              "1 shot"
+            ]
+          ],
+          "garnish": [
+            [
+              "Coffee Beans",
+              "3"
+            ]
+          ],
+          "steps": [
+            "Brew a strong espresso. Combine it with vodka, coffee liqueur and syrup in a shaker.",
+            "Add ice and shake hard to build a foam. Fine-strain into a chilled cocktail glass and float the beans on top."
+          ],
+          "source": "https://iba-world.com/iba-cocktail/espresso-martini/"
+        }
+      ]
+    },
+    {
+      "id": "drink:moscow-mule",
+      "name": "Moscow Mule",
+      "checked": "2026-12-24",
+      "evidence": "Additional recipe",
+      "printReview": null,
+      "variants": [
+        {
+          "id": "drink:moscow-mule",
+          "glass": "Mule mug",
+          "parts": [
+            [
+              "Vodka",
+              "45 ml"
+            ],
+            [
+              "Ginger Beer",
+              "120 ml"
+            ],
+            [
+              "Lime Juice",
+              "10 ml"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lime Slice",
+              "1"
+            ]
+          ],
+          "steps": [
+            "Fill a mug with ice. Add vodka and fresh lime juice.",
+            "Top with ginger beer, stir gently and tuck a lime slice against the rim."
+          ],
+          "source": "https://iba-world.com/iba-cocktail/moscow-mule/"
+        }
+      ]
+    },
+    {
+      "id": "drink:aperol-spritz",
+      "name": "Aperol Spritz",
+      "checked": "2026-12-24",
+      "evidence": "Additional recipe",
+      "printReview": null,
+      "variants": [
+        {
+          "id": "drink:aperol-spritz",
+          "glass": "Wine glass",
+          "parts": [
+            [
+              "Prosecco",
+              "90 ml"
+            ],
+            [
+              "Aperol",
+              "60 ml"
+            ],
+            [
+              "Club Soda",
+              "1 splash"
+            ]
+          ],
+          "garnish": [
+            [
+              "Orange Slice",
+              "1"
+            ]
+          ],
+          "steps": [
+            "Fill a large wine glass with ice, then add Prosecco and Aperol.",
+            "Add soda, stir once from the bottom and slide in the orange slice."
+          ],
+          "source": "https://iba-world.com/iba-cocktail/spritz/"
+        }
+      ]
+    },
+    {
+      "id": "drink:gimlet",
+      "name": "Gimlet",
+      "checked": "2026-12-24",
+      "evidence": "Additional recipe",
+      "printReview": null,
+      "variants": [
+        {
+          "id": "drink:gimlet",
+          "glass": "Coupe",
+          "parts": [
+            [
+              "Gin",
+              "2.5 fl oz"
+            ],
+            [
+              "Lime Juice",
+              "0.5 fl oz"
+            ],
+            [
+              "Simple Syrup",
+              "0.5 fl oz"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lime Slice",
+              "1 wheel"
+            ]
+          ],
+          "steps": [
+            "Add gin, fresh lime juice and simple syrup to a shaker full of ice.",
+            "Shake until cold, strain into a chilled coupe and add a lime wheel."
+          ],
+          "source": "https://www.liquor.com/recipes/gimlet/"
+        }
+      ]
+    },
+    {
+      "id": "drink:amaretto-sour",
+      "name": "Amaretto Sour",
+      "checked": "2026-12-24",
+      "evidence": "Additional recipe",
+      "printReview": null,
+      "variants": [
+        {
+          "id": "drink:amaretto-sour",
+          "glass": "Old-Fashioned",
+          "parts": [
+            [
+              "Amaretto",
+              "1.5 fl oz"
+            ],
+            [
+              "Bourbon",
+              "0.75 fl oz"
+            ],
+            [
+              "Lemon Juice",
+              "1 fl oz"
+            ],
+            [
+              "Rich Simple Syrup",
+              "1 tsp"
+            ],
+            [
+              "Egg White",
+              "0.5 fl oz"
+            ]
+          ],
+          "garnish": [
+            [
+              "Lemon Twist",
+              "1"
+            ],
+            [
+              "Brandied Cherry",
+              "2"
+            ]
+          ],
+          "steps": [
+            "Shake amaretto, cask-strength bourbon, lemon juice, rich syrup and pasteurized egg white without ice for 15 seconds.",
+            "Add ice and shake again until cold. Strain over fresh ice and garnish with lemon and cherries."
+          ],
+          "source": "https://www.liquor.com/recipes/amaretto-sour/"
+        }
+      ]
+    },
+    {
+      "id": "drink:carajillo",
+      "name": "Carajillo",
+      "checked": "2026-12-24",
+      "evidence": "Additional recipe",
+      "printReview": null,
+      "variants": [
+        {
+          "id": "drink:carajillo",
+          "glass": "Old-Fashioned",
+          "parts": [
+            [
+              "Licor 43",
+              "50 ml"
+            ],
+            [
+              "Espresso",
+              "1 shot"
+            ]
+          ],
+          "garnish": [],
+          "steps": [
+            "Pour Licor 43 into a rocks glass over ice.",
+            "Brew a shot of espresso and pour it slowly over the liqueur. Stir just before drinking."
+          ],
+          "source": "https://licor43.com/cocktails/carajillo-43/"
+        }
+      ]
+    }
+  ],
+  "reverse": [
+    {
+      "name": "Absinthe",
+      "id": "ingredient:absinthe",
+      "references": [
+        {
+          "id": "drink:dorflinger",
+          "version": "Social and Cocktail",
+          "role": "parts",
+          "amount": "25 ml"
+        },
+        {
+          "id": "drink:sazerac",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "10 ml"
+        },
+        {
+          "id": "drink:monkey-gland",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "1 tbsp"
+        },
+        {
+          "id": "drink:obituary",
+          "version": "Difford’s Guide · dry gin",
+          "role": "parts",
+          "amount": "2.5 ml"
+        },
+        {
+          "id": "drink:waldorf",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "1 rinse"
+        }
+      ]
+    },
+    {
+      "name": "Agave Nectar",
+      "id": "ingredient:agave-nectar",
+      "references": [
+        {
+          "id": "drink:margarita",
+          "version": "Tommy’s",
+          "role": "parts",
+          "amount": "0.5 fl oz"
+        }
+      ]
+    },
+    {
+      "name": "Aged Rum",
+      "id": "ingredient:aged-rum",
+      "references": [
+        {
+          "id": "drink:mai-tai",
+          "version": "https://iba-world.com/iba-cocktail/mai-tai/",
+          "role": "parts",
+          "amount": "30 ml"
+        }
+      ]
+    },
+    {
+      "name": "Amaretto",
+      "id": "ingredient:amaretto",
+      "references": [
+        {
+          "id": "drink:amaretto-sour",
+          "version": "https://www.liquor.com/recipes/amaretto-sour/",
+          "role": "parts",
+          "amount": "1.5 fl oz"
+        },
+        {
+          "id": "drink:french-connection",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "35 ml"
+        }
+      ]
+    },
+    {
+      "name": "Angostura Bitters",
+      "id": "ingredient:angostura-bitters",
+      "references": [
+        {
+          "id": "drink:golden-dawn",
+          "version": "Difford’s Guide",
+          "role": "parts",
+          "amount": "2 dashes"
+        },
+        {
+          "id": "drink:pink-gin",
+          "version": "Social and Cocktail",
+          "role": "parts",
+          "amount": "3 dashes"
+        },
+        {
+          "id": "drink:jersey-flashlight",
+          "version": "No-flame adaptation",
+          "role": "parts",
+          "amount": "1 dash"
+        },
+        {
+          "id": "drink:jersey",
+          "version": "Social and Cocktail",
+          "role": "parts",
+          "amount": "1 dash"
+        },
+        {
+          "id": "drink:old-fashioned",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "3 dashes"
+        },
+        {
+          "id": "drink:rosemary",
+          "version": "Easy Cook Find",
+          "role": "parts",
+          "amount": "2 dashes"
+        },
+        {
+          "id": "drink:manhattan",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "1 dash"
+        },
+        {
+          "id": "drink:star",
+          "version": "Kitchy Cooking · applejack and Angostura",
+          "role": "parts",
+          "amount": "2 dashes"
+        },
+        {
+          "id": "drink:journalist",
+          "version": "Difford’s Guide · without syrup",
+          "role": "parts",
+          "amount": "1 dash"
+        },
+        {
+          "id": "drink:waldorf",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "3 dashes"
+        },
+        {
+          "id": "drink:saratoga",
+          "version": "DrinkBoy",
+          "role": "parts",
+          "amount": "2 dashes"
+        },
+        {
+          "id": "drink:rob-roy",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "3 dashes"
+        },
+        {
+          "id": "drink:planters-punch",
+          "version": "Islands · sour mix",
+          "role": "parts",
+          "amount": "2 dashes"
+        }
+      ]
+    },
+    {
+      "name": "Aperol",
+      "id": "ingredient:aperol",
+      "references": [
+        {
+          "id": "drink:aperol-spritz",
+          "version": "https://iba-world.com/iba-cocktail/spritz/",
+          "role": "parts",
+          "amount": "60 ml"
+        }
+      ]
+    },
+    {
+      "name": "Apple Brandy",
+      "id": "ingredient:apple-brandy",
+      "references": [
+        {
+          "id": "drink:golden-dawn",
+          "version": "Difford’s Guide",
+          "role": "parts",
+          "amount": "1 fl oz"
+        }
+      ]
+    },
+    {
+      "name": "Apple Whiskey",
+      "id": "ingredient:apple-whiskey",
+      "references": [
+        {
+          "id": "drink:jersey-flashlight",
+          "version": "No-flame adaptation",
+          "role": "parts",
+          "amount": "50 ml"
+        },
+        {
+          "id": "drink:jersey",
+          "version": "Social and Cocktail",
+          "role": "parts",
+          "amount": "50 ml"
+        }
+      ]
+    },
+    {
+      "name": "Applejack",
+      "id": "ingredient:applejack",
+      "references": [
+        {
+          "id": "drink:star",
+          "version": "Kitchy Cooking · applejack and Angostura",
+          "role": "parts",
+          "amount": "1.5 fl oz"
+        }
+      ]
+    },
+    {
+      "name": "Apricot Brandy",
+      "id": "ingredient:apricot-brandy",
+      "references": [
+        {
+          "id": "drink:golden-dawn",
+          "version": "Difford’s Guide",
+          "role": "parts",
+          "amount": "1 fl oz"
+        },
+        {
+          "id": "drink:paradise",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "20 ml"
+        },
+        {
+          "id": "drink:thanksgiving",
+          "version": "Thanksgiving Special · Shake & Stir",
+          "role": "parts",
+          "amount": "25 ml"
+        },
+        {
+          "id": "drink:charlie-chaplin",
+          "version": "Liquor.com · lime",
+          "role": "parts",
+          "amount": "1 fl oz"
+        }
+      ]
+    },
+    {
+      "name": "Aromatic Bitters",
+      "id": "ingredient:aromatic-bitters",
+      "references": [
+        {
+          "id": "drink:abbey",
+          "version": "Nathan Lee Bitters",
+          "role": "parts",
+          "amount": "0.25 tsp"
+        },
+        {
+          "id": "drink:gin-sling",
+          "version": "Burning Witch Cocktails",
+          "role": "parts",
+          "amount": "2 dashes"
+        }
+      ]
+    },
+    {
+      "name": "Benedictine",
+      "id": "ingredient:benedictine",
+      "references": [
+        {
+          "id": "drink:creole",
+          "version": "Schweppes",
+          "role": "parts",
+          "amount": "10 ml"
+        },
+        {
+          "id": "drink:vieux-carre",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "1 bar spoon"
+        }
+      ]
+    },
+    {
+      "name": "Bourbon",
+      "id": "ingredient:bourbon",
+      "references": [
+        {
+          "id": "drink:amaretto-sour",
+          "version": "https://www.liquor.com/recipes/amaretto-sour/",
+          "role": "parts",
+          "amount": "0.75 fl oz"
+        },
+        {
+          "id": "drink:old-fashioned",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "2 fl oz"
+        },
+        {
+          "id": "drink:commodore-no-2",
+          "version": "Difford’s Guide",
+          "role": "parts",
+          "amount": "5/6 fl oz"
+        },
+        {
+          "id": "drink:brown-university",
+          "version": "Social and Cocktail",
+          "role": "parts",
+          "amount": "37.5 ml"
+        },
+        {
+          "id": "drink:rosemary",
+          "version": "Easy Cook Find",
+          "role": "parts",
+          "amount": "2 fl oz"
+        },
+        {
+          "id": "drink:mint-julep",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "60 ml"
+        },
+        {
+          "id": "drink:creole",
+          "version": "Schweppes",
+          "role": "parts",
+          "amount": "20 ml"
+        },
+        {
+          "id": "drink:whiskey-sour",
+          "version": "IBA · on the rocks, egg-free",
+          "role": "parts",
+          "amount": "45 ml"
+        },
+        {
+          "id": "drink:highball",
+          "version": "Jim Beam · ginger highball",
+          "role": "parts",
+          "amount": "2 fl oz"
+        }
+      ]
+    },
+    {
+      "name": "Brandied Cherry",
+      "id": "ingredient:brandied-cherry",
+      "references": [
+        {
+          "id": "drink:amaretto-sour",
+          "version": "https://www.liquor.com/recipes/amaretto-sour/",
+          "role": "garnish",
+          "amount": "2"
+        },
+        {
+          "id": "drink:rob-roy",
+          "version": "Liquor.com",
+          "role": "garnish",
+          "amount": "2 cherries"
+        }
+      ]
+    },
+    {
+      "name": "Brandy",
+      "id": "ingredient:brandy",
+      "references": [
+        {
+          "id": "drink:saratoga",
+          "version": "DrinkBoy",
+          "role": "parts",
+          "amount": "0.75 fl oz"
+        },
+        {
+          "id": "drink:metropolitan",
+          "version": "Michael Ruhlman · orange bitters",
+          "role": "parts",
+          "amount": "2 fl oz"
+        }
+      ]
+    },
+    {
+      "name": "Calvados",
+      "id": "ingredient:calvados",
+      "references": [
+        {
+          "id": "drink:corpse-reviver",
+          "version": "No. 1 · Liquor.com",
+          "role": "parts",
+          "amount": "1 fl oz"
+        },
+        {
+          "id": "drink:deauville",
+          "version": "Difford’s Guide · unsweetened",
+          "role": "parts",
+          "amount": "0.75 fl oz"
+        }
+      ]
+    },
+    {
+      "name": "Campari",
+      "id": "ingredient:campari",
+      "references": [
+        {
+          "id": "drink:negroni",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "30 ml"
+        }
+      ]
+    },
+    {
+      "name": "Champagne",
+      "id": "ingredient:champagne",
+      "references": [
+        {
+          "id": "drink:french-75",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "60 ml"
+        }
+      ]
+    },
+    {
+      "name": "Club Soda",
+      "id": "ingredient:club-soda",
+      "references": [
+        {
+          "id": "drink:aperol-spritz",
+          "version": "https://iba-world.com/iba-cocktail/spritz/",
+          "role": "parts",
+          "amount": "1 splash"
+        },
+        {
+          "id": "drink:tom-collins",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "Top up"
+        },
+        {
+          "id": "drink:gin-fizz",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "1 splash"
+        },
+        {
+          "id": "drink:gin-rickey",
+          "version": "Conker Distillery",
+          "role": "parts",
+          "amount": "Top up"
+        },
+        {
+          "id": "drink:john-collins",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "60 ml"
+        },
+        {
+          "id": "drink:mojito",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "Top up"
+        },
+        {
+          "id": "drink:gin-sling",
+          "version": "Burning Witch Cocktails",
+          "role": "parts",
+          "amount": "top up"
+        },
+        {
+          "id": "drink:planters-punch",
+          "version": "Islands · sour mix",
+          "role": "parts",
+          "amount": "top up"
+        }
+      ]
+    },
+    {
+      "name": "Coffee Beans",
+      "id": "ingredient:coffee-beans",
+      "references": [
+        {
+          "id": "drink:espresso-martini",
+          "version": "https://iba-world.com/iba-cocktail/espresso-martini/",
+          "role": "garnish",
+          "amount": "3"
+        }
+      ]
+    },
+    {
+      "name": "Coffee Liqueur",
+      "id": "ingredient:coffee-liqueur",
+      "references": [
+        {
+          "id": "drink:espresso-martini",
+          "version": "https://iba-world.com/iba-cocktail/espresso-martini/",
+          "role": "parts",
+          "amount": "30 ml"
+        }
+      ]
+    },
+    {
+      "name": "Cognac",
+      "id": "ingredient:cognac",
+      "references": [
+        {
+          "id": "drink:sidecar",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "50 ml"
+        },
+        {
+          "id": "drink:horses-neck",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "40 ml"
+        },
+        {
+          "id": "drink:sazerac",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "50 ml"
+        },
+        {
+          "id": "drink:corpse-reviver",
+          "version": "No. 1 · Liquor.com",
+          "role": "parts",
+          "amount": "1 fl oz"
+        },
+        {
+          "id": "drink:deauville",
+          "version": "Difford’s Guide · unsweetened",
+          "role": "parts",
+          "amount": "0.75 fl oz"
+        },
+        {
+          "id": "drink:brandy-alexander",
+          "version": "IBA · Alexander",
+          "role": "parts",
+          "amount": "30 ml"
+        },
+        {
+          "id": "drink:vieux-carre",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "30 ml"
+        },
+        {
+          "id": "drink:brandy-smash",
+          "version": "Difford’s Guide · shaken",
+          "role": "parts",
+          "amount": "2 fl oz"
+        },
+        {
+          "id": "drink:french-connection",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "35 ml"
+        }
+      ]
+    },
+    {
+      "name": "Cointreau",
+      "id": "ingredient:cointreau",
+      "references": [
+        {
+          "id": "drink:deauville",
+          "version": "Difford’s Guide · unsweetened",
+          "role": "parts",
+          "amount": "0.75 fl oz"
+        }
+      ]
+    },
+    {
+      "name": "Cola",
+      "id": "ingredient:cola",
+      "references": [
+        {
+          "id": "drink:cuba-libre",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "120 ml"
+        }
+      ]
+    },
+    {
+      "name": "Cream",
+      "id": "ingredient:cream",
+      "references": [
+        {
+          "id": "drink:polar",
+          "version": "1945–47 collection · measured adaptation",
+          "role": "garnish",
+          "amount": "1 tbsp"
+        },
+        {
+          "id": "drink:brandy-alexander",
+          "version": "IBA · Alexander",
+          "role": "parts",
+          "amount": "30 ml"
+        }
+      ]
+    },
+    {
+      "name": "Cream of Coconut",
+      "id": "ingredient:cream-of-coconut",
+      "references": [
+        {
+          "id": "drink:pina-colada",
+          "version": "https://www.liquor.com/recipes/pina-colada/",
+          "role": "parts",
+          "amount": "1.5 fl oz"
+        }
+      ]
+    },
+    {
+      "name": "Creme de Cacao",
+      "id": "ingredient:creme-de-cacao",
+      "references": [
+        {
+          "id": "drink:commodore-no-2",
+          "version": "Difford’s Guide",
+          "role": "parts",
+          "amount": "5/6 fl oz"
+        },
+        {
+          "id": "drink:brandy-alexander",
+          "version": "IBA · Alexander",
+          "role": "parts",
+          "amount": "30 ml"
+        }
+      ]
+    },
+    {
+      "name": "Curaçao",
+      "id": "ingredient:curacao",
+      "references": [
+        {
+          "id": "drink:mai-tai",
+          "version": "https://iba-world.com/iba-cocktail/mai-tai/",
+          "role": "parts",
+          "amount": "15 ml"
+        },
+        {
+          "id": "drink:journalist",
+          "version": "Difford’s Guide · without syrup",
+          "role": "parts",
+          "amount": "0.25 fl oz"
+        }
+      ]
+    },
+    {
+      "name": "Dark Rum",
+      "id": "ingredient:dark-rum",
+      "references": [
+        {
+          "id": "drink:planters-punch",
+          "version": "Islands · sour mix",
+          "role": "parts",
+          "amount": "2 fl oz"
+        }
+      ]
+    },
+    {
+      "name": "Demerara Syrup",
+      "id": "ingredient:demerara-syrup",
+      "references": [
+        {
+          "id": "drink:daiquiri",
+          "version": "Demerara",
+          "role": "parts",
+          "amount": "0.75 fl oz"
+        }
+      ]
+    },
+    {
+      "name": "Drambuie",
+      "id": "ingredient:drambuie",
+      "references": [
+        {
+          "id": "drink:rusty-nail",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "25 ml"
+        }
+      ]
+    },
+    {
+      "name": "Dry Vermouth",
+      "id": "ingredient:dry-vermouth",
+      "references": [
+        {
+          "id": "drink:brown-university",
+          "version": "Social and Cocktail",
+          "role": "parts",
+          "amount": "37.5 ml"
+        },
+        {
+          "id": "drink:rosemary",
+          "version": "Easy Cook Find",
+          "role": "parts",
+          "amount": "2 fl oz"
+        },
+        {
+          "id": "drink:algonquin",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "0.75 fl oz"
+        },
+        {
+          "id": "drink:algonquin",
+          "version": "Queen Ann",
+          "role": "parts",
+          "amount": "0.75 fl oz"
+        },
+        {
+          "id": "drink:thanksgiving",
+          "version": "Thanksgiving Special · Shake & Stir",
+          "role": "parts",
+          "amount": "25 ml"
+        },
+        {
+          "id": "drink:bronx",
+          "version": "Liquor.com · without bitters",
+          "role": "parts",
+          "amount": "0.25 fl oz"
+        },
+        {
+          "id": "drink:minnehaha",
+          "version": "Shake & Stir",
+          "role": "parts",
+          "amount": "20 ml"
+        },
+        {
+          "id": "drink:journalist",
+          "version": "Difford’s Guide · without syrup",
+          "role": "parts",
+          "amount": "0.5 fl oz"
+        },
+        {
+          "id": "drink:martini",
+          "version": "IBA · dry",
+          "role": "parts",
+          "amount": "10 ml"
+        },
+        {
+          "id": "drink:perfect-martini",
+          "version": "Difford’s Guide",
+          "role": "parts",
+          "amount": "0.75 fl oz"
+        },
+        {
+          "id": "drink:obituary",
+          "version": "Difford’s Guide · dry gin",
+          "role": "parts",
+          "amount": "7.5 ml"
+        }
+      ]
+    },
+    {
+      "name": "Egg White",
+      "id": "ingredient:egg-white",
+      "references": [
+        {
+          "id": "drink:amaretto-sour",
+          "version": "https://www.liquor.com/recipes/amaretto-sour/",
+          "role": "parts",
+          "amount": "0.5 fl oz"
+        },
+        {
+          "id": "drink:commodore",
+          "version": "Social and Cocktail",
+          "role": "parts",
+          "amount": "1 white"
+        },
+        {
+          "id": "drink:polar",
+          "version": "1945–47 collection · measured adaptation",
+          "role": "parts",
+          "amount": "1 white"
+        },
+        {
+          "id": "drink:million-dollar",
+          "version": "Difford’s Guide",
+          "role": "parts",
+          "amount": "0.5 fl oz"
+        }
+      ]
+    },
+    {
+      "name": "Espresso",
+      "id": "ingredient:espresso",
+      "references": [
+        {
+          "id": "drink:espresso-martini",
+          "version": "https://iba-world.com/iba-cocktail/espresso-martini/",
+          "role": "parts",
+          "amount": "1 shot"
+        },
+        {
+          "id": "drink:carajillo",
+          "version": "https://licor43.com/cocktails/carajillo-43/",
+          "role": "parts",
+          "amount": "1 shot"
+        }
+      ]
+    },
+    {
+      "name": "Gin",
+      "id": "ingredient:gin",
+      "references": [
+        {
+          "id": "drink:gimlet",
+          "version": "https://www.liquor.com/recipes/gimlet/",
+          "role": "parts",
+          "amount": "2.5 fl oz"
+        },
+        {
+          "id": "drink:gin-and-tonic",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "2 fl oz"
+        },
+        {
+          "id": "drink:orange-blossom",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "1 fl oz"
+        },
+        {
+          "id": "drink:pink-gin",
+          "version": "Social and Cocktail",
+          "role": "parts",
+          "amount": "25 ml"
+        },
+        {
+          "id": "drink:paradise",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "30 ml"
+        },
+        {
+          "id": "drink:gin-buck",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "1.5 fl oz"
+        },
+        {
+          "id": "drink:salty-dog",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "1.5 fl oz"
+        },
+        {
+          "id": "drink:gin-fizz",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "45 ml"
+        },
+        {
+          "id": "drink:gin-rickey",
+          "version": "Conker Distillery",
+          "role": "parts",
+          "amount": "50 ml"
+        },
+        {
+          "id": "drink:abbey",
+          "version": "Nathan Lee Bitters",
+          "role": "parts",
+          "amount": "1.5 fl oz"
+        },
+        {
+          "id": "drink:john-collins",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "45 ml"
+        },
+        {
+          "id": "drink:french-75",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "30 ml"
+        },
+        {
+          "id": "drink:vesper",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "45 ml"
+        },
+        {
+          "id": "drink:last-word",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "22.5 ml"
+        },
+        {
+          "id": "drink:thanksgiving",
+          "version": "Thanksgiving Special · Shake & Stir",
+          "role": "parts",
+          "amount": "25 ml"
+        },
+        {
+          "id": "drink:polar",
+          "version": "1945–47 collection · measured adaptation",
+          "role": "parts",
+          "amount": "1 fl oz"
+        },
+        {
+          "id": "drink:bronx",
+          "version": "Liquor.com · without bitters",
+          "role": "parts",
+          "amount": "2 fl oz"
+        },
+        {
+          "id": "drink:minnehaha",
+          "version": "Shake & Stir",
+          "role": "parts",
+          "amount": "40 ml"
+        },
+        {
+          "id": "drink:gin-sling",
+          "version": "Burning Witch Cocktails",
+          "role": "parts",
+          "amount": "1.5 fl oz"
+        },
+        {
+          "id": "drink:negroni",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "30 ml"
+        },
+        {
+          "id": "drink:monkey-gland",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "45 ml"
+        },
+        {
+          "id": "drink:adirondack",
+          "version": "Cocktailshaker24",
+          "role": "parts",
+          "amount": "60 ml"
+        },
+        {
+          "id": "drink:martini",
+          "version": "IBA · dry",
+          "role": "parts",
+          "amount": "60 ml"
+        },
+        {
+          "id": "drink:obituary",
+          "version": "Difford’s Guide · dry gin",
+          "role": "parts",
+          "amount": "60 ml"
+        }
+      ]
+    },
+    {
+      "name": "Ginger Ale",
+      "id": "ingredient:ginger-ale",
+      "references": [
+        {
+          "id": "drink:gin-buck",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "Top up"
+        },
+        {
+          "id": "drink:horses-neck",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "120 ml"
+        },
+        {
+          "id": "drink:highball",
+          "version": "Jim Beam · ginger highball",
+          "role": "parts",
+          "amount": "6 fl oz"
+        }
+      ]
+    },
+    {
+      "name": "Ginger Beer",
+      "id": "ingredient:ginger-beer",
+      "references": [
+        {
+          "id": "drink:moscow-mule",
+          "version": "https://iba-world.com/iba-cocktail/moscow-mule/",
+          "role": "parts",
+          "amount": "120 ml"
+        }
+      ]
+    },
+    {
+      "name": "Grapefruit Juice",
+      "id": "ingredient:grapefruit-juice",
+      "references": [
+        {
+          "id": "drink:salty-dog",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "3 fl oz"
+        },
+        {
+          "id": "drink:greyhound",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "Top up"
+        }
+      ]
+    },
+    {
+      "name": "Grapefruit Slice",
+      "id": "ingredient:grapefruit-slice",
+      "references": [
+        {
+          "id": "drink:salty-dog",
+          "version": "Liquor.com",
+          "role": "garnish",
+          "amount": "1 slice"
+        }
+      ]
+    },
+    {
+      "name": "Grapefruit Soda",
+      "id": "ingredient:grapefruit-soda",
+      "references": [
+        {
+          "id": "drink:paloma",
+          "version": "https://iba-world.com/iba-cocktail/paloma/",
+          "role": "parts",
+          "amount": "100 ml"
+        }
+      ]
+    },
+    {
+      "name": "Green Chartreuse",
+      "id": "ingredient:green-chartreuse",
+      "references": [
+        {
+          "id": "drink:last-word",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "22.5 ml"
+        }
+      ]
+    },
+    {
+      "name": "Grenadine",
+      "id": "ingredient:grenadine",
+      "references": [
+        {
+          "id": "drink:tequila-sunrise",
+          "version": "https://iba-world.com/iba-cocktail/tequila-sunrise/",
+          "role": "parts",
+          "amount": "15 ml"
+        },
+        {
+          "id": "drink:golden-dawn",
+          "version": "Difford’s Guide",
+          "role": "parts",
+          "amount": "1/12 fl oz"
+        },
+        {
+          "id": "drink:bacardi",
+          "version": "Social and Cocktail",
+          "role": "parts",
+          "amount": "5 ml"
+        },
+        {
+          "id": "drink:commodore",
+          "version": "Social and Cocktail",
+          "role": "parts",
+          "amount": "1 dash"
+        },
+        {
+          "id": "drink:commodore-no-2",
+          "version": "Difford’s Guide",
+          "role": "parts",
+          "amount": "1/6 fl oz"
+        },
+        {
+          "id": "drink:million-dollar",
+          "version": "Difford’s Guide",
+          "role": "parts",
+          "amount": "0.25 fl oz"
+        },
+        {
+          "id": "drink:monkey-gland",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "1 tbsp"
+        },
+        {
+          "id": "drink:planters-punch",
+          "version": "Islands · sour mix",
+          "role": "parts",
+          "amount": "½ tsp"
+        }
+      ]
+    },
+    {
+      "name": "Hot Water",
+      "id": "ingredient:hot-water",
+      "references": [
+        {
+          "id": "drink:jersey-flashlight",
+          "version": "No-flame adaptation",
+          "role": "parts",
+          "amount": "Top up"
+        },
+        {
+          "id": "drink:whiskey-punch",
+          "version": "Shake & Stir · hot Irish whiskey",
+          "role": "parts",
+          "amount": "120 ml"
+        }
+      ]
+    },
+    {
+      "name": "Lemon Juice",
+      "id": "ingredient:lemon-juice",
+      "references": [
+        {
+          "id": "drink:amaretto-sour",
+          "version": "https://www.liquor.com/recipes/amaretto-sour/",
+          "role": "parts",
+          "amount": "1 fl oz"
+        },
+        {
+          "id": "drink:tom-collins",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "1 fl oz"
+        },
+        {
+          "id": "drink:gin-buck",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "0.5 fl oz"
+        },
+        {
+          "id": "drink:gin-fizz",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "30 ml"
+        },
+        {
+          "id": "drink:commodore",
+          "version": "Social and Cocktail",
+          "role": "parts",
+          "amount": "1 dash"
+        },
+        {
+          "id": "drink:sidecar",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "20 ml"
+        },
+        {
+          "id": "drink:commodore-no-2",
+          "version": "Difford’s Guide",
+          "role": "parts",
+          "amount": "5/6 fl oz"
+        },
+        {
+          "id": "drink:john-collins",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "30 ml"
+        },
+        {
+          "id": "drink:french-75",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "15 ml"
+        },
+        {
+          "id": "drink:bolo",
+          "version": "Absolut Drinks · 1 fl oz per part",
+          "role": "parts",
+          "amount": "2/3 fl oz"
+        },
+        {
+          "id": "drink:thanksgiving",
+          "version": "Thanksgiving Special · Shake & Stir",
+          "role": "parts",
+          "amount": "4 dashes"
+        },
+        {
+          "id": "drink:polar",
+          "version": "1945–47 collection · measured adaptation",
+          "role": "parts",
+          "amount": "½ lemon, juiced"
+        },
+        {
+          "id": "drink:gin-sling",
+          "version": "Burning Witch Cocktails",
+          "role": "parts",
+          "amount": "0.75 fl oz"
+        },
+        {
+          "id": "drink:journalist",
+          "version": "Difford’s Guide · without syrup",
+          "role": "parts",
+          "amount": "0.25 fl oz"
+        },
+        {
+          "id": "drink:deauville",
+          "version": "Difford’s Guide · unsweetened",
+          "role": "parts",
+          "amount": "0.75 fl oz"
+        },
+        {
+          "id": "drink:whiskey-sour",
+          "version": "IBA · on the rocks, egg-free",
+          "role": "parts",
+          "amount": "25 ml"
+        },
+        {
+          "id": "drink:whiskey-punch",
+          "version": "Shake & Stir · hot Irish whiskey",
+          "role": "parts",
+          "amount": "15 ml"
+        }
+      ]
+    },
+    {
+      "name": "Lemon Peel",
+      "id": "ingredient:lemon-peel",
+      "references": [
+        {
+          "id": "drink:jersey-flashlight",
+          "version": "No-flame adaptation",
+          "role": "garnish",
+          "amount": "1 strip"
+        },
+        {
+          "id": "drink:horses-neck",
+          "version": "IBA",
+          "role": "garnish",
+          "amount": "1 long spiral"
+        },
+        {
+          "id": "drink:vesper",
+          "version": "IBA",
+          "role": "garnish",
+          "amount": "1 strip"
+        },
+        {
+          "id": "drink:sazerac",
+          "version": "IBA",
+          "role": "garnish",
+          "amount": "1 strip"
+        },
+        {
+          "id": "drink:martinez",
+          "version": "IBA",
+          "role": "garnish",
+          "amount": "1 strip"
+        },
+        {
+          "id": "drink:rusty-nail",
+          "version": "IBA",
+          "role": "garnish",
+          "amount": "1 strip"
+        }
+      ]
+    },
+    {
+      "name": "Lemon Slice",
+      "id": "ingredient:lemon-slice",
+      "references": [
+        {
+          "id": "drink:tom-collins",
+          "version": "Liquor.com",
+          "role": "garnish",
+          "amount": "1 wheel"
+        },
+        {
+          "id": "drink:gin-fizz",
+          "version": "IBA",
+          "role": "garnish",
+          "amount": "1 slice"
+        },
+        {
+          "id": "drink:john-collins",
+          "version": "IBA",
+          "role": "garnish",
+          "amount": "1 slice"
+        },
+        {
+          "id": "drink:saratoga",
+          "version": "DrinkBoy",
+          "role": "garnish",
+          "amount": "1 slice"
+        }
+      ]
+    },
+    {
+      "name": "Lemon Twist",
+      "id": "ingredient:lemon-twist",
+      "references": [
+        {
+          "id": "drink:amaretto-sour",
+          "version": "https://www.liquor.com/recipes/amaretto-sour/",
+          "role": "garnish",
+          "amount": "1"
+        },
+        {
+          "id": "drink:rosemary",
+          "version": "Easy Cook Find",
+          "role": "garnish",
+          "amount": "1 twist"
+        },
+        {
+          "id": "drink:million-dollar",
+          "version": "Difford’s Guide",
+          "role": "garnish",
+          "amount": "1 twist"
+        },
+        {
+          "id": "drink:gin-and-it",
+          "version": "Difford’s Guide · served up",
+          "role": "garnish",
+          "amount": "1 twist"
+        },
+        {
+          "id": "drink:star",
+          "version": "Kitchy Cooking · applejack and Angostura",
+          "role": "garnish",
+          "amount": "1 twist"
+        },
+        {
+          "id": "drink:gin-sling",
+          "version": "Burning Witch Cocktails",
+          "role": "garnish",
+          "amount": "1 twist"
+        },
+        {
+          "id": "drink:deauville",
+          "version": "Difford’s Guide · unsweetened",
+          "role": "garnish",
+          "amount": "1 twist"
+        },
+        {
+          "id": "drink:waldorf",
+          "version": "Liquor.com",
+          "role": "garnish",
+          "amount": "1 twist"
+        }
+      ]
+    },
+    {
+      "name": "Lemon Wedge",
+      "id": "ingredient:lemon-wedge",
+      "references": [
+        {
+          "id": "drink:gin-buck",
+          "version": "Liquor.com",
+          "role": "garnish",
+          "amount": "1 wedge"
+        },
+        {
+          "id": "drink:whiskey-punch",
+          "version": "Shake & Stir · hot Irish whiskey",
+          "role": "garnish",
+          "amount": "1 wedge"
+        },
+        {
+          "id": "drink:highball",
+          "version": "Jim Beam · ginger highball",
+          "role": "garnish",
+          "amount": "1 wedge"
+        }
+      ]
+    },
+    {
+      "name": "Licor 43",
+      "id": "ingredient:licor-43",
+      "references": [
+        {
+          "id": "drink:carajillo",
+          "version": "https://licor43.com/cocktails/carajillo-43/",
+          "role": "parts",
+          "amount": "50 ml"
+        }
+      ]
+    },
+    {
+      "name": "Light Rum",
+      "id": "ingredient:light-rum",
+      "references": [
+        {
+          "id": "drink:daiquiri",
+          "version": "House · simple syrup",
+          "role": "parts",
+          "amount": "2 fl oz"
+        },
+        {
+          "id": "drink:daiquiri",
+          "version": "Demerara",
+          "role": "parts",
+          "amount": "2 fl oz"
+        },
+        {
+          "id": "drink:pina-colada",
+          "version": "https://www.liquor.com/recipes/pina-colada/",
+          "role": "parts",
+          "amount": "2 fl oz"
+        },
+        {
+          "id": "drink:bacardi",
+          "version": "Social and Cocktail",
+          "role": "parts",
+          "amount": "45 ml"
+        },
+        {
+          "id": "drink:mojito",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "45 ml"
+        },
+        {
+          "id": "drink:cuba-libre",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "50 ml"
+        },
+        {
+          "id": "drink:bolo",
+          "version": "Absolut Drinks · 1 fl oz per part",
+          "role": "parts",
+          "amount": "1.5 fl oz"
+        },
+        {
+          "id": "drink:daiquiri",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "60 ml"
+        }
+      ]
+    },
+    {
+      "name": "Lillet Blanc",
+      "id": "ingredient:lillet-blanc",
+      "references": [
+        {
+          "id": "drink:abbey",
+          "version": "Nathan Lee Bitters",
+          "role": "parts",
+          "amount": "0.75 fl oz"
+        },
+        {
+          "id": "drink:vesper",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "7.5 ml"
+        }
+      ]
+    },
+    {
+      "name": "Lime Juice",
+      "id": "ingredient:lime-juice",
+      "references": [
+        {
+          "id": "drink:daiquiri",
+          "version": "House · simple syrup",
+          "role": "parts",
+          "amount": "1 fl oz"
+        },
+        {
+          "id": "drink:daiquiri",
+          "version": "Demerara",
+          "role": "parts",
+          "amount": "1 fl oz"
+        },
+        {
+          "id": "drink:pina-colada",
+          "version": "https://www.liquor.com/recipes/pina-colada/",
+          "role": "parts",
+          "amount": "0.5 fl oz"
+        },
+        {
+          "id": "drink:mai-tai",
+          "version": "https://iba-world.com/iba-cocktail/mai-tai/",
+          "role": "parts",
+          "amount": "30 ml"
+        },
+        {
+          "id": "drink:margarita",
+          "version": "Classic",
+          "role": "parts",
+          "amount": "15 ml"
+        },
+        {
+          "id": "drink:margarita",
+          "version": "Tommy’s",
+          "role": "parts",
+          "amount": "1 fl oz"
+        },
+        {
+          "id": "drink:paloma",
+          "version": "https://iba-world.com/iba-cocktail/paloma/",
+          "role": "parts",
+          "amount": "5 ml"
+        },
+        {
+          "id": "drink:moscow-mule",
+          "version": "https://iba-world.com/iba-cocktail/moscow-mule/",
+          "role": "parts",
+          "amount": "10 ml"
+        },
+        {
+          "id": "drink:gimlet",
+          "version": "https://www.liquor.com/recipes/gimlet/",
+          "role": "parts",
+          "amount": "0.5 fl oz"
+        },
+        {
+          "id": "drink:gin-rickey",
+          "version": "Conker Distillery",
+          "role": "parts",
+          "amount": "25 ml"
+        },
+        {
+          "id": "drink:bacardi",
+          "version": "Social and Cocktail",
+          "role": "parts",
+          "amount": "20 ml"
+        },
+        {
+          "id": "drink:mojito",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "20 ml"
+        },
+        {
+          "id": "drink:cuba-libre",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "10 ml"
+        },
+        {
+          "id": "drink:daiquiri",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "20 ml"
+        },
+        {
+          "id": "drink:last-word",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "22.5 ml"
+        },
+        {
+          "id": "drink:charlie-chaplin",
+          "version": "Liquor.com · lime",
+          "role": "parts",
+          "amount": "1 fl oz"
+        },
+        {
+          "id": "drink:planters-punch",
+          "version": "Islands · sour mix",
+          "role": "parts",
+          "amount": "¼ lime, juiced"
+        }
+      ]
+    },
+    {
+      "name": "Lime Peel",
+      "id": "ingredient:lime-peel",
+      "references": [
+        {
+          "id": "drink:daiquiri",
+          "version": "House · simple syrup",
+          "role": "garnish",
+          "amount": "1 twist"
+        },
+        {
+          "id": "drink:daiquiri",
+          "version": "Demerara",
+          "role": "garnish",
+          "amount": "1 twist"
+        },
+        {
+          "id": "drink:mai-tai",
+          "version": "https://iba-world.com/iba-cocktail/mai-tai/",
+          "role": "garnish",
+          "amount": "1 strip"
+        },
+        {
+          "id": "drink:gin-rickey",
+          "version": "Conker Distillery",
+          "role": "garnish",
+          "amount": "1 strip"
+        }
+      ]
+    },
+    {
+      "name": "Lime Slice",
+      "id": "ingredient:lime-slice",
+      "references": [
+        {
+          "id": "drink:paloma",
+          "version": "https://iba-world.com/iba-cocktail/paloma/",
+          "role": "garnish",
+          "amount": "1"
+        },
+        {
+          "id": "drink:moscow-mule",
+          "version": "https://iba-world.com/iba-cocktail/moscow-mule/",
+          "role": "garnish",
+          "amount": "1"
+        },
+        {
+          "id": "drink:gimlet",
+          "version": "https://www.liquor.com/recipes/gimlet/",
+          "role": "garnish",
+          "amount": "1 wheel"
+        },
+        {
+          "id": "drink:gin-and-tonic",
+          "version": "Liquor.com",
+          "role": "garnish",
+          "amount": "2 wheels"
+        },
+        {
+          "id": "drink:mojito",
+          "version": "IBA",
+          "role": "garnish",
+          "amount": "1 slice"
+        },
+        {
+          "id": "drink:greyhound",
+          "version": "Liquor.com",
+          "role": "garnish",
+          "amount": "1 wheel"
+        }
+      ]
+    },
+    {
+      "name": "Lime Wedge",
+      "id": "ingredient:lime-wedge",
+      "references": [
+        {
+          "id": "drink:cuba-libre",
+          "version": "IBA",
+          "role": "garnish",
+          "amount": "1 wedge"
+        }
+      ]
+    },
+    {
+      "name": "London Gin",
+      "id": "ingredient:london-gin",
+      "references": [
+        {
+          "id": "drink:golden-dawn",
+          "version": "Difford’s Guide",
+          "role": "parts",
+          "amount": "0.75 fl oz"
+        },
+        {
+          "id": "drink:tom-collins",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "2 fl oz"
+        },
+        {
+          "id": "drink:million-dollar",
+          "version": "Difford’s Guide",
+          "role": "parts",
+          "amount": "1.5 fl oz"
+        },
+        {
+          "id": "drink:gin-and-it",
+          "version": "Difford’s Guide · served up",
+          "role": "parts",
+          "amount": "1.75 fl oz"
+        },
+        {
+          "id": "drink:journalist",
+          "version": "Difford’s Guide · without syrup",
+          "role": "parts",
+          "amount": "1.5 fl oz"
+        },
+        {
+          "id": "drink:martinez",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "45 ml"
+        },
+        {
+          "id": "drink:perfect-martini",
+          "version": "Difford’s Guide",
+          "role": "parts",
+          "amount": "1.5 fl oz"
+        }
+      ]
+    },
+    {
+      "name": "Maraschino Cherry",
+      "id": "ingredient:maraschino-cherry",
+      "references": [
+        {
+          "id": "drink:tom-collins",
+          "version": "Liquor.com",
+          "role": "garnish",
+          "amount": "1 cherry"
+        },
+        {
+          "id": "drink:abbey",
+          "version": "Nathan Lee Bitters",
+          "role": "garnish",
+          "amount": "1 cherry"
+        },
+        {
+          "id": "drink:commodore-no-2",
+          "version": "Difford’s Guide",
+          "role": "garnish",
+          "amount": "1 cherry"
+        },
+        {
+          "id": "drink:john-collins",
+          "version": "IBA",
+          "role": "garnish",
+          "amount": "1 cherry"
+        },
+        {
+          "id": "drink:manhattan",
+          "version": "IBA",
+          "role": "garnish",
+          "amount": "1 cherry"
+        },
+        {
+          "id": "drink:algonquin",
+          "version": "Liquor.com",
+          "role": "garnish",
+          "amount": "1 cherry"
+        },
+        {
+          "id": "drink:thanksgiving",
+          "version": "Thanksgiving Special · Shake & Stir",
+          "role": "garnish",
+          "amount": "1 cherry"
+        },
+        {
+          "id": "drink:journalist",
+          "version": "Difford’s Guide · without syrup",
+          "role": "garnish",
+          "amount": "1 cherry"
+        },
+        {
+          "id": "drink:whiskey-sour",
+          "version": "IBA · on the rocks, egg-free",
+          "role": "garnish",
+          "amount": "1 cherry"
+        },
+        {
+          "id": "drink:metropolitan",
+          "version": "Michael Ruhlman · orange bitters",
+          "role": "garnish",
+          "amount": "2 cherries"
+        },
+        {
+          "id": "drink:planters-punch",
+          "version": "Islands · sour mix",
+          "role": "garnish",
+          "amount": "1 cherry"
+        },
+        {
+          "id": "drink:vieux-carre",
+          "version": "IBA",
+          "role": "garnish",
+          "amount": "1 cherry"
+        }
+      ]
+    },
+    {
+      "name": "Maraschino Liqueur",
+      "id": "ingredient:maraschino-liqueur",
+      "references": [
+        {
+          "id": "drink:last-word",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "22.5 ml"
+        },
+        {
+          "id": "drink:polar",
+          "version": "1945–47 collection · measured adaptation",
+          "role": "parts",
+          "amount": "1 fl oz"
+        },
+        {
+          "id": "drink:martinez",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "1 bar spoon"
+        }
+      ]
+    },
+    {
+      "name": "Martinique Rum",
+      "id": "ingredient:martinique-rum",
+      "references": [
+        {
+          "id": "drink:mai-tai",
+          "version": "https://iba-world.com/iba-cocktail/mai-tai/",
+          "role": "parts",
+          "amount": "30 ml"
+        }
+      ]
+    },
+    {
+      "name": "Mint",
+      "id": "ingredient:mint",
+      "references": [
+        {
+          "id": "drink:mai-tai",
+          "version": "https://iba-world.com/iba-cocktail/mai-tai/",
+          "role": "garnish",
+          "amount": "1 sprig"
+        },
+        {
+          "id": "drink:mint-julep",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "4 sprigs"
+        },
+        {
+          "id": "drink:mint-julep",
+          "version": "IBA",
+          "role": "garnish",
+          "amount": "1 sprig"
+        },
+        {
+          "id": "drink:mojito",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "6 sprigs"
+        },
+        {
+          "id": "drink:mojito",
+          "version": "IBA",
+          "role": "garnish",
+          "amount": "1 sprig"
+        },
+        {
+          "id": "drink:brandy-smash",
+          "version": "Difford’s Guide · shaken",
+          "role": "parts",
+          "amount": "7 leaves"
+        },
+        {
+          "id": "drink:brandy-smash",
+          "version": "Difford’s Guide · shaken",
+          "role": "garnish",
+          "amount": "2 sprigs"
+        }
+      ]
+    },
+    {
+      "name": "Nutmeg",
+      "id": "ingredient:nutmeg",
+      "references": [
+        {
+          "id": "drink:brandy-alexander",
+          "version": "IBA · Alexander",
+          "role": "garnish",
+          "amount": "1 grating"
+        }
+      ]
+    },
+    {
+      "name": "Olive",
+      "id": "ingredient:olive",
+      "references": [
+        {
+          "id": "drink:martini",
+          "version": "IBA · dry",
+          "role": "garnish",
+          "amount": "1 olive"
+        },
+        {
+          "id": "drink:obituary",
+          "version": "Difford’s Guide · dry gin",
+          "role": "garnish",
+          "amount": "1 olive"
+        }
+      ]
+    },
+    {
+      "name": "Orange Bitters",
+      "id": "ingredient:orange-bitters",
+      "references": [
+        {
+          "id": "drink:brown-university",
+          "version": "Social and Cocktail",
+          "role": "parts",
+          "amount": "2 dashes"
+        },
+        {
+          "id": "drink:dorflinger",
+          "version": "Social and Cocktail",
+          "role": "parts",
+          "amount": "1 dash"
+        },
+        {
+          "id": "drink:gin-and-it",
+          "version": "Difford’s Guide · served up",
+          "role": "parts",
+          "amount": "1 dash"
+        },
+        {
+          "id": "drink:martinez",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "2 dashes"
+        },
+        {
+          "id": "drink:perfect-martini",
+          "version": "Difford’s Guide",
+          "role": "parts",
+          "amount": "1 dash"
+        },
+        {
+          "id": "drink:metropolitan",
+          "version": "Michael Ruhlman · orange bitters",
+          "role": "parts",
+          "amount": "3 dashes"
+        }
+      ]
+    },
+    {
+      "name": "Orange Juice",
+      "id": "ingredient:orange-juice",
+      "references": [
+        {
+          "id": "drink:tequila-sunrise",
+          "version": "https://iba-world.com/iba-cocktail/tequila-sunrise/",
+          "role": "parts",
+          "amount": "90 ml"
+        },
+        {
+          "id": "drink:golden-dawn",
+          "version": "Difford’s Guide",
+          "role": "parts",
+          "amount": "1 fl oz"
+        },
+        {
+          "id": "drink:orange-blossom",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "1 fl oz"
+        },
+        {
+          "id": "drink:paradise",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "15 ml"
+        },
+        {
+          "id": "drink:abbey",
+          "version": "Nathan Lee Bitters",
+          "role": "parts",
+          "amount": "0.75 fl oz"
+        },
+        {
+          "id": "drink:bolo",
+          "version": "Absolut Drinks · 1 fl oz per part",
+          "role": "parts",
+          "amount": "1/3 fl oz"
+        },
+        {
+          "id": "drink:bronx",
+          "version": "Liquor.com · without bitters",
+          "role": "parts",
+          "amount": "1 fl oz"
+        },
+        {
+          "id": "drink:minnehaha",
+          "version": "Shake & Stir",
+          "role": "parts",
+          "amount": "10 ml"
+        },
+        {
+          "id": "drink:monkey-gland",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "45 ml"
+        },
+        {
+          "id": "drink:adirondack",
+          "version": "Cocktailshaker24",
+          "role": "parts",
+          "amount": "60 ml"
+        }
+      ]
+    },
+    {
+      "name": "Orange Peel",
+      "id": "ingredient:orange-peel",
+      "references": [
+        {
+          "id": "drink:golden-dawn",
+          "version": "Difford’s Guide",
+          "role": "garnish",
+          "amount": "1 twist"
+        },
+        {
+          "id": "drink:abbey",
+          "version": "Nathan Lee Bitters",
+          "role": "garnish",
+          "amount": "1 twist"
+        },
+        {
+          "id": "drink:old-fashioned",
+          "version": "Liquor.com",
+          "role": "garnish",
+          "amount": "1 twist"
+        },
+        {
+          "id": "drink:minnehaha",
+          "version": "Shake & Stir",
+          "role": "garnish",
+          "amount": "1 strip"
+        },
+        {
+          "id": "drink:adirondack",
+          "version": "Cocktailshaker24",
+          "role": "garnish",
+          "amount": "1 strip"
+        },
+        {
+          "id": "drink:perfect-martini",
+          "version": "Difford’s Guide",
+          "role": "garnish",
+          "amount": "1 strip"
+        },
+        {
+          "id": "drink:vieux-carre",
+          "version": "IBA",
+          "role": "garnish",
+          "amount": "1 strip"
+        },
+        {
+          "id": "drink:adonis",
+          "version": "Liquor.com · fino",
+          "role": "garnish",
+          "amount": "1 strip"
+        }
+      ]
+    },
+    {
+      "name": "Orange Slice",
+      "id": "ingredient:orange-slice",
+      "references": [
+        {
+          "id": "drink:tequila-sunrise",
+          "version": "https://iba-world.com/iba-cocktail/tequila-sunrise/",
+          "role": "garnish",
+          "amount": "½"
+        },
+        {
+          "id": "drink:aperol-spritz",
+          "version": "https://iba-world.com/iba-cocktail/spritz/",
+          "role": "garnish",
+          "amount": "1"
+        },
+        {
+          "id": "drink:negroni",
+          "version": "IBA",
+          "role": "garnish",
+          "amount": "½ slice"
+        },
+        {
+          "id": "drink:whiskey-sour",
+          "version": "IBA · on the rocks, egg-free",
+          "role": "garnish",
+          "amount": "½ slice"
+        },
+        {
+          "id": "drink:planters-punch",
+          "version": "Islands · sour mix",
+          "role": "garnish",
+          "amount": "1 slice"
+        }
+      ]
+    },
+    {
+      "name": "Orange Wedge",
+      "id": "ingredient:orange-wedge",
+      "references": [
+        {
+          "id": "drink:orange-blossom",
+          "version": "Liquor.com",
+          "role": "garnish",
+          "amount": "1 wedge"
+        }
+      ]
+    },
+    {
+      "name": "Orgeat",
+      "id": "ingredient:orgeat",
+      "references": [
+        {
+          "id": "drink:mai-tai",
+          "version": "https://iba-world.com/iba-cocktail/mai-tai/",
+          "role": "parts",
+          "amount": "15 ml"
+        }
+      ]
+    },
+    {
+      "name": "Peach Bitters",
+      "id": "ingredient:peach-bitters",
+      "references": [
+        {
+          "id": "drink:algonquin",
+          "version": "Queen Ann",
+          "role": "parts",
+          "amount": "2 dashes"
+        }
+      ]
+    },
+    {
+      "name": "Peychaud’s Bitters",
+      "id": "ingredient:peychauds-bitters",
+      "references": [
+        {
+          "id": "drink:sazerac",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "2 dashes"
+        },
+        {
+          "id": "drink:vieux-carre",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "2 dashes"
+        }
+      ]
+    },
+    {
+      "name": "Pineapple Juice",
+      "id": "ingredient:pineapple-juice",
+      "references": [
+        {
+          "id": "drink:pina-colada",
+          "version": "https://www.liquor.com/recipes/pina-colada/",
+          "role": "parts",
+          "amount": "1.5 fl oz"
+        },
+        {
+          "id": "drink:algonquin",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "0.75 fl oz"
+        },
+        {
+          "id": "drink:algonquin",
+          "version": "Queen Ann",
+          "role": "parts",
+          "amount": "0.75 fl oz"
+        },
+        {
+          "id": "drink:million-dollar",
+          "version": "Difford’s Guide",
+          "role": "parts",
+          "amount": "0.5 fl oz"
+        }
+      ]
+    },
+    {
+      "name": "Pineapple Wedge",
+      "id": "ingredient:pineapple-wedge",
+      "references": [
+        {
+          "id": "drink:pina-colada",
+          "version": "https://www.liquor.com/recipes/pina-colada/",
+          "role": "garnish",
+          "amount": "1"
+        },
+        {
+          "id": "drink:mai-tai",
+          "version": "https://iba-world.com/iba-cocktail/mai-tai/",
+          "role": "garnish",
+          "amount": "1"
+        },
+        {
+          "id": "drink:algonquin",
+          "version": "Liquor.com",
+          "role": "garnish",
+          "amount": "1 wedge"
+        },
+        {
+          "id": "drink:million-dollar",
+          "version": "Difford’s Guide",
+          "role": "garnish",
+          "amount": "1 wedge"
+        }
+      ]
+    },
+    {
+      "name": "Plymouth Gin",
+      "id": "ingredient:plymouth-gin",
+      "references": [
+        {
+          "id": "drink:dorflinger",
+          "version": "Social and Cocktail",
+          "role": "parts",
+          "amount": "50 ml"
+        }
+      ]
+    },
+    {
+      "name": "Prosecco",
+      "id": "ingredient:prosecco",
+      "references": [
+        {
+          "id": "drink:aperol-spritz",
+          "version": "https://iba-world.com/iba-cocktail/spritz/",
+          "role": "parts",
+          "amount": "90 ml"
+        }
+      ]
+    },
+    {
+      "name": "Raspberry Syrup",
+      "id": "ingredient:raspberry-syrup",
+      "references": [
+        {
+          "id": "drink:commodore",
+          "version": "Social and Cocktail",
+          "role": "parts",
+          "amount": "1 dash"
+        }
+      ]
+    },
+    {
+      "name": "Rich Simple Syrup",
+      "id": "ingredient:rich-simple-syrup",
+      "references": [
+        {
+          "id": "drink:amaretto-sour",
+          "version": "https://www.liquor.com/recipes/amaretto-sour/",
+          "role": "parts",
+          "amount": "1 tsp"
+        },
+        {
+          "id": "drink:brandy-smash",
+          "version": "Difford’s Guide · shaken",
+          "role": "parts",
+          "amount": "0.25 fl oz"
+        }
+      ]
+    },
+    {
+      "name": "Rum",
+      "id": "ingredient:rum",
+      "references": [
+        {
+          "id": "drink:commodore",
+          "version": "Social and Cocktail",
+          "role": "parts",
+          "amount": "50 ml"
+        }
+      ]
+    },
+    {
+      "name": "Rye Whiskey",
+      "id": "ingredient:rye-whiskey",
+      "references": [
+        {
+          "id": "drink:manhattan",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "50 ml"
+        },
+        {
+          "id": "drink:algonquin",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "1.5 fl oz"
+        },
+        {
+          "id": "drink:algonquin",
+          "version": "Queen Ann",
+          "role": "parts",
+          "amount": "1.5 fl oz"
+        },
+        {
+          "id": "drink:waldorf",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "2 fl oz"
+        },
+        {
+          "id": "drink:saratoga",
+          "version": "DrinkBoy",
+          "role": "parts",
+          "amount": "0.75 fl oz"
+        },
+        {
+          "id": "drink:vieux-carre",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "30 ml"
+        }
+      ]
+    },
+    {
+      "name": "Salt",
+      "id": "ingredient:salt",
+      "references": [
+        {
+          "id": "drink:margarita",
+          "version": "Classic",
+          "role": "garnish",
+          "amount": "Half rim"
+        },
+        {
+          "id": "drink:paloma",
+          "version": "https://iba-world.com/iba-cocktail/paloma/",
+          "role": "parts",
+          "amount": "1 pinch"
+        },
+        {
+          "id": "drink:salty-dog",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "1 rim"
+        }
+      ]
+    },
+    {
+      "name": "Scotch Whiskey",
+      "id": "ingredient:scotch-whiskey",
+      "references": [
+        {
+          "id": "drink:rusty-nail",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "45 ml"
+        },
+        {
+          "id": "drink:rob-roy",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "2 fl oz"
+        }
+      ]
+    },
+    {
+      "name": "Sherry",
+      "id": "ingredient:sherry",
+      "references": [
+        {
+          "id": "drink:adonis",
+          "version": "Liquor.com · fino",
+          "role": "parts",
+          "amount": "1.5 fl oz"
+        }
+      ]
+    },
+    {
+      "name": "Simple Syrup",
+      "id": "ingredient:simple-syrup",
+      "references": [
+        {
+          "id": "drink:daiquiri",
+          "version": "House · simple syrup",
+          "role": "parts",
+          "amount": "0.75 fl oz"
+        },
+        {
+          "id": "drink:mai-tai",
+          "version": "https://iba-world.com/iba-cocktail/mai-tai/",
+          "role": "parts",
+          "amount": "7.5 ml"
+        },
+        {
+          "id": "drink:espresso-martini",
+          "version": "https://iba-world.com/iba-cocktail/espresso-martini/",
+          "role": "parts",
+          "amount": "10 ml"
+        },
+        {
+          "id": "drink:gimlet",
+          "version": "https://www.liquor.com/recipes/gimlet/",
+          "role": "parts",
+          "amount": "0.5 fl oz"
+        },
+        {
+          "id": "drink:tom-collins",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "0.5 fl oz"
+        },
+        {
+          "id": "drink:gin-fizz",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "10 ml"
+        },
+        {
+          "id": "drink:gin-rickey",
+          "version": "Conker Distillery",
+          "role": "parts",
+          "amount": "20 ml"
+        },
+        {
+          "id": "drink:jersey",
+          "version": "Social and Cocktail",
+          "role": "parts",
+          "amount": "2 dashes"
+        },
+        {
+          "id": "drink:john-collins",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "15 ml"
+        },
+        {
+          "id": "drink:french-75",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "15 ml"
+        },
+        {
+          "id": "drink:bolo",
+          "version": "Absolut Drinks · 1 fl oz per part",
+          "role": "parts",
+          "amount": "1/3 fl oz"
+        },
+        {
+          "id": "drink:star",
+          "version": "Kitchy Cooking · applejack and Angostura",
+          "role": "parts",
+          "amount": "¼ tsp"
+        },
+        {
+          "id": "drink:gin-sling",
+          "version": "Burning Witch Cocktails",
+          "role": "parts",
+          "amount": "0.5 fl oz"
+        },
+        {
+          "id": "drink:whiskey-sour",
+          "version": "IBA · on the rocks, egg-free",
+          "role": "parts",
+          "amount": "20 ml"
+        },
+        {
+          "id": "drink:metropolitan",
+          "version": "Michael Ruhlman · orange bitters",
+          "role": "parts",
+          "amount": "½ tsp"
+        },
+        {
+          "id": "drink:whiskey-punch",
+          "version": "Shake & Stir · hot Irish whiskey",
+          "role": "parts",
+          "amount": "15 ml"
+        }
+      ]
+    },
+    {
+      "name": "Sloe Gin",
+      "id": "ingredient:sloe-gin",
+      "references": [
+        {
+          "id": "drink:charlie-chaplin",
+          "version": "Liquor.com · lime",
+          "role": "parts",
+          "amount": "1 fl oz"
+        }
+      ]
+    },
+    {
+      "name": "Sour Mix",
+      "id": "ingredient:sour-mix",
+      "references": [
+        {
+          "id": "drink:planters-punch",
+          "version": "Islands · sour mix",
+          "role": "parts",
+          "amount": "1.5 fl oz"
+        }
+      ]
+    },
+    {
+      "name": "Sugar",
+      "id": "ingredient:sugar",
+      "references": [
+        {
+          "id": "drink:commodore",
+          "version": "Social and Cocktail",
+          "role": "parts",
+          "amount": "0.5 tsp"
+        },
+        {
+          "id": "drink:jersey-flashlight",
+          "version": "No-flame adaptation",
+          "role": "parts",
+          "amount": "2 tbsp"
+        },
+        {
+          "id": "drink:old-fashioned",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "1 tsp"
+        },
+        {
+          "id": "drink:mint-julep",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "1 tsp"
+        },
+        {
+          "id": "drink:mojito",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "2 tsp"
+        },
+        {
+          "id": "drink:sazerac",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "1 cube"
+        },
+        {
+          "id": "drink:daiquiri",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "2 bar spoons"
+        }
+      ]
+    },
+    {
+      "name": "Sweet Vermouth",
+      "id": "ingredient:sweet-vermouth",
+      "references": [
+        {
+          "id": "drink:orange-blossom",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "1 fl oz"
+        },
+        {
+          "id": "drink:creole",
+          "version": "Schweppes",
+          "role": "parts",
+          "amount": "20 ml"
+        },
+        {
+          "id": "drink:manhattan",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "20 ml"
+        },
+        {
+          "id": "drink:million-dollar",
+          "version": "Difford’s Guide",
+          "role": "parts",
+          "amount": "0.75 fl oz"
+        },
+        {
+          "id": "drink:bronx",
+          "version": "Liquor.com · without bitters",
+          "role": "parts",
+          "amount": "0.25 fl oz"
+        },
+        {
+          "id": "drink:gin-and-it",
+          "version": "Difford’s Guide · served up",
+          "role": "parts",
+          "amount": "0.75 fl oz"
+        },
+        {
+          "id": "drink:star",
+          "version": "Kitchy Cooking · applejack and Angostura",
+          "role": "parts",
+          "amount": "1.5 fl oz"
+        },
+        {
+          "id": "drink:minnehaha",
+          "version": "Shake & Stir",
+          "role": "parts",
+          "amount": "20 ml"
+        },
+        {
+          "id": "drink:gin-sling",
+          "version": "Burning Witch Cocktails",
+          "role": "parts",
+          "amount": "1 fl oz"
+        },
+        {
+          "id": "drink:negroni",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "30 ml"
+        },
+        {
+          "id": "drink:journalist",
+          "version": "Difford’s Guide · without syrup",
+          "role": "parts",
+          "amount": "0.5 fl oz"
+        },
+        {
+          "id": "drink:martinez",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "45 ml"
+        },
+        {
+          "id": "drink:perfect-martini",
+          "version": "Difford’s Guide",
+          "role": "parts",
+          "amount": "0.75 fl oz"
+        },
+        {
+          "id": "drink:corpse-reviver",
+          "version": "No. 1 · Liquor.com",
+          "role": "parts",
+          "amount": "0.5 fl oz"
+        },
+        {
+          "id": "drink:waldorf",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "0.75 fl oz"
+        },
+        {
+          "id": "drink:saratoga",
+          "version": "DrinkBoy",
+          "role": "parts",
+          "amount": "0.75 fl oz"
+        },
+        {
+          "id": "drink:metropolitan",
+          "version": "Michael Ruhlman · orange bitters",
+          "role": "parts",
+          "amount": "1 fl oz"
+        },
+        {
+          "id": "drink:rob-roy",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "0.75 fl oz"
+        },
+        {
+          "id": "drink:vieux-carre",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "30 ml"
+        },
+        {
+          "id": "drink:adonis",
+          "version": "Liquor.com · fino",
+          "role": "parts",
+          "amount": "1.5 fl oz"
+        }
+      ]
+    },
+    {
+      "name": "Tequila",
+      "id": "ingredient:tequila",
+      "references": [
+        {
+          "id": "drink:margarita",
+          "version": "Classic",
+          "role": "parts",
+          "amount": "50 ml"
+        },
+        {
+          "id": "drink:margarita",
+          "version": "Tommy’s",
+          "role": "parts",
+          "amount": "2 fl oz"
+        },
+        {
+          "id": "drink:paloma",
+          "version": "https://iba-world.com/iba-cocktail/paloma/",
+          "role": "parts",
+          "amount": "50 ml"
+        },
+        {
+          "id": "drink:tequila-sunrise",
+          "version": "https://iba-world.com/iba-cocktail/tequila-sunrise/",
+          "role": "parts",
+          "amount": "45 ml"
+        }
+      ]
+    },
+    {
+      "name": "Tonic",
+      "id": "ingredient:tonic",
+      "references": [
+        {
+          "id": "drink:gin-and-tonic",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "4 fl oz"
+        }
+      ]
+    },
+    {
+      "name": "Triple Sec",
+      "id": "ingredient:triple-sec",
+      "references": [
+        {
+          "id": "drink:margarita",
+          "version": "Classic",
+          "role": "parts",
+          "amount": "20 ml"
+        },
+        {
+          "id": "drink:sidecar",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "20 ml"
+        }
+      ]
+    },
+    {
+      "name": "Vodka",
+      "id": "ingredient:vodka",
+      "references": [
+        {
+          "id": "drink:espresso-martini",
+          "version": "https://iba-world.com/iba-cocktail/espresso-martini/",
+          "role": "parts",
+          "amount": "50 ml"
+        },
+        {
+          "id": "drink:moscow-mule",
+          "version": "https://iba-world.com/iba-cocktail/moscow-mule/",
+          "role": "parts",
+          "amount": "45 ml"
+        },
+        {
+          "id": "drink:greyhound",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "1.5 fl oz"
+        },
+        {
+          "id": "drink:vesper",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "15 ml"
+        }
+      ]
+    },
+    {
+      "name": "Water",
+      "id": "ingredient:water",
+      "references": [
+        {
+          "id": "drink:old-fashioned",
+          "version": "Liquor.com",
+          "role": "parts",
+          "amount": "1 tsp"
+        },
+        {
+          "id": "drink:mint-julep",
+          "version": "IBA",
+          "role": "parts",
+          "amount": "2 tsp"
+        }
+      ]
+    },
+    {
+      "name": "Whiskey",
+      "id": "ingredient:whiskey",
+      "references": [
+        {
+          "id": "drink:whiskey-punch",
+          "version": "Shake & Stir · hot Irish whiskey",
+          "role": "parts",
+          "amount": "60 ml"
+        }
+      ]
+    }
+  ],
+  "glass": [
+    {
+      "name": "Coupe",
+      "drinks": [
+        "drink:daiquiri",
+        "drink:daiquiri",
+        "drink:gimlet",
+        "drink:commodore-no-2",
+        "drink:algonquin",
+        "drink:thanksgiving",
+        "drink:million-dollar",
+        "drink:gin-and-it",
+        "drink:minnehaha",
+        "drink:journalist",
+        "drink:obituary",
+        "drink:deauville",
+        "drink:waldorf",
+        "drink:metropolitan",
+        "drink:adonis"
+      ]
+    },
+    {
+      "name": "Hurricane",
+      "drinks": [
+        "drink:pina-colada"
+      ]
+    },
+    {
+      "name": "Old-Fashioned",
+      "drinks": [
+        "drink:mai-tai",
+        "drink:margarita",
+        "drink:amaretto-sour",
+        "drink:carajillo",
+        "drink:jersey",
+        "drink:old-fashioned",
+        "drink:greyhound",
+        "drink:sazerac",
+        "drink:negroni",
+        "drink:adirondack",
+        "drink:rusty-nail",
+        "drink:whiskey-sour",
+        "drink:planters-punch",
+        "drink:brandy-smash",
+        "drink:french-connection"
+      ]
+    },
+    {
+      "name": "Cocktail",
+      "drinks": [
+        "drink:margarita",
+        "drink:espresso-martini",
+        "drink:orange-blossom",
+        "drink:paradise",
+        "drink:bacardi",
+        "drink:commodore",
+        "drink:abbey",
+        "drink:sidecar",
+        "drink:brown-university",
+        "drink:creole",
+        "drink:dorflinger",
+        "drink:vesper",
+        "drink:bolo",
+        "drink:manhattan",
+        "drink:daiquiri",
+        "drink:algonquin",
+        "drink:last-word",
+        "drink:polar",
+        "drink:bronx",
+        "drink:star",
+        "drink:charlie-chaplin",
+        "drink:monkey-gland",
+        "drink:martinez",
+        "drink:corpse-reviver",
+        "drink:brandy-alexander",
+        "drink:saratoga",
+        "drink:rob-roy",
+        "drink:vieux-carre"
+      ]
+    },
+    {
+      "name": "Highball",
+      "drinks": [
+        "drink:paloma",
+        "drink:tequila-sunrise",
+        "drink:gin-and-tonic",
+        "drink:salty-dog",
+        "drink:gin-fizz",
+        "drink:gin-rickey",
+        "drink:john-collins",
+        "drink:horses-neck",
+        "drink:mojito",
+        "drink:cuba-libre",
+        "drink:highball"
+      ]
+    },
+    {
+      "name": "Mule mug",
+      "drinks": [
+        "drink:moscow-mule"
+      ]
+    },
+    {
+      "name": "Wine glass",
+      "drinks": [
+        "drink:aperol-spritz"
+      ]
+    },
+    {
+      "name": "Martini",
+      "drinks": [
+        "drink:golden-dawn",
+        "drink:pink-gin",
+        "drink:rosemary",
+        "drink:martini",
+        "drink:perfect-martini"
+      ]
+    },
+    {
+      "name": "Collins",
+      "drinks": [
+        "drink:tom-collins",
+        "drink:gin-buck",
+        "drink:gin-sling"
+      ]
+    },
+    {
+      "name": "Irish Coffee",
+      "drinks": [
+        "drink:jersey-flashlight",
+        "drink:whiskey-punch"
+      ]
+    },
+    {
+      "name": "Julep Cup",
+      "drinks": [
+        "drink:mint-julep"
+      ]
+    },
+    {
+      "name": "Champagne Flute",
+      "drinks": [
+        "drink:french-75"
+      ]
+    }
+  ]
+}

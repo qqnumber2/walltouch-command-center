@@ -339,8 +339,8 @@ export function PortraitShell({ now, snapshot, active, news, recipes, recipeImag
       /> : null;
   const shellContent = (active === "fruitNinja" || active === "dj") ? moduleContent : arrange
     ? <section ref={dialogRef} className="arrange-home-dialog" role="dialog" aria-modal="true" aria-label="Arrange Home">{stage}<section className="arrange-home-controls">{arrangeControls}{canRetryMotion && <Pressable onClick={retryMotion}>Retry motion</Pressable>}</section></section>
-    : <>{stage}
-      {!overlayContent && <QuickSettingsTrigger icon={isConceptTheme(definition.id) ? "settings" : "sliders"} disabled={quickSettingsOpen} onOpen={() => setQuickSettingsOpen(true)} />}
+    : <>{active === "cocktails" ? moduleContent : stage}
+      {!overlayContent && active !== "cocktails" && <QuickSettingsTrigger icon={isConceptTheme(definition.id) ? "settings" : "sliders"} disabled={quickSettingsOpen} onOpen={() => setQuickSettingsOpen(true)} />}
       <PortraitDock active={active} conceptTheme={isConceptTheme(definition.id) ? definition.id : undefined} disabled={quickSettingsOpen} onNavigate={(id) => void onNavigate(id)} onRetryMotion={canRetryMotion ? retryMotion : undefined} />
       {quickSettingsOpen && <QuickSettingsSheet
         soundFeedback={snapshot.settings.soundFeedback}

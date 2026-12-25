@@ -14,7 +14,7 @@ describe("theme layout definition authority", () => {
   test("parses one explicit definition for every visual theme in canonical order", () => {
     const parsed = parseThemeLayoutDefinitions(themeLayoutDefinitions);
     expect(parsed.map(({ id }) => id)).toEqual(visualThemeIds);
-    expect(new Set(parsed.map(({ id }) => id)).size).toBe(27);
+    expect(new Set(parsed.map(({ id }) => id)).size).toBe(29);
   });
 
   test.each([

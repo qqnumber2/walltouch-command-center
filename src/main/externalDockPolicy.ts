@@ -16,6 +16,7 @@ export function moduleUsesShellWindow({ activeModule }: ModuleWindowState): bool
     || activeModule === "tasks"
     || activeModule === "news"
     || activeModule === "recipes"
+    || activeModule === "cocktails"
     || activeModule === "robinhood"
     || activeModule === "chatgpt"
     || activeModule === "settings"

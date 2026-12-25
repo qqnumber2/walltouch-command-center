@@ -1534,6 +1534,60 @@
         ]
       },
       "bindings": []
+    },
+    {
+      "themeId": "nightcap",
+      "scenePlanId": "scene-v1/nightcap",
+      "layers": {
+        "basePlate": "nightcap-scene-master",
+        "header": null,
+        "frame": null,
+        "midground": [],
+        "foreground": []
+      },
+      "frame": {
+        "capInsets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": []
+    },
+    {
+      "themeId": "velvet",
+      "scenePlanId": "scene-v1/velvet",
+      "layers": {
+        "basePlate": "velvet-scene-master",
+        "header": null,
+        "frame": null,
+        "midground": [],
+        "foreground": []
+      },
+      "frame": {
+        "capInsets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "legalSpans": [
+          "4x3",
+          "4x2",
+          "2x3",
+          "2x2",
+          "1x2"
+        ]
+      },
+      "bindings": []
     }
   ]
 }

@@ -392,6 +392,21 @@ describe("WallTouch shell", () => {
     window.history.replaceState({}, "", "/");
   });
 
+  it("mounts only the saved theme when the first native snapshot is delayed", async () => {
+    buildProfileState.value = "release";
+    const { api } = installNavigationApi();
+    const saved = wallSnapshot();
+    let finish!: (next: WallTouchSnapshot) => void;
+    vi.mocked(api.getSnapshot).mockReturnValue(new Promise(resolve => { finish = resolve; }));
+    const view = render(<App />, { reactStrictMode: true });
+    expect(view.container.querySelector("[data-visual-theme]")).toBeNull();
+    expect(view.container.querySelector(".today-canvas")).toBeNull();
+    expect(api.getSnapshot).toHaveBeenCalledTimes(1);
+    await act(async () => finish({ ...saved, settings: { ...saved.settings, visualTheme: "nightcap" } }));
+    await waitFor(() => expect(view.container.querySelector(".portrait-shell")).toHaveAttribute("data-visual-theme", "nightcap"));
+    expect(view.container.querySelector(".nc-bar")).toBeInTheDocument();
+  });
+
   it("binds touch-trial evidence to the applied finite layout and real workflow view", async () => {
     buildProfileState.value = "qualification";
     window.history.replaceState({}, "", "/?qualificationRoute=qualification-touch");

@@ -5,8 +5,12 @@
 .touch-effects-settings { display: grid; gap: 10px; margin: 0 0 18px; padding: 18px; border: 1px solid var(--wt-border); border-radius: 18px; color: var(--wt-surfaceText); }
 .touch-effects-settings h2, .touch-effects-settings p { margin: 0; }
 .touch-effects-settings p { font-size: .88rem; color: var(--wt-mutedText); }
-.touch-effects-settings .wt-segmented { max-width: 540px; }
+.touch-effects-settings .wt-segmented { grid-template-columns: repeat(auto-fit, minmax(132px, 1fr)); }
+.touch-effects-settings .wt-segmented-label > span { padding-inline: 6px; }
 .touch-effects-preview { position: relative; isolation: isolate; height: 170px; overflow: hidden; border: 1px dashed var(--wt-border); border-radius: 12px; background: #142d3b; color: #daeff3; touch-action: none; user-select: none; }
 .touch-effects-preview > span { position: absolute; inset: 0; display: grid; place-content: center; padding: 20px; text-align: center; pointer-events: none; }
+.touch-effects-preview:has([data-touch-effects-mode="ink"]) { background: radial-gradient(ellipse at 40% 30%, #fff6dd, #e9d5b4); color: #48371e; border: 3px double #966e38; }
+.touch-effects-preview:has([data-touch-effects-mode="silver"]) { background: radial-gradient(ellipse at 50% 120%, #37445d, #111421); color: #e1e8f6; border: 3px double #9eabc0; }
+.touch-effects-preview:active > span { opacity: .2; }
 @media (prefers-reduced-motion: reduce), (forced-colors: active) { .touch-effects-layer { display: none; } }
 @media (forced-colors: active) { .touch-effects-preview { background: Canvas; color: CanvasText; border-color: CanvasText; } }

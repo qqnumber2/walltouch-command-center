@@ -1,4 +1,6 @@
 export const runtimeAssetUrls = Object.freeze({
+  "themes/velvet/scene-master.webp": new URL("../../assets/themes/velvet/scene-master.webp", import.meta.url).href,
+  "themes/nightcap/scene-master.webp": new URL("../../assets/themes/nightcap/scene-master.webp", import.meta.url).href,
   "themes/jarvis/scene-master.webp": new URL("../../assets/themes/jarvis/scene-master.webp", import.meta.url).href,
   "themes/regatta/scene-master.webp": new URL("../../assets/themes/regatta/scene-master.webp", import.meta.url).href,
   "themes/rainwild/scene-master.webp": new URL("../../assets/themes/rainwild/scene-master.webp", import.meta.url).href,

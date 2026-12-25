@@ -75,7 +75,7 @@ describe("V1 complete definitions", () => {
   });
 
   test("schema parses every production definition", () => {
-    expect(themeDefinitions).toHaveLength(27);
+    expect(themeDefinitions).toHaveLength(29);
     for (const definition of themeDefinitions) expect(themeDefinitionSchema.safeParse(definition).success).toBe(true);
   });
 

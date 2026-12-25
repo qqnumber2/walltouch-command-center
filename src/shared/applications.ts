@@ -21,6 +21,7 @@ export const applicationCatalog = [
   { id: "chatgpt-desktop", route: null, name: "ChatGPT Desktop", kind: "desktopApplication", availability: "available", pinned: false, canLaunch: true },
   { id: "spotify-desktop", route: null, name: "Spotify", kind: "desktopApplication", availability: "available", pinned: false, canLaunch: true },
   { id: "microsoft-edge", route: "edge", name: "Microsoft Edge", kind: "externalUrl", availability: "available", pinned: false, canLaunch: true },
+  { id: "cocktails", route: "cocktails", name: "Cocktails", kind: "native", availability: "available", pinned: false, canLaunch: true },
   { id: "recipes", route: "recipes", name: "Recipes", kind: "native", availability: "available", pinned: false, canLaunch: true },
   { id: "photos", route: "photos", name: "Photos", kind: "native", availability: "available", pinned: false, canLaunch: true },
   { id: "google-photos-web", route: null, name: "Google Photos website", kind: "externalUrl", availability: "available", pinned: false, canLaunch: true },

@@ -100,6 +100,7 @@ import { addToHome, dragTarget, legalDestinations, moveItem, moveToOrigin, remov
 import { formatAddAnnouncement, formatAddedAnnouncement, formatConflictAnnouncement, formatMovedAnnouncement, formatRejectedAnnouncement, formatRemovedAnnouncement, formatResetAnnouncement, formatResizedAnnouncement, formatSavedAnnouncement, formatSelectedAnnouncement, formatWriteFailureAnnouncement, type ArrangeFailure } from "./home/ArrangeHome";
 import type { ProvisioningSnapshot } from "../../shared/provisioning";
 import { ProvisioningView } from "./setup/ProvisioningView";
+import { CocktailMatrix } from "./cocktails/CocktailMatrix";
 import { FruitNinja } from "./fruitNinja/FruitNinja";
 import { MusicDJStudio } from "./dj/DJStudio";
 import { AppsShelf } from "./destinations/AppsShelf";
@@ -474,7 +475,8 @@ export function App({ themeAssetLoader, runtimeThemeComposition = null, installe
   const [installationReviewOpen, setInstallationReviewOpen] = useState(repairRequested);
   const [installationReviewBusy, setInstallationReviewBusy] = useState(false);
   const initialProvisioningRequest = useRef<Promise<ProvisioningSnapshot> | null>(null);
-  const [snapshotLoadFailed, setSnapshotLoadFailed] = useState(false);
+  const [startupState, setStartupState] = useState<"pending" | "ready" | "failed">(desktopApi ? "pending" : "ready");
+  const startupRead = useRef<Promise<WallTouchSnapshot> | null>(null);
   const [portraitOrientation, setPortraitOrientation] = useState<PortraitOrientation>(() => window.wallTouch ? "pending" : "portrait");
   const [wallClock, setWallClock] = useState(() => new Date());
   const transitionCoordinator = useRef(new TransitionCoordinator());
@@ -1332,8 +1334,15 @@ export function App({ themeAssetLoader, runtimeThemeComposition = null, installe
     if (!api) return;
     const initialConcealGeneration = appearanceConcealGeneration.current;
     let contentReadActive = true;
-    void api.getSnapshot().then((next) => {
-      if (!mounted.current) return;
+    // Reuse the in-flight native read if Strict Mode reattaches the effect.
+    const read = startupRead.current ??= api.getSnapshot();
+    const timeout = window.setTimeout(() => {
+      if (contentReadActive) setStartupState(current => current === "pending" ? "failed" : current);
+    }, 10000);
+    void read.then((next) => {
+      if (!contentReadActive || !mounted.current) return;
+      window.clearTimeout(timeout);
+      startupRead.current = null;
       setSceneSuspended(false);
       setSnapshot(next);
       if (!appearanceInitialized.current && appearancePhase.current === "idle") {
@@ -1347,10 +1356,14 @@ export function App({ themeAssetLoader, runtimeThemeComposition = null, installe
         else if (themeAssetLoader) setCandidateState({ status: "failed", theme: initialAppearance.visualTheme, generation: candidateGeneration.current, failure: "current" });
         else setCandidateState({ status: "ready", theme: initialAppearance.visualTheme, generation: candidateGeneration.current });
       }
+      setStartupState("ready");
       setNews(newsFromToday(next));
       commitActive(repairRequested ? "settings" : next.activeRoute);
     }).catch(() => {
-      if (mounted.current) setSnapshotLoadFailed(true);
+      if (!contentReadActive || !mounted.current) return;
+      window.clearTimeout(timeout);
+      startupRead.current = null;
+      setStartupState("failed");
     });
     queueMicrotask(() => { if (contentReadActive) void refreshPhotos(); });
     void api.listRecipes().then(
@@ -1443,6 +1456,7 @@ export function App({ themeAssetLoader, runtimeThemeComposition = null, installe
       : () => undefined;
     return () => {
       contentReadActive = false;
+      window.clearTimeout(timeout);
       photosLoadGeneration.current += 1;
       offNavigate();
       offSnapshot();
@@ -1545,7 +1559,7 @@ export function App({ themeAssetLoader, runtimeThemeComposition = null, installe
     if (id === "board") {
       let entry: { pageId: string; sceneId: string } | null = null;
       const homeTheme = renderedAppearanceRef.current.visualTheme;
-      if (activeRef.current === "today" && (homeTheme === "studio" || homeTheme === "playhouse") && window.wallTouch?.getBoard) {
+      if (activeRef.current === "today" && (homeTheme === "studio" || homeTheme === "velvet" || homeTheme === "nightcap" || homeTheme === "playhouse") && window.wallTouch?.getBoard) {
         try {
           // The inline board's first save can create this page while Home is still showing
           // an older snapshot. Resolve its actual owner before mounting Board.
@@ -1567,7 +1581,7 @@ export function App({ themeAssetLoader, runtimeThemeComposition = null, installe
     pendingNavigation.current = navigation;
     let navigationCompleted = false;
     try {
-      if (["today", "home-control", "media", "remote", "board", "apps", "calendar", "tasks", "news", "photos", "recipes", "robinhood", "chatgpt", "settings", "fruitNinja", "dj"].includes(id)) {
+      if (["today", "home-control", "media", "remote", "board", "apps", "calendar", "tasks", "news", "photos", "recipes", "robinhood", "chatgpt", "settings", "fruitNinja", "dj", "cocktails"].includes(id)) {
         // The Board freezes editors while saving. Commit immediately after success
         // so a cancelled animation cannot strand those editors in the frozen state.
         const primarySlide = flags.immersiveInterfaceEnabled
@@ -1581,7 +1595,7 @@ export function App({ themeAssetLoader, runtimeThemeComposition = null, installe
       }
 
       if (!window.wallTouch) {
-        if (!["today", "home-control", "media", "remote", "board", "apps", "calendar", "tasks", "news", "photos", "recipes", "robinhood", "chatgpt", "settings", "fruitNinja", "dj"].includes(id)) {
+        if (!["today", "home-control", "media", "remote", "board", "apps", "calendar", "tasks", "news", "photos", "recipes", "robinhood", "chatgpt", "settings", "fruitNinja", "dj", "cocktails"].includes(id)) {
           const label = id === "pokemon" ? "Pokemon Guide" : moduleMeta[id].label;
           setNotice(id === "trafficLab" || id === "pokemon"
             ? `${label} is available inside the installed WallTouch app.`
@@ -2150,8 +2164,12 @@ export function App({ themeAssetLoader, runtimeThemeComposition = null, installe
     }
   };
 
-  if ((safeRecoveryActive && !repairRequested) || snapshotLoadFailed) {
+  if ((safeRecoveryActive && !repairRequested) || startupState === "failed") {
     return <SafeModeHome snapshot={snapshot} />;
+  }
+  // Match the window background without mounting a throwaway Home scene.
+  if (startupState === "pending") {
+    return <div aria-busy="true" aria-label="Opening WallTouch" role="status" style={{ position: "fixed", inset: 0, background: "#06151b" }} />;
   }
 
   const qualificationFixture = isTodayProofFixture(qualificationCaptureState) ? qualificationTodaySnapshot() : undefined;
@@ -2265,6 +2283,8 @@ export function App({ themeAssetLoader, runtimeThemeComposition = null, installe
             }
           }}
         />;
+      case "cocktails":
+        return <CocktailMatrix still={paintedSnapshot.settings.motionLevel === "still" || sceneSuspended || quickSettingsVisible} />;
       case "fruitNinja":
         return <FruitNinja onExit={() => void navigate("apps")} suspended={sceneSuspended || quickSettingsVisible} />;
       case "dj":

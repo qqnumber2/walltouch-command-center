@@ -35,6 +35,7 @@ export function HomeThemedClock({ hero, visualTheme }: {
   readonly hero: TodayViewModel["hero"];
   readonly visualTheme: VisualThemeId;
 }): JSX.Element {
+  if (visualTheme === "velvet" || visualTheme === "nightcap") return <div className="home-themed-clock" data-clock-theme={visualTheme}><HeroClock hero={hero} variant="editorial" /></div>;
   if (visualTheme === "jarvis") return <div className="home-themed-clock" data-clock-theme={visualTheme}><HeroClock hero={hero} variant="instrument" /></div>;
   if (isWorldTheme(visualTheme)) return <div className="home-themed-clock world-widget" data-clock-theme={visualTheme}><HeroClock hero={hero} variant="canopy" /></div>;
   if (isPurposeTheme(visualTheme)) {

@@ -29,14 +29,20 @@ export function TouchEffectsSettings({ settings, onUpdate, suspended = false, sa
   };
   return <section id="settings-touch-effects" tabIndex={-1} className="touch-effects-settings" data-touch-effects-settings aria-labelledby="touch-effects-title">
     <h2 id="touch-effects-title">Touch effects</h2>
-    <p>Follows your touch across WallTouch, including scrolling and page swipes, even with a Still background. Visual feedback, not physical vibration; sound is separate.</p>
-    <SegmentedSelection<TouchEffectsMode> value={draft} options={[{ value: "off", label: "Off" }, { value: "subtle", label: "Subtle" }, { value: "lightning", label: "Lightning" }]} label="Touch effects" onChange={persist} disabled={pending || safeMode} />
+    <p>Visual feedback follows your finger or pen, even with a Still background. Sound is separate.</p>
+    <SegmentedSelection<TouchEffectsMode> value={draft} options={[
+      { value: "off", label: "Off" },
+      { value: "subtle", label: "Subtle" },
+      { value: "lightning", label: "Lightning" },
+      { value: "ink", label: "Quill Ink" },
+      { value: "silver", label: "Silver Dust" }
+    ]} label="Touch effects" onChange={persist} disabled={pending || safeMode} />
     {failed && <><p role="alert">The touch effects setting could not be saved.</p><Pressable onClick={() => persist(failed)}>Retry touch effects</Pressable></>}
     {paused && <p>Preview paused: accessibility, recovery or display sleep protection is active.</p>}
     <div ref={previewRef} className="touch-effects-preview" data-touch-effects-preview data-wt-contact-owner="touch-effects-preview" role="region" aria-label="Touch effects preview">
       {/* This exclusion marker keeps the Home pager out of the dedicated pad;
           the decoration itself never registers an input owner or captures input. */}
-      <span>{draft === "off" ? "Choose Subtle or Lightning to preview." : "Draw here with a finger, pen, or pressed mouse."}</span>
+      <span>{draft === "off" ? "Choose an effect to try it here." : "Tap or draw here with a finger, pen, or pressed mouse."}</span>
       <TouchEffectsLayer targetRef={previewRef} mode={draft} scope="preview" disabled={paused} />
     </div>
   </section>;

@@ -3,7 +3,7 @@ import { z } from "zod";
 export const visualThemeIds = [
   "open-house", "gallery-two", "colorful", "techno", "deep-space", "deep-sea", "fantasy", "nature",
   "signal-lattice", "bathysphere", "moonlit-archive", "living-canopy", "living-canopy-cinematic", "aurora-falls-cinematic",
-  "solstice", "orbital", "studio", "voltage", "stillwater", "playhouse", "regatta", "rainwild", "edition", "spellbound", "mixtape", "patchwork", "jarvis"
+  "solstice", "orbital", "studio", "voltage", "stillwater", "playhouse", "regatta", "rainwild", "edition", "spellbound", "mixtape", "patchwork", "jarvis", "nightcap", "velvet"
 ] as const;
 
 export const visualThemeIdSchema = z.enum(visualThemeIds);
@@ -13,12 +13,12 @@ export type PurposeThemeId = "voltage" | "stillwater" | "playhouse";
 export const worldThemeIds = ["regatta", "rainwild", "edition", "spellbound", "mixtape", "patchwork"] as const;
 export type WorldThemeId = (typeof worldThemeIds)[number];
 export function isWorldTheme(id: string): id is WorldThemeId { return (worldThemeIds as readonly string[]).includes(id); }
-export type ConceptThemeId = "jarvis" | "solstice" | "orbital" | "studio" | PurposeThemeId | WorldThemeId;
+export type ConceptThemeId = "velvet" | "nightcap" | "jarvis" | "solstice" | "orbital" | "studio" | PurposeThemeId | WorldThemeId;
 export function isPurposeTheme(id: string): id is PurposeThemeId {
   return id === "voltage" || id === "stillwater" || id === "playhouse";
 }
 export function isConceptTheme(id: string): id is ConceptThemeId {
-  return id === "jarvis" || id === "solstice" || id === "orbital" || id === "studio" || isPurposeTheme(id) || isWorldTheme(id);
+  return id === "velvet" || id === "nightcap" || id === "jarvis" || id === "solstice" || id === "orbital" || id === "studio" || isPurposeTheme(id) || isWorldTheme(id);
 }
 
 export type ThemeCollection = "anchor" | "cinematic" | "illustrated";
@@ -55,5 +55,7 @@ export const themeCatalog = [
   { id: "spellbound", label: "Spellbound", collection: "illustrated" },
   { id: "mixtape", label: "Mixtape", collection: "illustrated" },
   { id: "patchwork", label: "Patchwork", collection: "illustrated" },
-  { id: "jarvis", label: "JARVIS", collection: "illustrated" }
+  { id: "jarvis", label: "JARVIS", collection: "illustrated" },
+  { id: "nightcap", label: "Nightcap", collection: "illustrated" },
+  { id: "velvet", label: "Velvet Hour", collection: "illustrated" },
 ] as const satisfies readonly ThemeCatalogEntry[];

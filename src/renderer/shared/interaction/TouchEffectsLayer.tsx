@@ -52,7 +52,7 @@ export function TouchEffectsLayer({ targetRef, mode = "off", scope, disabled = f
     let paintedCanvas: HTMLCanvasElement | null = null;
     let context: CanvasRenderingContext2D | null = null;
     let paintedRegion: { x: number; y: number; width: number; height: number } | null = null;
-    const engine = new TouchEffectsEngine();
+    const engine = new TouchEffectsEngine(mode);
     let frame: number | null = null;
     let session: { id: number; pointerType: string; touchId: number | null } | null = null;
     let touchCount = 0, tainted = false, lastPulseAt = -Infinity;
@@ -112,7 +112,7 @@ export function TouchEffectsLayer({ targetRef, mode = "off", scope, disabled = f
     const schedule = (): void => { if (frame === null) frame = requestAnimationFrame(paint); };
     const follow = (x: number, y: number, initial = false): void => {
       const now = performance.now();
-      if (mode === "lightning") engine.addPoint(x, y, now);
+      if (mode !== "subtle") engine.addPoint(x, y, now);
       if (initial || mode === "subtle" && now - lastPulseAt >= 45) {
         engine.addPulse(x, y, now); lastPulseAt = now;
       }
@@ -127,6 +127,7 @@ export function TouchEffectsLayer({ targetRef, mode = "off", scope, disabled = f
       const target = targetRef?.current;
       if (!(element instanceof Element) || target && !target.contains(element)
         || scope === "preview" && !target || element.closest("[data-touch-effects-exclude]")
+        || (mode === "ink" || mode === "silver") && element.closest('[data-wt-contact-owner="studio-home-drawing"]')
         || scope !== "preview" && element.closest("[data-touch-effects-preview]") || !displayed(element)) return;
       if (scope !== "preview") {
         // Native modal dialogs and the keyboard popover are above body z-index.

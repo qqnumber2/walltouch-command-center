@@ -44,10 +44,12 @@ describe("theme catalog", () => {
       { id: "spellbound", label: "Spellbound", collection: "illustrated" },
       { id: "mixtape", label: "Mixtape", collection: "illustrated" },
       { id: "patchwork", label: "Patchwork", collection: "illustrated" },
-      { id: "jarvis", label: "JARVIS", collection: "illustrated" }
+      { id: "jarvis", label: "JARVIS", collection: "illustrated" },
+      { id: "nightcap", label: "Nightcap", collection: "illustrated" },
+      { id: "velvet", label: "Velvet Hour", collection: "illustrated" },
     ]);
     expect(visualThemeIds).toEqual(themeCatalog.map(({ id }) => id));
-    expect(new Set(themeCatalog.map(({ id }) => id)).size).toBe(27);
-    expect(new Set(themeCatalog.map(({ label }) => label)).size).toBe(27);
+    expect(new Set(themeCatalog.map(({ id }) => id)).size).toBe(29);
+    expect(new Set(themeCatalog.map(({ label }) => label)).size).toBe(29);
   });
 });

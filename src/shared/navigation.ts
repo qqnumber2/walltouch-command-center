@@ -7,6 +7,7 @@ export const detailRouteIds = [
   "news",
   "photos",
   "recipes",
+  "cocktails",
   "chatgpt",
   "edge",
   "trafficLab",

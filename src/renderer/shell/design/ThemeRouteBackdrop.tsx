@@ -31,6 +31,8 @@ export const routeArtwork = {
   "spellbound": new URL("../../assets/themes/spellbound/scene-master.webp", import.meta.url).href,
   "mixtape": new URL("../../assets/themes/mixtape/scene-master.webp", import.meta.url).href,
   "patchwork": new URL("../../assets/themes/patchwork/scene-master.webp", import.meta.url).href,
+  "velvet": new URL("../../assets/themes/velvet/scene-master.webp", import.meta.url).href,
+  "nightcap": new URL("../../assets/themes/nightcap/scene-master.webp", import.meta.url).href,
   "jarvis": new URL("../../assets/themes/jarvis/scene-master.webp", import.meta.url).href,
 } satisfies Record<VisualThemeId, string>;
 

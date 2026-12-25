@@ -9,8 +9,8 @@ import {
 
 describe("route surface definition authority", () => {
   test("gives every visual theme a distinct, frozen material identity", () => {
-    expect(visualThemeIds.map((id) => routeSurfaceForTheme(id).identity)).toHaveLength(27);
-    expect(new Set(visualThemeIds.map((id) => routeSurfaceForTheme(id).identity)).size).toBe(27);
+    expect(visualThemeIds.map((id) => routeSurfaceForTheme(id).identity)).toHaveLength(29);
+    expect(new Set(visualThemeIds.map((id) => routeSurfaceForTheme(id).identity)).size).toBe(29);
     expect(Object.isFrozen(routeSurfaceDefinitions)).toBe(true);
     expect(routeSurfaceDefinitions.every((definition) => Object.isFrozen(definition))).toBe(true);
   });
@@ -58,6 +58,8 @@ describe("route surface definition authority", () => {
       "signal-lattice": '"WallTouch Space Grotesk"',
       bathysphere: '"WallTouch Barlow Condensed"',
       "moonlit-archive": '"WallTouch Cormorant Garamond"',
+      velvet: '"WallTouch Cormorant Garamond"',
+      nightcap: '"WallTouch Cormorant Garamond"',
       "living-canopy": '"WallTouch Manrope"',
       "living-canopy-cinematic": '"WallTouch Manrope"',
       solstice: '"WallTouch Cormorant Garamond"',

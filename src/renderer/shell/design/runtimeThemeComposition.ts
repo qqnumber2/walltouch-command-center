@@ -10,6 +10,8 @@ const normalizedRect = z.strictObject({ x: unit, y: unit, width: unit.positive()
   .refine((rect) => rect.x + rect.width <= 1 && rect.y + rect.height <= 1, "Corridor must remain within the stage.");
 const assetId = z.string().regex(/^[a-z0-9][a-z0-9-]*$/);
 const retainedPackages: Partial<Record<VisualThemeId, { label: string; basePlate: string; midground: readonly string[]; description: string }>> = {
+  velvet: { label: "Velvet Hour", basePlate: "velvet-scene-master", midground: [], description: "Velvet jazz club" },
+  nightcap: { label: "Nightcap", basePlate: "nightcap-scene-master", midground: [], description: "London speakeasy" },
   jarvis: { label: "JARVIS", basePlate: "jarvis-scene-master", midground: [], description: "original vector command center" },
   regatta: { label: "Regatta", basePlate: "regatta-scene-master", midground: [], description: "approved scene master" },
   rainwild: { label: "Rainwild", basePlate: "rainwild-scene-master", midground: [], description: "approved scene master" },

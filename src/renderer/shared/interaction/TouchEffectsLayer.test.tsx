@@ -1,17 +1,19 @@
 import { act, fireEvent, render } from "@testing-library/react";
 import { useRef } from "react";
 import { TouchEffectsLayer } from "./TouchEffectsLayer";
+import type { TouchEffectsMode } from "./touchEffectsEngine";
 import { installWindowWakeGuard } from "./WakeGuard";
 
 const callbacks = new Map<number, FrameRequestCallback>();
 let nextFrame = 0;
-const context = { clearRect: vi.fn(), setTransform: vi.fn(), beginPath: vi.fn(), moveTo: vi.fn(), lineTo: vi.fn(), stroke: vi.fn(), arc: vi.fn() };
+const context = { clearRect: vi.fn(), setTransform: vi.fn(), beginPath: vi.fn(), moveTo: vi.fn(), lineTo: vi.fn(), stroke: vi.fn(), arc: vi.fn(),
+  closePath: vi.fn(), save: vi.fn(), restore: vi.fn(), fill: vi.fn(), quadraticCurveTo: vi.fn() };
 
-function Fixture({ mode = "lightning", disabled = false, scope = "preview" }: { mode?: "off" | "subtle" | "lightning"; disabled?: boolean; scope?: "home" | "preview" }) {
+function Fixture({ mode = "lightning", disabled = false, scope = "preview" }: { mode?: TouchEffectsMode; disabled?: boolean; scope?: "home" | "preview" }) {
   const ref = useRef<HTMLDivElement>(null);
   return <div ref={ref} data-testid="surface" data-touch-effects-preview={scope === "preview" ? "" : undefined}>
     <div data-testid="background">Background</div><input aria-label="Secret" type="password" />
-    <div data-studio-board><canvas data-testid="board" /></div>
+    <div data-studio-board><canvas data-testid="board" data-wt-contact-owner="studio-home-drawing" /></div>
     <button data-testid="button">A control</button>
     <div data-portrait-dock><button data-testid="dock">Home</button></div>
     <div data-route-swipe-handle data-testid="swipe-handle">Swipe</div>
@@ -52,8 +54,33 @@ it("has no idle RAF, paints a real stroke without canceling input, and stops aft
   expect(callbacks.size).toBe(0);
 });
 
-it("clears active lightning and admits no decoration while blacked out", () => {
-  const view = render(<Fixture />);
+it.each(["ink", "silver"] as const)("paints %s taps and trails, leaves handwriting alone, and stops when faded", mode => {
+  let now = 100;
+  vi.spyOn(performance, "now").mockImplementation(() => now);
+  const view = render(<Fixture mode={mode} scope="home" />);
+  const board = view.getByTestId("board");
+  pointer(board, "pointerdown");
+  pointer(board, "pointermove", 60);
+  pointer(board, "pointerup", 60);
+  expect(callbacks.size).toBe(0);
+  const button = view.getByTestId("button");
+  pointer(button, "pointerdown", 20);
+  paintFrame();
+  expect(context.fill).toHaveBeenCalled();
+  context.quadraticCurveTo.mockClear();
+  now += 30;
+  pointer(button, "pointermove", 95);
+  pointer(button, "pointerup", 95);
+  paintFrame();
+  expect(context.quadraticCurveTo).toHaveBeenCalled();
+  expect(context.closePath).toHaveBeenCalledOnce();
+  now += 500;
+  paintFrame();
+  expect(callbacks.size).toBe(0);
+});
+
+it.each(["lightning", "ink", "silver"] as const)("clears active %s and admits no decoration while blacked out", mode => {
+  const view = render(<Fixture mode={mode} />);
   pointer(view.getByTestId("background"), "pointerdown");
   expect(callbacks.size).toBe(1);
   act(() => { document.documentElement.dataset.walltouchBlackout = "true"; window.dispatchEvent(new Event("walltouch:blackout")); });

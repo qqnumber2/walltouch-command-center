@@ -1,0 +1,1130 @@
+{
+  "version": 1,
+  "scope": "Requirements inventory, not a recipe database. Original black portrait edition. Read each side from the top down. Display spelling normalized. Preserve every named slot.",
+  "source": "https://iibawards-prod.s3.amazonaws.com/app/public/ckeditor_assets/attachments/36/popchartlab_cocktails_high_res.jpg",
+  "article": "https://www.fastcompany.com/1668928/pop-chart-labs-on-how-they-made-their-intoxicatingly-fun-infographic-of-cocktails",
+  "articleCount": 68,
+  "expected": {
+    "drinks": 69,
+    "wheel": 40,
+    "mixer": 17,
+    "garnish": 11,
+    "glass": 8
+  },
+  "groups": [
+    {
+      "section": "wheel",
+      "group": "Distilled spirits and related bottles",
+      "entries": [
+        {
+          "id": "ingredient:gin",
+          "name": "Gin"
+        },
+        {
+          "id": "ingredient:sloe-gin",
+          "name": "Sloe Gin"
+        },
+        {
+          "id": "ingredient:plymouth-gin",
+          "name": "Plymouth Gin"
+        },
+        {
+          "id": "ingredient:london-gin",
+          "name": "London Gin"
+        },
+        {
+          "id": "ingredient:vodka",
+          "name": "Vodka"
+        },
+        {
+          "id": "ingredient:rum",
+          "name": "Rum"
+        },
+        {
+          "id": "ingredient:light-rum",
+          "name": "Light Rum"
+        },
+        {
+          "id": "ingredient:dark-rum",
+          "name": "Dark Rum"
+        },
+        {
+          "id": "ingredient:whiskey",
+          "name": "Whiskey"
+        },
+        {
+          "id": "ingredient:bourbon",
+          "name": "Bourbon"
+        },
+        {
+          "id": "ingredient:apple-whiskey",
+          "name": "Apple Whiskey"
+        },
+        {
+          "id": "ingredient:rye-whiskey",
+          "name": "Rye Whiskey"
+        },
+        {
+          "id": "ingredient:scotch-whiskey",
+          "name": "Scotch Whiskey"
+        },
+        {
+          "id": "ingredient:absinthe",
+          "name": "Absinthe"
+        },
+        {
+          "id": "ingredient:applejack",
+          "name": "Applejack"
+        },
+        {
+          "id": "ingredient:brandy",
+          "name": "Brandy"
+        },
+        {
+          "id": "ingredient:apricot-brandy",
+          "name": "Apricot Brandy"
+        },
+        {
+          "id": "ingredient:apple-brandy",
+          "name": "Apple Brandy"
+        },
+        {
+          "id": "ingredient:calvados",
+          "name": "Calvados"
+        },
+        {
+          "id": "ingredient:cognac",
+          "name": "Cognac"
+        }
+      ]
+    },
+    {
+      "section": "wheel",
+      "group": "Liqueurs",
+      "entries": [
+        {
+          "id": "ingredient:benedictine",
+          "name": "Benedictine"
+        },
+        {
+          "id": "ingredient:curacao",
+          "name": "Curaçao"
+        },
+        {
+          "id": "ingredient:cointreau",
+          "name": "Cointreau"
+        },
+        {
+          "id": "ingredient:triple-sec",
+          "name": "Triple Sec"
+        },
+        {
+          "id": "ingredient:creme-de-cacao",
+          "name": "Creme de Cacao"
+        },
+        {
+          "id": "ingredient:maraschino-liqueur",
+          "name": "Maraschino Liqueur"
+        },
+        {
+          "id": "ingredient:amaretto",
+          "name": "Amaretto"
+        },
+        {
+          "id": "ingredient:green-chartreuse",
+          "name": "Green Chartreuse"
+        },
+        {
+          "id": "ingredient:drambuie",
+          "name": "Drambuie"
+        }
+      ]
+    },
+    {
+      "section": "wheel",
+      "group": "Bitters and aperitifs",
+      "entries": [
+        {
+          "id": "ingredient:campari",
+          "name": "Campari"
+        },
+        {
+          "id": "ingredient:peychauds-bitters",
+          "name": "Peychaud’s Bitters"
+        },
+        {
+          "id": "ingredient:orange-bitters",
+          "name": "Orange Bitters"
+        },
+        {
+          "id": "ingredient:angostura-bitters",
+          "name": "Angostura Bitters"
+        },
+        {
+          "id": "ingredient:aromatic-bitters",
+          "name": "Aromatic Bitters"
+        },
+        {
+          "id": "ingredient:peach-bitters",
+          "name": "Peach Bitters"
+        }
+      ]
+    },
+    {
+      "section": "wheel",
+      "group": "Wine and fortified wine",
+      "entries": [
+        {
+          "id": "ingredient:lillet-blanc",
+          "name": "Lillet Blanc"
+        },
+        {
+          "id": "ingredient:champagne",
+          "name": "Champagne"
+        },
+        {
+          "id": "ingredient:dry-vermouth",
+          "name": "Dry Vermouth"
+        },
+        {
+          "id": "ingredient:sherry",
+          "name": "Sherry"
+        },
+        {
+          "id": "ingredient:sweet-vermouth",
+          "name": "Sweet Vermouth"
+        }
+      ]
+    },
+    {
+      "section": "mixer",
+      "group": "Cordials",
+      "entries": [
+        {
+          "id": "ingredient:raspberry-syrup",
+          "name": "Raspberry Syrup"
+        },
+        {
+          "id": "ingredient:sour-mix",
+          "name": "Sour Mix"
+        },
+        {
+          "id": "ingredient:simple-syrup",
+          "name": "Simple Syrup"
+        },
+        {
+          "id": "ingredient:grenadine",
+          "name": "Grenadine"
+        }
+      ]
+    },
+    {
+      "section": "mixer",
+      "group": "Juices",
+      "entries": [
+        {
+          "id": "ingredient:lemon-juice",
+          "name": "Lemon Juice"
+        },
+        {
+          "id": "ingredient:orange-juice",
+          "name": "Orange Juice"
+        },
+        {
+          "id": "ingredient:lime-juice",
+          "name": "Lime Juice"
+        },
+        {
+          "id": "ingredient:pineapple-juice",
+          "name": "Pineapple Juice"
+        },
+        {
+          "id": "ingredient:grapefruit-juice",
+          "name": "Grapefruit Juice"
+        }
+      ]
+    },
+    {
+      "section": "mixer",
+      "group": "Sodas",
+      "entries": [
+        {
+          "id": "ingredient:club-soda",
+          "name": "Club Soda"
+        },
+        {
+          "id": "ingredient:ginger-ale",
+          "name": "Ginger Ale"
+        },
+        {
+          "id": "ingredient:tonic",
+          "name": "Tonic"
+        },
+        {
+          "id": "ingredient:cola",
+          "name": "Cola"
+        }
+      ]
+    },
+    {
+      "section": "mixer",
+      "group": "Condiments",
+      "entries": [
+        {
+          "id": "ingredient:egg-white",
+          "name": "Egg White"
+        },
+        {
+          "id": "ingredient:sugar",
+          "name": "Sugar"
+        }
+      ]
+    },
+    {
+      "section": "mixer",
+      "group": "Other mixers",
+      "entries": [
+        {
+          "id": "ingredient:hot-water",
+          "name": "Hot Water"
+        },
+        {
+          "id": "ingredient:cream",
+          "name": "Cream"
+        }
+      ]
+    },
+    {
+      "section": "garnish",
+      "group": "Fruit garnishes",
+      "entries": [
+        {
+          "id": "ingredient:olive",
+          "name": "Olive"
+        },
+        {
+          "id": "ingredient:lime-wedge",
+          "name": "Lime Wedge"
+        },
+        {
+          "id": "ingredient:lime-peel",
+          "name": "Lime Peel"
+        },
+        {
+          "id": "ingredient:orange-slice",
+          "name": "Orange Slice"
+        },
+        {
+          "id": "ingredient:lemon-twist",
+          "name": "Lemon Twist"
+        },
+        {
+          "id": "ingredient:lemon-peel",
+          "name": "Lemon Peel"
+        },
+        {
+          "id": "ingredient:lemon-wedge",
+          "name": "Lemon Wedge"
+        },
+        {
+          "id": "ingredient:maraschino-cherry",
+          "name": "Maraschino Cherry"
+        }
+      ]
+    },
+    {
+      "section": "garnish",
+      "group": "Other garnishes",
+      "entries": [
+        {
+          "id": "ingredient:mint",
+          "name": "Mint"
+        },
+        {
+          "id": "ingredient:salt",
+          "name": "Salt"
+        },
+        {
+          "id": "ingredient:nutmeg",
+          "name": "Nutmeg"
+        }
+      ]
+    },
+    {
+      "section": "glass",
+      "group": "Glassware",
+      "entries": [
+        {
+          "id": "glass:irish-coffee",
+          "name": "Irish Coffee"
+        },
+        {
+          "id": "glass:martini",
+          "name": "Martini"
+        },
+        {
+          "id": "glass:old-fashioned",
+          "name": "Old-Fashioned"
+        },
+        {
+          "id": "glass:cocktail",
+          "name": "Cocktail"
+        },
+        {
+          "id": "glass:champagne-flute",
+          "name": "Champagne Flute"
+        },
+        {
+          "id": "glass:collins",
+          "name": "Collins"
+        },
+        {
+          "id": "glass:highball",
+          "name": "Highball"
+        },
+        {
+          "id": "glass:hurricane",
+          "name": "Hurricane"
+        }
+      ]
+    }
+  ],
+  "drinks": [
+    {
+      "slot": "R01",
+      "id": "drink:gin-and-tonic",
+      "name": "Gin and Tonic",
+      "centerPermille": [
+        556,
+        348
+      ]
+    },
+    {
+      "slot": "R02",
+      "id": "drink:golden-dawn",
+      "name": "Golden Dawn",
+      "centerPermille": [
+        578,
+        352
+      ]
+    },
+    {
+      "slot": "R03",
+      "id": "drink:orange-blossom",
+      "name": "Orange Blossom",
+      "centerPermille": [
+        603,
+        357
+      ]
+    },
+    {
+      "slot": "R04",
+      "id": "drink:tom-collins",
+      "name": "Tom Collins",
+      "centerPermille": [
+        625,
+        363
+      ]
+    },
+    {
+      "slot": "R05",
+      "id": "drink:pink-gin",
+      "name": "Pink Gin",
+      "centerPermille": [
+        650,
+        370
+      ]
+    },
+    {
+      "slot": "R06",
+      "id": "drink:paradise",
+      "name": "Paradise",
+      "centerPermille": [
+        672,
+        379
+      ]
+    },
+    {
+      "slot": "R07",
+      "id": "drink:gin-buck",
+      "name": "Gin Buck",
+      "centerPermille": [
+        691,
+        389
+      ]
+    },
+    {
+      "slot": "R08",
+      "id": "drink:salty-dog",
+      "name": "Salty Dog",
+      "centerPermille": [
+        713,
+        400
+      ]
+    },
+    {
+      "slot": "R09",
+      "id": "drink:gin-fizz",
+      "name": "Gin Fizz",
+      "centerPermille": [
+        728,
+        411
+      ]
+    },
+    {
+      "slot": "R10",
+      "id": "drink:gin-rickey",
+      "name": "Gin Rickey",
+      "centerPermille": [
+        744,
+        422
+      ]
+    },
+    {
+      "slot": "R11",
+      "id": "drink:bacardi",
+      "name": "Bacardi",
+      "centerPermille": [
+        756,
+        433
+      ]
+    },
+    {
+      "slot": "R12",
+      "id": "drink:commodore",
+      "name": "Commodore",
+      "centerPermille": [
+        769,
+        444
+      ]
+    },
+    {
+      "slot": "R13",
+      "id": "drink:abbey",
+      "name": "Abbey",
+      "centerPermille": [
+        781,
+        457
+      ]
+    },
+    {
+      "slot": "R14",
+      "id": "drink:jersey-flashlight",
+      "name": "Jersey Flashlight",
+      "centerPermille": [
+        791,
+        468
+      ]
+    },
+    {
+      "slot": "R15",
+      "id": "drink:jersey",
+      "name": "Jersey",
+      "centerPermille": [
+        800,
+        479
+      ]
+    },
+    {
+      "slot": "R16",
+      "id": "drink:sidecar",
+      "name": "Sidecar",
+      "centerPermille": [
+        806,
+        492
+      ]
+    },
+    {
+      "slot": "R17",
+      "id": "drink:old-fashioned",
+      "name": "Old-Fashioned",
+      "centerPermille": [
+        813,
+        503
+      ]
+    },
+    {
+      "slot": "R18",
+      "id": "drink:commodore-no-2",
+      "name": "Commodore No. 2",
+      "centerPermille": [
+        816,
+        514
+      ]
+    },
+    {
+      "slot": "R19",
+      "id": "drink:john-collins",
+      "name": "John Collins",
+      "centerPermille": [
+        819,
+        525
+      ]
+    },
+    {
+      "slot": "R20",
+      "id": "drink:brown-university",
+      "name": "Brown University",
+      "centerPermille": [
+        822,
+        538
+      ]
+    },
+    {
+      "slot": "R21",
+      "id": "drink:rosemary",
+      "name": "Rosemary",
+      "centerPermille": [
+        825,
+        549
+      ]
+    },
+    {
+      "slot": "R22",
+      "id": "drink:horses-neck",
+      "name": "Horse’s Neck",
+      "centerPermille": [
+        828,
+        560
+      ]
+    },
+    {
+      "slot": "R23",
+      "id": "drink:mint-julep",
+      "name": "Mint Julep",
+      "centerPermille": [
+        828,
+        571
+      ]
+    },
+    {
+      "slot": "R24",
+      "id": "drink:creole",
+      "name": "Creole",
+      "centerPermille": [
+        825,
+        584
+      ]
+    },
+    {
+      "slot": "R25",
+      "id": "drink:mojito",
+      "name": "Mojito",
+      "centerPermille": [
+        825,
+        595
+      ]
+    },
+    {
+      "slot": "R26",
+      "id": "drink:cuba-libre",
+      "name": "Cuba Libre",
+      "centerPermille": [
+        825,
+        606
+      ]
+    },
+    {
+      "slot": "R27",
+      "id": "drink:french-75",
+      "name": "French 75",
+      "centerPermille": [
+        822,
+        619
+      ]
+    },
+    {
+      "slot": "R28",
+      "id": "drink:dorflinger",
+      "name": "Dorflinger",
+      "centerPermille": [
+        819,
+        630
+      ]
+    },
+    {
+      "slot": "R29",
+      "id": "drink:greyhound",
+      "name": "Greyhound",
+      "centerPermille": [
+        816,
+        641
+      ]
+    },
+    {
+      "slot": "R30",
+      "id": "drink:vesper",
+      "name": "Vesper",
+      "centerPermille": [
+        809,
+        654
+      ]
+    },
+    {
+      "slot": "R31",
+      "id": "drink:bolo",
+      "name": "Bolo",
+      "centerPermille": [
+        803,
+        665
+      ]
+    },
+    {
+      "slot": "R32",
+      "id": "drink:manhattan",
+      "name": "Manhattan",
+      "centerPermille": [
+        797,
+        676
+      ]
+    },
+    {
+      "slot": "R33",
+      "id": "drink:sazerac",
+      "name": "Sazerac",
+      "centerPermille": [
+        788,
+        689
+      ]
+    },
+    {
+      "slot": "R34",
+      "id": "drink:daiquiri",
+      "name": "Daiquiri",
+      "centerPermille": [
+        781,
+        700
+      ]
+    },
+    {
+      "slot": "R35",
+      "id": "drink:algonquin",
+      "name": "Algonquin",
+      "centerPermille": [
+        769,
+        711
+      ]
+    },
+    {
+      "slot": "L01",
+      "id": "drink:last-word",
+      "name": "Last Word",
+      "centerPermille": [
+        431,
+        350
+      ]
+    },
+    {
+      "slot": "L02",
+      "id": "drink:thanksgiving",
+      "name": "Thanksgiving",
+      "centerPermille": [
+        406,
+        352
+      ]
+    },
+    {
+      "slot": "L03",
+      "id": "drink:polar",
+      "name": "Polar",
+      "centerPermille": [
+        381,
+        357
+      ]
+    },
+    {
+      "slot": "L04",
+      "id": "drink:million-dollar",
+      "name": "Million Dollar",
+      "centerPermille": [
+        356,
+        363
+      ]
+    },
+    {
+      "slot": "L05",
+      "id": "drink:bronx",
+      "name": "Bronx",
+      "centerPermille": [
+        334,
+        372
+      ]
+    },
+    {
+      "slot": "L06",
+      "id": "drink:gin-and-it",
+      "name": "Gin & It",
+      "centerPermille": [
+        313,
+        383
+      ]
+    },
+    {
+      "slot": "L07",
+      "id": "drink:star",
+      "name": "Star",
+      "centerPermille": [
+        291,
+        392
+      ]
+    },
+    {
+      "slot": "L08",
+      "id": "drink:charlie-chaplin",
+      "name": "Charlie Chaplin",
+      "centerPermille": [
+        272,
+        403
+      ]
+    },
+    {
+      "slot": "L09",
+      "id": "drink:minnehaha",
+      "name": "Minnehaha",
+      "centerPermille": [
+        256,
+        414
+      ]
+    },
+    {
+      "slot": "L10",
+      "id": "drink:gin-sling",
+      "name": "Gin Sling",
+      "centerPermille": [
+        238,
+        427
+      ]
+    },
+    {
+      "slot": "L11",
+      "id": "drink:negroni",
+      "name": "Negroni",
+      "centerPermille": [
+        228,
+        438
+      ]
+    },
+    {
+      "slot": "L12",
+      "id": "drink:monkey-gland",
+      "name": "Monkey Gland",
+      "centerPermille": [
+        216,
+        449
+      ]
+    },
+    {
+      "slot": "L13",
+      "id": "drink:adirondack",
+      "name": "Adirondack",
+      "centerPermille": [
+        206,
+        462
+      ]
+    },
+    {
+      "slot": "L14",
+      "id": "drink:journalist",
+      "name": "Journalist",
+      "centerPermille": [
+        194,
+        473
+      ]
+    },
+    {
+      "slot": "L15",
+      "id": "drink:martinez",
+      "name": "Martinez",
+      "centerPermille": [
+        188,
+        484
+      ]
+    },
+    {
+      "slot": "L16",
+      "id": "drink:martini",
+      "name": "Martini",
+      "centerPermille": [
+        181,
+        497
+      ]
+    },
+    {
+      "slot": "L17",
+      "id": "drink:perfect-martini",
+      "name": "Perfect Martini",
+      "centerPermille": [
+        175,
+        508
+      ]
+    },
+    {
+      "slot": "L18",
+      "id": "drink:obituary",
+      "name": "Obituary",
+      "centerPermille": [
+        172,
+        519
+      ]
+    },
+    {
+      "slot": "L19",
+      "id": "drink:corpse-reviver",
+      "name": "Corpse Reviver",
+      "centerPermille": [
+        169,
+        532
+      ]
+    },
+    {
+      "slot": "L20",
+      "id": "drink:deauville",
+      "name": "Deauville",
+      "centerPermille": [
+        163,
+        543
+      ]
+    },
+    {
+      "slot": "L21",
+      "id": "drink:waldorf",
+      "name": "Waldorf",
+      "centerPermille": [
+        163,
+        554
+      ]
+    },
+    {
+      "slot": "L22",
+      "id": "drink:rusty-nail",
+      "name": "Rusty Nail",
+      "centerPermille": [
+        163,
+        567
+      ]
+    },
+    {
+      "slot": "L23",
+      "id": "drink:whiskey-sour",
+      "name": "Whiskey Sour",
+      "centerPermille": [
+        163,
+        578
+      ]
+    },
+    {
+      "slot": "L24",
+      "id": "drink:brandy-alexander",
+      "name": "Brandy Alexander",
+      "centerPermille": [
+        159,
+        591
+      ]
+    },
+    {
+      "slot": "L25",
+      "id": "drink:saratoga",
+      "name": "Saratoga",
+      "centerPermille": [
+        163,
+        602
+      ]
+    },
+    {
+      "slot": "L26",
+      "id": "drink:metropolitan",
+      "name": "Metropolitan",
+      "centerPermille": [
+        166,
+        613
+      ]
+    },
+    {
+      "slot": "L27",
+      "id": "drink:rob-roy",
+      "name": "Rob Roy",
+      "centerPermille": [
+        169,
+        626
+      ]
+    },
+    {
+      "slot": "L28",
+      "id": "drink:planters-punch",
+      "name": "Planter’s Punch",
+      "centerPermille": [
+        172,
+        637
+      ]
+    },
+    {
+      "slot": "L29",
+      "id": "drink:whiskey-punch",
+      "name": "Whiskey Punch",
+      "centerPermille": [
+        178,
+        648
+      ]
+    },
+    {
+      "slot": "L30",
+      "id": "drink:vieux-carre",
+      "name": "Vieux Carré",
+      "centerPermille": [
+        184,
+        659
+      ]
+    },
+    {
+      "slot": "L31",
+      "id": "drink:adonis",
+      "name": "Adonis",
+      "centerPermille": [
+        188,
+        670
+      ]
+    },
+    {
+      "slot": "L32",
+      "id": "drink:highball",
+      "name": "Highball",
+      "centerPermille": [
+        197,
+        683
+      ]
+    },
+    {
+      "slot": "L33",
+      "id": "drink:brandy-smash",
+      "name": "Brandy Smash",
+      "centerPermille": [
+        209,
+        694
+      ]
+    },
+    {
+      "slot": "L34",
+      "id": "drink:french-connection",
+      "name": "French Connection",
+      "centerPermille": [
+        216,
+        707
+      ]
+    }
+  ],
+  "additionalDrinks": [
+    {
+      "id": "drink:pina-colada",
+      "name": "Piña Colada"
+    },
+    {
+      "id": "drink:mai-tai",
+      "name": "Mai Tai"
+    },
+    {
+      "id": "drink:margarita",
+      "name": "Margarita"
+    },
+    {
+      "id": "drink:paloma",
+      "name": "Paloma"
+    },
+    {
+      "id": "drink:tequila-sunrise",
+      "name": "Tequila Sunrise"
+    },
+    {
+      "id": "drink:espresso-martini",
+      "name": "Espresso Martini"
+    },
+    {
+      "id": "drink:moscow-mule",
+      "name": "Moscow Mule"
+    },
+    {
+      "id": "drink:aperol-spritz",
+      "name": "Aperol Spritz"
+    },
+    {
+      "id": "drink:gimlet",
+      "name": "Gimlet"
+    },
+    {
+      "id": "drink:amaretto-sour",
+      "name": "Amaretto Sour"
+    },
+    {
+      "id": "drink:carajillo",
+      "name": "Carajillo"
+    }
+  ],
+  "additionalIngredients": [
+    {
+      "id": "ingredient:tequila",
+      "name": "Tequila"
+    },
+    {
+      "id": "ingredient:coffee-liqueur",
+      "name": "Coffee Liqueur"
+    },
+    {
+      "id": "ingredient:espresso",
+      "name": "Espresso"
+    },
+    {
+      "id": "ingredient:licor-43",
+      "name": "Licor 43"
+    },
+    {
+      "id": "ingredient:ginger-beer",
+      "name": "Ginger Beer"
+    },
+    {
+      "id": "ingredient:agave-nectar",
+      "name": "Agave Nectar"
+    },
+    {
+      "id": "ingredient:demerara-syrup",
+      "name": "Demerara Syrup"
+    },
+    {
+      "id": "ingredient:cream-of-coconut",
+      "name": "Cream of Coconut"
+    },
+    {
+      "id": "ingredient:orgeat",
+      "name": "Orgeat"
+    },
+    {
+      "id": "ingredient:aged-rum",
+      "name": "Aged Rum"
+    },
+    {
+      "id": "ingredient:aperol",
+      "name": "Aperol"
+    },
+    {
+      "id": "ingredient:prosecco",
+      "name": "Prosecco"
+    },
+    {
+      "id": "ingredient:grapefruit-soda",
+      "name": "Grapefruit Soda"
+    }
+  ],
+  "additionalGlass": [
+    {
+      "id": "glass:coupe",
+      "name": "Coupe"
+    },
+    {
+      "id": "glass:mule-mug",
+      "name": "Mule mug"
+    },
+    {
+      "id": "glass:wine",
+      "name": "Wine glass"
+    }
+  ],
+  "positionKey": "centerPermille is an approximate [x,y] center of the white drink label on the supplied portrait attachment, measured in thousandths of the width and height from the upper left. For audit only. The larger reference has slightly different margins."
+}

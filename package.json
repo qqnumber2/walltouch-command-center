@@ -1,6 +1,6 @@
 {
   "name": "walltouch-command-center",
-  "version": "0.4.185",
+  "version": "0.4.187",
   "packageManager": "pnpm@11.19.0",
   "description": "Touch-first Windows command center for a wall-mounted computer.",
   "author": "WallTouch Project",

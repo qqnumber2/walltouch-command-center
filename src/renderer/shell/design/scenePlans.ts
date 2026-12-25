@@ -93,6 +93,8 @@ export const scenePlans = freeze({
   spellbound: plan("spellbound", []),
   mixtape: plan("mixtape", []),
   patchwork: plan("patchwork", []),
+  velvet: plan("velvet", []),
+  nightcap: plan("nightcap", []),
   jarvis: plan("jarvis", [])
 } satisfies Record<VisualThemeId, ThemeScenePlan>);
 
